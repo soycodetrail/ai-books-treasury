@@ -2,36 +2,36 @@
 
 > 全网最火的开源 / 免费技术书籍精选——AI Agent、大模型、深度学习、编程与计算机核心
 >
-> 👈 **返回主站对应模块**：[开源书籍宝库](https://soycodetrail.top/books)  ·  🏠 全站：[https://soycodetrail.top](https://soycodetrail.top)
+> **返回主站对应模块**：[开源书籍宝库](https://soycodetrail.top/books) · **全站**：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-10-31 15:19:29 UTC
+> 本仓库内容由脚本自动同步自 **豆码涌现学习站（BeanCode Emergence）**，与主站保持实时同步。最近同步：2026-12-11 15:45:21 UTC
 
-## 📚 系列展示站（更多精选内容，互相导流）
+## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
-- [Vibe Coding 作品展](https://github.com/soycodetrail/vibe-coding-gallery) · [主站模块 ↗](https://soycodetrail.top/vibe-coding) · [在线浏览 ↗](https://soycodetrail.github.io/vibe-coding-gallery/)
-- [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块 ↗](https://soycodetrail.top/dsh-plugins) · [在线浏览 ↗](https://soycodetrail.github.io/deepseek-harness-plugins/)
-- [AI 技能工坊](https://github.com/soycodetrail/ai-skills-workshop) · [主站模块 ↗](https://soycodetrail.top/skills) · [在线浏览 ↗](https://soycodetrail.github.io/ai-skills-workshop/)
+- [Vibe Coding 作品展](https://github.com/soycodetrail/vibe-coding-gallery) · [主站模块](https://soycodetrail.top/vibe-coding) · [在线浏览](https://soycodetrail.github.io/vibe-coding-gallery/)
+- [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块](https://soycodetrail.top/dsh-plugins) · [在线浏览](https://soycodetrail.github.io/deepseek-harness-plugins/)
+- [AI 技能工坊](https://github.com/soycodetrail/ai-skills-workshop) · [主站模块](https://soycodetrail.top/skills) · [在线浏览](https://soycodetrail.github.io/ai-skills-workshop/)
 
-## 📑 内容导航（333 个条目 / 12 个分类）
+## 内容导航（333 个条目 / 12 个分类）
 
-- [🤖 AI Agent](#cat-ai-agent)
-- [🧠 大模型 LLM](#cat-大模型-llm)
-- [📊 深度学习 / 机器学习](#cat-深度学习-机器学习)
-- [💻 编程语言](#cat-编程语言)
-- [🏛️ 计算机核心](#cat-计算机核心)
-- [⚙️ 工程实践](#cat-工程实践)
-- [🔢 数学](#cat-数学)
-- [🔬 科学通识](#cat-科学通识)
-- [💭 心理与认知](#cat-心理与认知)
-- [☯️ 哲学与思想](#cat-哲学与思想)
-- [📖 文学与人文](#cat-文学与人文)
-- [💼 经济与商业](#cat-经济与商业)
+- [AI Agent](#cat-ai-agent)
+- [大模型 LLM](#cat-大模型-llm)
+- [深度学习 / 机器学习](#cat-深度学习-机器学习)
+- [编程语言](#cat-编程语言)
+- [计算机核心](#cat-计算机核心)
+- [工程实践](#cat-工程实践)
+- [数学](#cat-数学)
+- [科学通识](#cat-科学通识)
+- [心理与认知](#cat-心理与认知)
+- [哲学与思想](#cat-哲学与思想)
+- [文学与人文](#cat-文学与人文)
+- [经济与商业](#cat-经济与商业)
 
 ---
 
 <a id="cat-ai-agent" name="cat-ai-agent"></a>
 
-### 🤖 AI Agent
+### AI Agent
 
 - [深入理解 AI Agent：设计原理与工程实践](https://github.com/bojieli/ai-agent-book) — 围绕「Agent = LLM + 上下文 + 工具」核心公式，10 章从原理讲到工程实战，正文、配图、108 个配套实验全部开源，曾登 GitHub Trending。  
   标签：Agent 架构 / 上下文工程 / 开源实验 / 中文 / 进阶 / 李博杰
@@ -70,7 +70,7 @@
 
 <a id="cat-大模型-llm" name="cat-大模型-llm"></a>
 
-### 🧠 大模型 LLM
+### 大模型 LLM
 
 - [Build a Large Language Model (From Scratch)](https://github.com/rasbt/LLMs-from-scratch) — 从零用 PyTorch 手写一个类 GPT 大模型：注意力机制、预训练、微调一网打尽，GitHub 5 万+ 星，理解 LLM 内部原理的最佳实践书。  
   标签：从零实现 / PyTorch / 高星开源 / 英文 / 高级 / Sebastian Raschka
@@ -137,7 +137,7 @@
 
 <a id="cat-深度学习-机器学习" name="cat-深度学习-机器学习"></a>
 
-### 📊 深度学习 / 机器学习
+### 深度学习 / 机器学习
 
 - [Speech and Language Processing (3rd ed.)](https://web.stanford.edu/~jurafsky/slp3/) — 斯坦福 NLP 圣经教材第三版草稿免费在线开放：从 n-gram 到 Transformer 与大语言模型，NLP 领域引用量最高的教科书。  
   标签：斯坦福教材 / NLP 圣经 / 免费草稿 / 英文 / 高级 / Dan Jurafsky & James H. Martin
@@ -218,7 +218,7 @@
 
 <a id="cat-编程语言" name="cat-编程语言"></a>
 
-### 💻 编程语言
+### 编程语言
 
 - [You Don't Know JS Yet (系列)](https://github.com/getify/You-Dont-Know-JS) — JavaScript 领域最具影响力的开源书系第二版：作用域、this、原型、异步与 ES6+ 全部开源在 GitHub，吃透 JS 机制的必读系列。  
   标签：JS 机制 / 开源书系 / 面试必备 / 英文 / 进阶 / Kyle Simpson
@@ -297,7 +297,7 @@
 
 <a id="cat-计算机核心" name="cat-计算机核心"></a>
 
-### 🏛️ 计算机核心
+### 计算机核心
 
 - [Hello 算法](https://www.hello-algo.com) — GitHub 10 万+ 星的现象级开源数据结构与算法书：动画图解、一键运行、支持 12 种编程语言，中文世界最好的算法入门书。  
   标签：动画图解 / 12 种语言 / 超高星标 / 中文 / 入门 / krahets
@@ -364,7 +364,7 @@
 
 <a id="cat-工程实践" name="cat-工程实践"></a>
 
-### ⚙️ 工程实践
+### 工程实践
 
 - [System Design Primer](https://github.com/donnemartin/system-design-primer) — GitHub 29 万+ 星的系统设计学习宝典：可扩展性、一致性、负载均衡与经典题解，英文原版之外还有社区维护的中文翻译。  
   标签：系统设计 / 面试必备 / 超高星标 / 中英 / 高级 / Donne Martin
@@ -405,7 +405,7 @@
 
 <a id="cat-数学" name="cat-数学"></a>
 
-### 🔢 数学
+### 数学
 
 - [Calculus Made Easy](https://www.gutenberg.org/ebooks/33283) — 写于 1910 年却被爱因斯坦推荐的微积分神书：把微积分讲得像游戏一样简单，经 Martin Gardner 增订后成为百年经典，公版免费。  
   标签：百年经典 / 公版免费 / 微积分入门 / 英文 / 入门 / Silvanus P. Thompson
@@ -431,7 +431,7 @@
   标签：哈佛 Stat110 / 免费 PDF / 直觉教学 / 英文 / 进阶 / Joseph Blitzstein (Harvard)
 - [Think Bayes](https://allendowney.github.io/ThinkBayes2/) — 程序员视角的贝叶斯统计：用 Python 代码而非公式讲贝叶斯方法，官方免费在线，Think 系列又一力作。  
   标签：贝叶斯 / 代码驱动 / 免费在线 / 英文 / 进阶 / Allen B. Downey
-- [Abstract Algebra: Theory and Applications](http://abstract.ups.edu) —  annually 更新的开源抽象代数教材：群、环、域全覆盖，配套 Sage 交互计算，官方免费，数百所高校采用。  
+- [Abstract Algebra: Theory and Applications](http://abstract.ups.edu) — annually 更新的开源抽象代数教材：群、环、域全覆盖，配套 Sage 交互计算，官方免费，数百所高校采用。  
   标签：开源教材 / 群环域 / Sage 配套 / 英文 / 高级 / Thomas W. Judson
 - [Basic Analysis: Introduction to Real Analysis](https://www.jirka.org/ra/) — 开源实分析教材：从极限与连续到测度论基础，行文清晰、习题分层，官方免费 PDF，自学报友的口碑之选。  
   标签：实分析 / 开源免费 / 自学报友 / 英文 / 高级 / Jiri Lebl
@@ -460,7 +460,7 @@
 
 <a id="cat-科学通识" name="cat-科学通识"></a>
 
-### 🔬 科学通识
+### 科学通识
 
 - [费曼物理学讲义 (The Feynman Lectures on Physics)](https://www.feynmanlectures.caltech.edu) — 物理学史上最著名的大众-大学讲义：Caltech 官方将全书三卷免费上线，费曼用无与伦比的直觉讲力学、电磁学与量子力学。  
   标签：物理圣经 / 官方免费 / 费曼 / 英文 / 高级 / Richard P. Feynman
@@ -493,7 +493,7 @@
 
 <a id="cat-心理与认知" name="cat-心理与认知"></a>
 
-### 💭 心理与认知
+### 心理与认知
 
 - [Psychology 2e](https://openstax.org/details/books/psychology-2e) — OpenStax 心理学教材：生物基础、感知、意识、记忆、人格到社会心理全覆盖，北美大学心理学导论课的免费主流教材。  
   标签：OpenStax / 心理学导论 / 全免费 / 英文 / 入门 / OpenStax (Rice University)
@@ -518,7 +518,7 @@
 
 <a id="cat-哲学与思想" name="cat-哲学与思想"></a>
 
-### ☯️ 哲学与思想
+### 哲学与思想
 
 - [斯坦福哲学百科全书 (SEP)](https://plato.stanford.edu) — 学术界公认最权威的哲学参考书：每个词条由顶级专家撰写并持续修订，免费开放，哲学研究的黄金标准。  
   标签：学术权威 / 免费开放 / 黄金标准 / 英文 / 高级 / Stanford University
@@ -565,7 +565,7 @@
 
 <a id="cat-文学与人文" name="cat-文学与人文"></a>
 
-### 📖 文学与人文
+### 文学与人文
 
 - [古腾堡计划 (Project Gutenberg)](https://www.gutenberg.org) — 人类历史上第一个数字图书馆：7 万+ 公版电子书全部免费下载，涵盖世界文学、历史、哲学经典，互联网最古老也最伟大的公益项目。  
   标签：7 万+ 公版书 / 数字图书馆鼻祖 / 完全免费 / 英文 / 入门 / Michael Hart 创立
@@ -724,7 +724,7 @@
 
 <a id="cat-经济与商业" name="cat-经济与商业"></a>
 
-### 💼 经济与商业
+### 经济与商业
 
 - [The Economy](https://www.core-econ.org) — 全球顶尖经济学家联合重写的免费经济学教科书：从不平等、气候变化讲起替代传统教材，已被全球 400+ 所大学采用。  
   标签：大学新星教材 / 免费开放 / 紧扣现实 / 英文 / 进阶 / CORE Econ (全球经济学家团队)
@@ -758,14 +758,17 @@
 
 ---
 
-## 📬 喜欢这个仓库？关注我，获取更多技术干货
+## 联系作者与关注主理人（豆奶与程序猫）
 
 ![微信二维码](wechat-qrcode.jpeg)
 
-- 💬 **微信**：`Yishisiweikongjian`  
+- **微信**：`beancode2665`  
   扫码或搜索微信号添加，备注「学习」更快通过
-- 📕 **小红书**：**豆奶与程序猫**  
-  搜索「豆奶与程序猫」关注，私信“邀请码”领学习资源  ·  [前往小红书关注 →](https://www.xiaohongshu.com/search_result?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB)
-- 📧 **合作 / 交流**：1019296134@qq.com
+- **小红书**：[豆奶与程序猫](https://www.xiaohongshu.com/search_result?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB&source=web_search_result_notes)  
+  搜索「豆奶与程序猫」关注，私信“邀请码”领学习资源
+- **抖音**：[豆奶与程序猫](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user)
+- **B站**：[豆奶与程序猫](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB)
+- **GitHub**：[soycodetrail](https://github.com/soycodetrail)
+- **合作 / 交流邮箱**：1019296134@qq.com
 
-> 内容源自 [https://soycodetrail.top](https://soycodetrail.top)，转载请注明出处并保留上述联系方式。
+> 内容源自 [豆码涌现学习站（BeanCode Emergence） · https://soycodetrail.top](https://soycodetrail.top)，转载请注明出处并保留上述联系方式。

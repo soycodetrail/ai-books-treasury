@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-31T15:19:29.221Z",
+  "updatedAt": "2026-12-11T15:45:21.180Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -14,7 +14,7 @@
         "进阶",
         "李博杰"
       ],
-      "icon": "🤖",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 99
@@ -32,7 +32,7 @@
         "入门",
         "Microsoft"
       ],
-      "icon": "🎓",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 93
@@ -50,7 +50,7 @@
         "进阶",
         "Hugging Face"
       ],
-      "icon": "🤗",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -68,7 +68,7 @@
         "进阶",
         "Dex Horthy (HumanLayer)"
       ],
-      "icon": "🧩",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 92
@@ -86,7 +86,7 @@
         "进阶",
         "Anthropic"
       ],
-      "icon": "📜",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 95
@@ -104,7 +104,7 @@
         "进阶",
         "OpenAI"
       ],
-      "icon": "📗",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -122,7 +122,7 @@
         "高级",
         "Lilian Weng"
       ],
-      "icon": "🔬",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 91
@@ -140,7 +140,7 @@
         "进阶",
         "Nir Diamant"
       ],
-      "icon": "🧪",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -158,7 +158,7 @@
         "高级",
         "Chip Huyen"
       ],
-      "icon": "🏗️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -176,7 +176,7 @@
         "高级",
         "Sebastian Raschka"
       ],
-      "icon": "🛠️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 98
@@ -194,7 +194,7 @@
         "进阶",
         "Maxime Labonne"
       ],
-      "icon": "🗺️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 96
@@ -212,7 +212,7 @@
         "入门",
         "Hugging Face"
       ],
-      "icon": "🤗",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -230,7 +230,7 @@
         "入门",
         "Microsoft"
       ],
-      "icon": "🌱",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 94
@@ -248,7 +248,7 @@
         "入门",
         "DAIR.AI"
       ],
-      "icon": "💬",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 93
@@ -266,7 +266,7 @@
         "进阶",
         "Jay Alammar"
       ],
-      "icon": "🖼️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 92
@@ -284,7 +284,7 @@
         "进阶",
         "Jay Alammar & Maarten Grootendorst"
       ],
-      "icon": "🎨",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -302,7 +302,7 @@
         "进阶",
         "Nir Diamant"
       ],
-      "icon": "⚡",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -320,7 +320,7 @@
         "高级",
         "Dan Jurafsky & James H. Martin"
       ],
-      "icon": "📖",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -338,7 +338,7 @@
         "入门",
         "Gareth James 等 (Stanford)"
       ],
-      "icon": "📈",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 94
@@ -356,7 +356,7 @@
         "进阶",
         "李沐 & Aston Zhang 等"
       ],
-      "icon": "📚",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 97
@@ -374,7 +374,7 @@
         "进阶",
         "Aston Zhang, Zachary Lipton, Mu Li, Alexander Smola"
       ],
-      "icon": "🌍",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 93
@@ -392,7 +392,7 @@
         "进阶",
         "邱锡鹏"
       ],
-      "icon": "🎓",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 89
@@ -410,7 +410,7 @@
         "高级",
         "Ian Goodfellow, Yoshua Bengio, Aaron Courville"
       ],
-      "icon": "🌹",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 91
@@ -428,7 +428,7 @@
         "高级",
         "Simon J.D. Prince"
       ],
-      "icon": "🔍",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -446,7 +446,7 @@
         "进阶",
         "François Fleuret"
       ],
-      "icon": "📕",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -464,7 +464,7 @@
         "进阶",
         "Marc Peter Deisenroth 等"
       ],
-      "icon": "🧮",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -482,7 +482,7 @@
         "高级",
         "Kevin P. Murphy"
       ],
-      "icon": "🎲",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -500,7 +500,7 @@
         "高级",
         "Richard S. Sutton & Andrew G. Barto"
       ],
-      "icon": "🕹️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -518,7 +518,7 @@
         "入门",
         "Daniel Bourke"
       ],
-      "icon": "🔥",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -536,7 +536,7 @@
         "进阶",
         "Andriy Burkov"
       ],
-      "icon": "💯",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -554,7 +554,7 @@
         "进阶",
         "Kyle Simpson"
       ],
-      "icon": "🔎",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 92
@@ -572,7 +572,7 @@
         "入门",
         "Ilya Kantor"
       ],
-      "icon": "🧭",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 91
@@ -590,7 +590,7 @@
         "进阶",
         "Marijn Haverbeke"
       ],
-      "icon": "✒️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -608,7 +608,7 @@
         "进阶",
         "Steve Klabnik & Carol Nichols"
       ],
-      "icon": "🦀",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 89
@@ -626,7 +626,7 @@
         "高级",
         "Tapir Liu"
       ],
-      "icon": "🐹",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 79
@@ -644,7 +644,7 @@
         "入门",
         "Swaroop C H"
       ],
-      "icon": "🐍",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 80
@@ -662,7 +662,7 @@
         "进阶",
         "David Beazley"
       ],
-      "icon": "⚙️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -680,7 +680,7 @@
         "入门",
         "Al Sweigart"
       ],
-      "icon": "🤖",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -698,7 +698,7 @@
         "进阶",
         "Microsoft"
       ],
-      "icon": "🔷",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -716,7 +716,7 @@
         "入门",
         "krahets"
       ],
-      "icon": "🧊",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 97
@@ -734,7 +734,7 @@
         "进阶",
         "CyC2018"
       ],
-      "icon": "📓",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 94
@@ -752,7 +752,7 @@
         "高级",
         "Vonng (范东来)"
       ],
-      "icon": "🗄️",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 90
@@ -770,7 +770,7 @@
         "高级",
         "Robert Nystrom"
       ],
-      "icon": "🧵",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -788,7 +788,7 @@
         "入门",
         "Scott Chacon & Ben Straub"
       ],
-      "icon": "🌿",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 86
@@ -806,7 +806,7 @@
         "入门",
         "MIT"
       ],
-      "icon": "🧰",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 88
@@ -824,7 +824,7 @@
         "进阶",
         "Oz Nova & Myles Byrne"
       ],
-      "icon": "🛤️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -842,7 +842,7 @@
         "入门",
         "OSSU"
       ],
-      "icon": "🏫",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -860,7 +860,7 @@
         "入门",
         "William Shotts"
       ],
-      "icon": "🐧",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 81
@@ -878,7 +878,7 @@
         "高级",
         "Donne Martin"
       ],
-      "icon": "🏗️",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 95
@@ -896,7 +896,7 @@
         "高级",
         "Titus Winters 等 (Google)"
       ],
-      "icon": "🔎",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -914,7 +914,7 @@
         "高级",
         "Google"
       ],
-      "icon": "🚨",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -932,7 +932,7 @@
         "进阶",
         "Alexander Shvets"
       ],
-      "icon": "🧩",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 88
@@ -950,7 +950,7 @@
         "进阶",
         "Adam Wiggins (Heroku)"
       ],
-      "icon": "☁️",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 82
@@ -968,7 +968,7 @@
         "进阶",
         "Lydia Hallie & Addy Osmani"
       ],
-      "icon": "💠",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -986,7 +986,7 @@
         "进阶",
         "Google"
       ],
-      "icon": "✅",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -1004,7 +1004,7 @@
         "进阶",
         "Yangshun Tay"
       ],
-      "icon": "🎯",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -1022,7 +1022,7 @@
         "入门",
         "Silvanus P. Thompson"
       ],
-      "icon": "🧮",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -1040,7 +1040,7 @@
         "进阶",
         "Richard Hammack"
       ],
-      "icon": "📜",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -1058,7 +1058,7 @@
         "入门",
         "Paul Dawkins (Lamar University)"
       ],
-      "icon": "✏️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -1076,7 +1076,7 @@
         "进阶",
         "Gilbert Strang (MIT)"
       ],
-      "icon": "∫",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -1094,7 +1094,7 @@
         "入门",
         "Jacob Ström 等"
       ],
-      "icon": "🎮",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -1112,7 +1112,7 @@
         "进阶",
         "Jim Hefferon"
       ],
-      "icon": "➗",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -1130,7 +1130,7 @@
         "进阶",
         "Oscar Levin"
       ],
-      "icon": "🕸️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 77
@@ -1148,7 +1148,7 @@
         "入门",
         "Brown University"
       ],
-      "icon": "🎲",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -1166,7 +1166,7 @@
         "高级",
         "Richard P. Feynman"
       ],
-      "icon": "⚛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 96
@@ -1184,7 +1184,7 @@
         "进阶",
         "OpenStax (Rice University)"
       ],
-      "icon": "🧲",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -1202,7 +1202,7 @@
         "进阶",
         "OpenStax (Rice University)"
       ],
-      "icon": "⚗️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -1220,7 +1220,7 @@
         "入门",
         "OpenStax (Rice University)"
       ],
-      "icon": "🧬",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -1238,7 +1238,7 @@
         "入门",
         "OpenStax (Rice University)"
       ],
-      "icon": "🔭",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 76
@@ -1256,7 +1256,7 @@
         "进阶",
         "Charles Darwin"
       ],
-      "icon": "🐢",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -1274,7 +1274,7 @@
         "进阶",
         "Albert Einstein"
       ],
-      "icon": "🌌",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -1292,7 +1292,7 @@
         "进阶",
         "UC Davis 等"
       ],
-      "icon": "📚",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 75
@@ -1310,7 +1310,7 @@
         "入门",
         "OpenStax (Rice University)"
       ],
-      "icon": "🧩",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -1328,7 +1328,7 @@
         "入门",
         "Noba Project"
       ],
-      "icon": "🎓",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -1346,7 +1346,7 @@
         "进阶",
         "西格蒙德·弗洛伊德"
       ],
-      "icon": "🌙",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -1364,7 +1364,7 @@
         "入门",
         "古斯塔夫·勒庞"
       ],
-      "icon": "👥",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 92
@@ -1382,7 +1382,7 @@
         "高级",
         "William James"
       ],
-      "icon": "🏛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -1400,7 +1400,7 @@
         "高级",
         "David Hume"
       ],
-      "icon": "🕯️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 79
@@ -1418,7 +1418,7 @@
         "高级",
         "Stanford University"
       ],
-      "icon": "🏛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 93
@@ -1436,7 +1436,7 @@
         "进阶",
         "IEP 编委会"
       ],
-      "icon": "🔎",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -1454,7 +1454,7 @@
         "进阶",
         "Donald Sturgeon (哈佛)"
       ],
-      "icon": "竹",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 91
@@ -1472,7 +1472,7 @@
         "入门",
         "孔子及弟子"
       ],
-      "icon": "📜",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 94
@@ -1490,7 +1490,7 @@
         "入门",
         "老子"
       ],
-      "icon": "💧",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 93
@@ -1508,7 +1508,7 @@
         "入门",
         "马可·奥勒留"
       ],
-      "icon": "🏛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -1526,7 +1526,7 @@
         "进阶",
         "柏拉图"
       ],
-      "icon": "🏛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -1544,7 +1544,7 @@
         "入门",
         "Michael Hart 创立"
       ],
-      "icon": "🌍",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 95
@@ -1562,7 +1562,7 @@
         "入门",
         "Standard Ebooks 志愿者团队"
       ],
-      "icon": "✨",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -1580,7 +1580,7 @@
         "入门",
         "维基媒体基金会"
       ],
-      "icon": "📑",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 87
@@ -1598,7 +1598,7 @@
         "入门",
         "古诗文网团队"
       ],
-      "icon": "🖋️",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 92
@@ -1616,7 +1616,7 @@
         "进阶",
         "曹雪芹"
       ],
-      "icon": "🌺",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 93
@@ -1634,7 +1634,7 @@
         "高级",
         "司马迁"
       ],
-      "icon": "🐉",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 91
@@ -1652,7 +1652,7 @@
         "高级",
         "司马光"
       ],
-      "icon": "🪞",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 86
@@ -1670,7 +1670,7 @@
         "进阶",
         "William Shakespeare"
       ],
-      "icon": "🎭",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -1688,7 +1688,7 @@
         "入门",
         "Jane Austen"
       ],
-      "icon": "💃",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -1706,7 +1706,7 @@
         "入门",
         "F. Scott Fitzgerald"
       ],
-      "icon": "🥂",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -1724,7 +1724,7 @@
         "入门",
         "Mary Shelley"
       ],
-      "icon": "⚡",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -1742,7 +1742,7 @@
         "进阶",
         "CORE Econ (全球经济学家团队)"
       ],
-      "icon": "🌎",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -1760,7 +1760,7 @@
         "入门",
         "OpenStax (Rice University)"
       ],
-      "icon": "📈",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -1778,7 +1778,7 @@
         "高级",
         "Adam Smith"
       ],
-      "icon": "🪙",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 93
@@ -1796,7 +1796,7 @@
         "高级",
         "Karl Marx"
       ],
-      "icon": "⚙️",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 90
@@ -1814,7 +1814,7 @@
         "高级",
         "MIA 志愿者"
       ],
-      "icon": "📚",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 83
@@ -1832,7 +1832,7 @@
         "高级",
         "Anthropic"
       ],
-      "icon": "🕸️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -1850,7 +1850,7 @@
         "进阶",
         "Anthropic"
       ],
-      "icon": "⌨️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 91
@@ -1868,7 +1868,7 @@
         "进阶",
         "UC Berkeley (BAIR)"
       ],
-      "icon": "🐻",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -1886,7 +1886,7 @@
         "高级",
         "Harvard NLP"
       ],
-      "icon": "🧾",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -1904,7 +1904,7 @@
         "进阶",
         "Andrej Karpathy"
       ],
-      "icon": "🎬",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 95
@@ -1922,7 +1922,7 @@
         "高级",
         "a16z"
       ],
-      "icon": "🗺️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -1940,7 +1940,7 @@
         "进阶",
         "Stanford University"
       ],
-      "icon": "🎓",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 91
@@ -1958,7 +1958,7 @@
         "高级",
         "Stanford University"
       ],
-      "icon": "🧱",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -1976,7 +1976,7 @@
         "进阶",
         "Lee Boonstra (Google)"
       ],
-      "icon": "📄",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -1994,7 +1994,7 @@
         "进阶",
         "OpenAI"
       ],
-      "icon": "📒",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -2012,7 +2012,7 @@
         "高级",
         "Christopher M. Bishop"
       ],
-      "icon": "👑",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 92
@@ -2030,7 +2030,7 @@
         "高级",
         "Trevor Hastie 等 (Stanford)"
       ],
-      "icon": "📕",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -2048,7 +2048,7 @@
         "进阶",
         "Michael Nielsen"
       ],
-      "icon": "🧠",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -2066,7 +2066,7 @@
         "高级",
         "OpenAI"
       ],
-      "icon": "🌀",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -2084,7 +2084,7 @@
         "进阶",
         "Hugging Face"
       ],
-      "icon": "🤗",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -2102,7 +2102,7 @@
         "入门",
         "Google"
       ],
-      "icon": "🎓",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -2120,7 +2120,7 @@
         "高级",
         "Google Research & Harvard"
       ],
-      "icon": "🎚️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -2138,7 +2138,7 @@
         "高级",
         "Christoph Molnar"
       ],
-      "icon": "🔍",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -2156,7 +2156,7 @@
         "进阶",
         "Cam Davidson-Pilon 等"
       ],
-      "icon": "🏴‍☠️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -2174,7 +2174,7 @@
         "进阶",
         "Abhishek Thakur"
       ],
-      "icon": "🏆",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -2192,7 +2192,7 @@
         "进阶",
         "Chip Huyen"
       ],
-      "icon": "💬",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -2210,7 +2210,7 @@
         "入门",
         "Microsoft"
       ],
-      "icon": "🌱",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 86
@@ -2228,7 +2228,7 @@
         "入门",
         "Allen B. Downey"
       ],
-      "icon": "🐍",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 79
@@ -2246,7 +2246,7 @@
         "高级",
         "Andrew Ng (Stanford)"
       ],
-      "icon": "📐",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -2264,7 +2264,7 @@
         "进阶",
         "Jens Gustedt"
       ],
-      "icon": "⚙️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -2282,7 +2282,7 @@
         "进阶",
         "Brian \"Beej\" Hall"
       ],
-      "icon": "🔌",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -2300,7 +2300,7 @@
         "进阶",
         "John DeNero (UC Berkeley)"
       ],
-      "icon": "🧩",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -2318,7 +2318,7 @@
         "入门",
         "Allen B. Downey"
       ],
-      "icon": "🧠",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -2336,7 +2336,7 @@
         "入门",
         "Allen B. Downey & Chris Mayfield"
       ],
-      "icon": "☕",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 76
@@ -2354,7 +2354,7 @@
         "入门",
         "Apple"
       ],
-      "icon": "🕊️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -2372,7 +2372,7 @@
         "进阶",
         "Basarat Ali Syed"
       ],
-      "icon": "🔷",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -2390,7 +2390,7 @@
         "高级",
         "Dr. Axel Rauschmayer"
       ],
-      "icon": "🔭",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -2408,7 +2408,7 @@
         "进阶",
         "University of Helsinki"
       ],
-      "icon": "🌐",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 92
@@ -2426,7 +2426,7 @@
         "入门",
         "Odin 开源社区"
       ],
-      "icon": "⚔️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -2444,7 +2444,7 @@
         "入门",
         "Microsoft"
       ],
-      "icon": "🌱",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 87
@@ -2462,7 +2462,7 @@
         "进阶",
         "Miran Lipovača"
       ],
-      "icon": "🎨",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 77
@@ -2480,7 +2480,7 @@
         "高级",
         "Harold Abelson & Gerald Sussman (MIT)"
       ],
-      "icon": "📜",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 94
@@ -2498,7 +2498,7 @@
         "高级",
         "Remzi & Andrea Arpaci-Dusseau (Wisconsin)"
       ],
-      "icon": "🧩",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 92
@@ -2516,7 +2516,7 @@
         "进阶",
         "Matthias Felleisen 等"
       ],
-      "icon": "📐",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -2534,7 +2534,7 @@
         "进阶",
         "Noam Nisan & Shimon Schocken"
       ],
-      "icon": "🔧",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -2552,7 +2552,7 @@
         "高级",
         "Jeff Erickson (UIUC)"
       ],
-      "icon": "🌲",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -2570,7 +2570,7 @@
         "高级",
         "Larry Peterson & Bruce Davie"
       ],
-      "icon": "🛰️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -2588,7 +2588,7 @@
         "进阶",
         "Pat Morin (Carleton)"
       ],
-      "icon": "🌳",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -2606,7 +2606,7 @@
         "入门",
         "EbookFoundation"
       ],
-      "icon": "🌍",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 96
@@ -2624,7 +2624,7 @@
         "进阶",
         "Robert Nystrom"
       ],
-      "icon": "🎮",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -2642,7 +2642,7 @@
         "高级",
         "AOSA 多作者"
       ],
-      "icon": "🏛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -2660,7 +2660,7 @@
         "进阶",
         "Karl Fogel"
       ],
-      "icon": "🤝",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -2678,7 +2678,7 @@
         "入门",
         "Matthew Butterick"
       ],
-      "icon": "🔤",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -2696,7 +2696,7 @@
         "入门",
         "Jon Yablonski"
       ],
-      "icon": "🧭",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -2714,7 +2714,7 @@
         "进阶",
         "欧几里得"
       ],
-      "icon": "📐",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -2732,7 +2732,7 @@
         "入门",
         "Mathigon (Philipp Legner)"
       ],
-      "icon": "✨",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -2750,7 +2750,7 @@
         "进阶",
         "Joseph Blitzstein (Harvard)"
       ],
-      "icon": "🎲",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -2768,14 +2768,14 @@
         "进阶",
         "Allen B. Downey"
       ],
-      "icon": "🌀",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
     },
     {
       "name": "Abstract Algebra: Theory and Applications",
-      "desc": " annually 更新的开源抽象代数教材：群、环、域全覆盖，配套 Sage 交互计算，官方免费，数百所高校采用。",
+      "desc": "annually 更新的开源抽象代数教材：群、环、域全覆盖，配套 Sage 交互计算，官方免费，数百所高校采用。",
       "url": "http://abstract.ups.edu",
       "category": "math",
       "tags": [
@@ -2786,7 +2786,7 @@
         "高级",
         "Thomas W. Judson"
       ],
-      "icon": "🧊",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 79
@@ -2804,7 +2804,7 @@
         "高级",
         "Jiri Lebl"
       ],
-      "icon": "📉",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 76
@@ -2822,7 +2822,7 @@
         "进阶",
         "Clive Newstead (CMU)"
       ],
-      "icon": "🏔️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -2840,7 +2840,7 @@
         "高级",
         "Sheldon Axler"
       ],
-      "icon": "🧿",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -2858,7 +2858,7 @@
         "高级",
         "Sidney A. Morris"
       ],
-      "icon": "🕳️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 75
@@ -2876,7 +2876,7 @@
         "入门",
         "OpenStax (Rice University)"
       ],
-      "icon": "∫",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -2894,7 +2894,7 @@
         "入门",
         "University of Minnesota"
       ],
-      "icon": "🏛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -2912,7 +2912,7 @@
         "入门",
         "NASA"
       ],
-      "icon": "🚀",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -2930,7 +2930,7 @@
         "进阶",
         "OpenStax (Rice University)"
       ],
-      "icon": "🫀",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 77
@@ -2948,7 +2948,7 @@
         "入门",
         "西格蒙德·弗洛伊德"
       ],
-      "icon": "🛋️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -2966,7 +2966,7 @@
         "高级",
         "Marvin Minsky"
       ],
-      "icon": "🧩",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -2984,7 +2984,7 @@
         "入门",
         "OpenStax (Rice University)"
       ],
-      "icon": "🌆",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -3002,7 +3002,7 @@
         "高级",
         "York University"
       ],
-      "icon": "📜",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 79
@@ -3020,7 +3020,7 @@
         "高级",
         "Friedrich Nietzsche"
       ],
-      "icon": "⚡",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -3038,7 +3038,7 @@
         "进阶",
         "Friedrich Nietzsche"
       ],
-      "icon": "🦅",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -3056,7 +3056,7 @@
         "进阶",
         "亚里士多德"
       ],
-      "icon": "🏛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -3074,7 +3074,7 @@
         "入门",
         "孙武"
       ],
-      "icon": "⚔️",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 92
@@ -3092,7 +3092,7 @@
         "进阶",
         "庄周及后学"
       ],
-      "icon": "🦋",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 90
@@ -3110,7 +3110,7 @@
         "进阶",
         "孟轲及弟子"
       ],
-      "icon": "📜",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 86
@@ -3128,7 +3128,7 @@
         "入门",
         "曾子 / 子思（传）"
       ],
-      "icon": "☯️",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 84
@@ -3146,7 +3146,7 @@
         "入门",
         "吴承恩（存疑）"
       ],
-      "icon": "🐒",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 91
@@ -3164,7 +3164,7 @@
         "入门",
         "罗贯中"
       ],
-      "icon": "⚔️",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 90
@@ -3182,7 +3182,7 @@
         "入门",
         "施耐庵"
       ],
-      "icon": "🍺",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 87
@@ -3200,7 +3200,7 @@
         "入门",
         "蘅塘退士 编"
       ],
-      "icon": "🌙",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 92
@@ -3218,7 +3218,7 @@
         "进阶",
         "周代民歌（辑）"
       ],
-      "icon": "🌿",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 86
@@ -3236,7 +3236,7 @@
         "进阶",
         "屈原 等"
       ],
-      "icon": "🏺",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 82
@@ -3254,7 +3254,7 @@
         "进阶",
         "荷马"
       ],
-      "icon": "⛵",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -3272,7 +3272,7 @@
         "进阶",
         "荷马"
       ],
-      "icon": "🛡️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -3290,7 +3290,7 @@
         "进阶",
         "塞万提斯"
       ],
-      "icon": "🐎",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -3308,7 +3308,7 @@
         "高级",
         "列夫·托尔斯泰"
       ],
-      "icon": "🐻",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -3326,7 +3326,7 @@
         "高级",
         "陀思妥耶夫斯基"
       ],
-      "icon": "🪓",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -3344,7 +3344,7 @@
         "高级",
         "陀思妥耶夫斯基"
       ],
-      "icon": "☦️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -3362,7 +3362,7 @@
         "进阶",
         "列夫·托尔斯泰"
       ],
-      "icon": "🚂",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -3380,7 +3380,7 @@
         "高级",
         "Herman Melville"
       ],
-      "icon": "🐋",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -3398,7 +3398,7 @@
         "入门",
         "Lewis Carroll"
       ],
-      "icon": "🐰",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -3416,7 +3416,7 @@
         "入门",
         "Arthur Conan Doyle"
       ],
-      "icon": "🔎",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -3434,7 +3434,7 @@
         "高级",
         "Victor Hugo"
       ],
-      "icon": "⚜️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -3452,7 +3452,7 @@
         "入门",
         "Bram Stoker"
       ],
-      "icon": "🦇",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -3470,7 +3470,7 @@
         "进阶",
         "Franz Kafka"
       ],
-      "icon": "🪲",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -3488,7 +3488,7 @@
         "进阶",
         "Oscar Wilde"
       ],
-      "icon": "🖼️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -3506,7 +3506,7 @@
         "入门",
         "H.G. Wells"
       ],
-      "icon": "⏳",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -3524,7 +3524,7 @@
         "入门",
         "Robert Louis Stevenson"
       ],
-      "icon": "🏴‍☠️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -3542,7 +3542,7 @@
         "入门",
         "Jack London"
       ],
-      "icon": "🐺",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -3560,7 +3560,7 @@
         "入门",
         "Mark Twain"
       ],
-      "icon": "🎣",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -3578,7 +3578,7 @@
         "入门",
         "格林兄弟"
       ],
-      "icon": "🧙",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -3596,7 +3596,7 @@
         "入门",
         "J.M. Barrie"
       ],
-      "icon": "🧚",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -3614,7 +3614,7 @@
         "进阶",
         "Henry David Thoreau"
       ],
-      "icon": "🛶",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -3632,7 +3632,7 @@
         "入门",
         "Henry Hazlitt"
       ],
-      "icon": "🪟",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -3650,7 +3650,7 @@
         "高级",
         "Ludwig von Mises"
       ],
-      "icon": "🏛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -3668,7 +3668,7 @@
         "高级",
         "Liberty Fund"
       ],
-      "icon": "🗽",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -3686,7 +3686,7 @@
         "入门",
         "Tyler Cowen & Alex Tabarrok"
       ],
-      "icon": "🎓",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 79
@@ -3704,7 +3704,7 @@
         "进阶",
         "Warren Buffett"
       ],
-      "icon": "💌",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 91
@@ -3722,7 +3722,7 @@
         "进阶",
         "Anthropic"
       ],
-      "icon": "🧰",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -3740,7 +3740,7 @@
         "高级",
         "Anthropic"
       ],
-      "icon": "🧠",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 92
@@ -3758,7 +3758,7 @@
         "入门",
         "punkpeye 等社区维护"
       ],
-      "icon": "🔌",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -3776,7 +3776,7 @@
         "入门",
         "e2b-dev 社区维护"
       ],
-      "icon": "🧭",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -3794,7 +3794,7 @@
         "高级",
         "Fudan NLP 等"
       ],
-      "icon": "🗺️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -3812,7 +3812,7 @@
         "入门",
         "Anthropic"
       ],
-      "icon": "⌨️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -3830,7 +3830,7 @@
         "入门",
         "Learn Prompting 团队"
       ],
-      "icon": "🎓",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 87
@@ -3848,7 +3848,7 @@
         "进阶",
         "Brex AI 团队"
       ],
-      "icon": "💼",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -3866,7 +3866,7 @@
         "高级",
         "Stanford University"
       ],
-      "icon": "🎤",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -3884,7 +3884,7 @@
         "进阶",
         "Full Stack Deep Learning"
       ],
-      "icon": "🎒",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -3902,7 +3902,7 @@
         "进阶",
         "Goku Mohandas"
       ],
-      "icon": "⚙️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -3920,7 +3920,7 @@
         "进阶",
         "Jay Alammar"
       ],
-      "icon": "🖼️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -3938,7 +3938,7 @@
         "进阶",
         "Jay Alammar"
       ],
-      "icon": "🎨",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -3956,7 +3956,7 @@
         "入门",
         "OpenAI"
       ],
-      "icon": "📘",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -3974,7 +3974,7 @@
         "高级",
         "Stanford CRFM"
       ],
-      "icon": "📊",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -3992,7 +3992,7 @@
         "入门",
         "Jeremy Howard (fast.ai)"
       ],
-      "icon": "⚡",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 93
@@ -4010,7 +4010,7 @@
         "高级",
         "Distill 研究者社区"
       ],
-      "icon": "💎",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -4028,7 +4028,7 @@
         "进阶",
         "Stanford / Fei-Fei Li 等"
       ],
-      "icon": "👁️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 91
@@ -4046,7 +4046,7 @@
         "高级",
         "Shai Ben-David & Shai Shalev-Shwartz"
       ],
-      "icon": "📐",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -4064,7 +4064,7 @@
         "高级",
         "Mehryar Mohri 等 (NYU)"
       ],
-      "icon": "🏛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -4082,7 +4082,7 @@
         "入门",
         "Kaggle (Google)"
       ],
-      "icon": "🏁",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -4100,7 +4100,7 @@
         "进阶",
         "Jake VanderPlas"
       ],
-      "icon": "🐼",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -4118,7 +4118,7 @@
         "入门",
         "Jake VanderPlas"
       ],
-      "icon": "🌪️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -4136,7 +4136,7 @@
         "高级",
         "Chip Huyen"
       ],
-      "icon": "🏗️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -4154,7 +4154,7 @@
         "高级",
         "FSDL 团队 (UC Berkeley 等)"
       ],
-      "icon": "🛠️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -4172,7 +4172,7 @@
         "入门",
         "LearnCpp 团队"
       ],
-      "icon": "➕",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -4190,7 +4190,7 @@
         "入门",
         "Brian \"Beej\" Hall"
       ],
-      "icon": "⚙️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -4208,7 +4208,7 @@
         "入门",
         "Rust 官方"
       ],
-      "icon": "🦀",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -4226,7 +4226,7 @@
         "高级",
         "Rust 官方"
       ],
-      "icon": "☠️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -4244,7 +4244,7 @@
         "入门",
         "Mark McGranaghan"
       ],
-      "icon": "🐹",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -4262,7 +4262,7 @@
         "进阶",
         "Quii"
       ],
-      "icon": "✅",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -4280,7 +4280,7 @@
         "进阶",
         "Go 官方"
       ],
-      "icon": "📜",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -4298,7 +4298,7 @@
         "进阶",
         "Kenneth Reitz 等"
       ],
-      "icon": "🌌",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -4316,7 +4316,7 @@
         "入门",
         "Al Sweigart"
       ],
-      "icon": "🎮",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -4334,7 +4334,7 @@
         "进阶",
         "Kyle Simpson"
       ],
-      "icon": "λ",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -4352,7 +4352,7 @@
         "入门",
         "Meta / React 团队"
       ],
-      "icon": "⚛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -4370,7 +4370,7 @@
         "入门",
         "SQLBolt 团队"
       ],
-      "icon": "🗃️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -4388,7 +4388,7 @@
         "高级",
         "Markus Winand"
       ],
-      "icon": "🚀",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -4406,7 +4406,7 @@
         "进阶",
         "Michael Hartl"
       ],
-      "icon": "🛤️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -4424,7 +4424,7 @@
         "进阶",
         "Josh Lockhart 等社区"
       ],
-      "icon": "🐘",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 79
@@ -4442,7 +4442,7 @@
         "高级",
         "Zed A. Shaw"
       ],
-      "icon": "🌳",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -4460,7 +4460,7 @@
         "高级",
         "Maarten van Steen & Andrew Tanenbaum"
       ],
-      "icon": "🌐",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -4478,7 +4478,7 @@
         "高级",
         "Michael Stonebraker 等 (MIT)"
       ],
-      "icon": "📕",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -4496,7 +4496,7 @@
         "高级",
         "Andy Pavlo (CMU)"
       ],
-      "icon": "🗄️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -4514,7 +4514,7 @@
         "高级",
         "MIT PDOS"
       ],
-      "icon": "🔗",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -4532,7 +4532,7 @@
         "进阶",
         "Andreas M. Antonopoulos"
       ],
-      "icon": "₿",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -4550,7 +4550,7 @@
         "进阶",
         "Laurens Van Houtven"
       ],
-      "icon": "🔐",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -4568,7 +4568,7 @@
         "高级",
         "Dan Boneh & Victor Shoup (Stanford)"
       ],
-      "icon": "🎓",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -4586,7 +4586,7 @@
         "高级",
         "Matasano / NCC Group"
       ],
-      "icon": "🧩",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -4604,7 +4604,7 @@
         "进阶",
         "Peter Shirley 等"
       ],
-      "icon": "📸",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -4622,7 +4622,7 @@
         "进阶",
         "Joey de Vries"
       ],
-      "icon": "🖼️",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 90
@@ -4640,7 +4640,7 @@
         "进阶",
         "Andy Matuschak & Michael Nielsen"
       ],
-      "icon": "🔮",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -4658,7 +4658,7 @@
         "高级",
         "Robert Harper (CMU)"
       ],
-      "icon": "🧱",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 79
@@ -4676,7 +4676,7 @@
         "高级",
         "UPenn / 普林斯顿等"
       ],
-      "icon": "✒️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -4694,7 +4694,7 @@
         "高级",
         "Bartosz Milewski"
       ],
-      "icon": "🔗",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -4712,7 +4712,7 @@
         "进阶",
         "Joel Spolsky"
       ],
-      "icon": "✍️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -4730,7 +4730,7 @@
         "进阶",
         "Paul Graham (Y Combinator)"
       ],
-      "icon": "💡",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -4748,7 +4748,7 @@
         "进阶",
         "Eric S. Raymond"
       ],
-      "icon": "⛪",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -4766,7 +4766,7 @@
         "高级",
         "Eric S. Raymond"
       ],
-      "icon": "🐚",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -4784,7 +4784,7 @@
         "高级",
         "Will Larson"
       ],
-      "icon": "🪜",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -4802,7 +4802,7 @@
         "入门",
         "Matt Boelkins (GVSU)"
       ],
-      "icon": "📈",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -4820,7 +4820,7 @@
         "入门",
         "Carl Stitz & Jeff Zeager"
       ],
-      "icon": "🧮",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 76
@@ -4838,7 +4838,7 @@
         "高级",
         "Sergei Treil (Brown)"
       ],
-      "icon": "🙃",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -4856,7 +4856,7 @@
         "进阶",
         "Jiri Lebl"
       ],
-      "icon": "🌊",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -4874,7 +4874,7 @@
         "高级",
         "Stephen Boyd & Lieven Vandenberghe"
       ],
-      "icon": "🧮",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 90
@@ -4892,7 +4892,7 @@
         "入门",
         "Stephen Boyd & Lieven Vandenberghe"
       ],
-      "icon": "🔢",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -4910,7 +4910,7 @@
         "进阶",
         "William Stein"
       ],
-      "icon": "🔐",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 75
@@ -4928,7 +4928,7 @@
         "高级",
         "OpenStax (Rice University)"
       ],
-      "icon": "🧪",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 76
@@ -4946,7 +4946,7 @@
         "进阶",
         "OpenStax (Rice University)"
       ],
-      "icon": "🦠",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 75
@@ -4964,7 +4964,7 @@
         "进阶",
         "Georgia State University"
       ],
-      "icon": "🗺️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -4982,7 +4982,7 @@
         "入门",
         "爱比克泰德"
       ],
-      "icon": "🗺️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -5000,7 +5000,7 @@
         "进阶",
         "马基雅维利"
       ],
-      "icon": "👑",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -5018,7 +5018,7 @@
         "高级",
         "Thomas Hobbes"
       ],
-      "icon": "🐙",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -5036,7 +5036,7 @@
         "高级",
         "John Locke"
       ],
-      "icon": "🏛️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -5054,7 +5054,7 @@
         "高级",
         "Hamilton, Madison & Jay"
       ],
-      "icon": "📜",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -5072,7 +5072,7 @@
         "入门",
         "Thomas Paine"
       ],
-      "icon": "🔥",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -5090,7 +5090,7 @@
         "高级",
         "周代卜官（辑）"
       ],
-      "icon": "☯️",
+      "icon": "",
       "bg": "",
       "tool": "中英",
       "hot": 86
@@ -5108,7 +5108,7 @@
         "入门",
         "L. Frank Baum"
       ],
-      "icon": "🌪️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -5126,7 +5126,7 @@
         "入门",
         "L. M. Montgomery"
       ],
-      "icon": "🌼",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -5144,7 +5144,7 @@
         "入门",
         "Frances Hodgson Burnett"
       ],
-      "icon": "🌷",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -5162,7 +5162,7 @@
         "入门",
         "Louisa May Alcott"
       ],
-      "icon": "🌸",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -5180,7 +5180,7 @@
         "入门",
         "Charles Dickens"
       ],
-      "icon": "🔔",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -5198,7 +5198,7 @@
         "进阶",
         "Jane Austen"
       ],
-      "icon": "💌",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -5216,7 +5216,7 @@
         "进阶",
         "Charlotte Brontë"
       ],
-      "icon": "🕯️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -5234,7 +5234,7 @@
         "进阶",
         "Emily Brontë"
       ],
-      "icon": "🏔️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -5252,7 +5252,7 @@
         "进阶",
         "Oscar Wilde"
       ],
-      "icon": "🎩",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -5270,7 +5270,7 @@
         "高级",
         "Joseph Conrad"
       ],
-      "icon": "🕯️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -5288,7 +5288,7 @@
         "进阶",
         "Alexandre Dumas"
       ],
-      "icon": "⚔️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 89
@@ -5306,7 +5306,7 @@
         "进阶",
         "Alexandre Dumas"
       ],
-      "icon": "🗡️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -5324,7 +5324,7 @@
         "入门",
         "Jules Verne"
       ],
-      "icon": "🚢",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -5342,7 +5342,7 @@
         "入门",
         "Jules Verne"
       ],
-      "icon": "🎈",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -5360,7 +5360,7 @@
         "入门",
         "Arthur Conan Doyle"
       ],
-      "icon": "🐕",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 86
@@ -5378,7 +5378,7 @@
         "入门",
         "Rudyard Kipling"
       ],
-      "icon": "🐯",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -5396,7 +5396,7 @@
         "进阶",
         "Nathaniel Hawthorne"
       ],
-      "icon": "🔴",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -5414,7 +5414,7 @@
         "进阶",
         "Voltaire"
       ],
-      "icon": "⚔️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -5432,7 +5432,7 @@
         "进阶",
         "Jonathan Swift"
       ],
-      "icon": "🏴‍☠️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -5450,7 +5450,7 @@
         "入门",
         "Daniel Defoe"
       ],
-      "icon": "🏝️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -5468,7 +5468,7 @@
         "进阶",
         "John Bunyan"
       ],
-      "icon": "🛤️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -5486,7 +5486,7 @@
         "高级",
         "George Eliot"
       ],
-      "icon": "🏘️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -5504,7 +5504,7 @@
         "进阶",
         "Charles Dickens"
       ],
-      "icon": "🍲",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -5522,7 +5522,7 @@
         "进阶",
         "Charles Dickens"
       ],
-      "icon": "📖",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -5540,7 +5540,7 @@
         "进阶",
         "Charles Dickens"
       ],
-      "icon": "🕯️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -5558,7 +5558,7 @@
         "进阶",
         "Charlotte Perkins Gilman"
       ],
-      "icon": "📜",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -5576,7 +5576,7 @@
         "进阶",
         "Frederick Douglass"
       ],
-      "icon": "⛓️",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -5594,7 +5594,7 @@
         "高级",
         "W.E.B. Du Bois"
       ],
-      "icon": "🎻",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -5612,7 +5612,7 @@
         "进阶",
         "蒲松龄"
       ],
-      "icon": "🦊",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 88
@@ -5630,7 +5630,7 @@
         "进阶",
         "吴敬梓"
       ],
-      "icon": "🎭",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 83
@@ -5648,7 +5648,7 @@
         "入门",
         "Washington Irving"
       ],
-      "icon": "🎃",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 80
@@ -5666,7 +5666,7 @@
         "入门",
         "Kenneth Grahame"
       ],
-      "icon": "🦡",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 82
@@ -5684,7 +5684,7 @@
         "入门",
         "Hans Christian Andersen"
       ],
-      "icon": "🦢",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -5702,7 +5702,7 @@
         "入门",
         "Robert Louis Stevenson"
       ],
-      "icon": "🧪",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 84
@@ -5720,7 +5720,7 @@
         "入门",
         "H.G. Wells"
       ],
-      "icon": "🛸",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 85
@@ -5738,7 +5738,7 @@
         "入门",
         "H.G. Wells"
       ],
-      "icon": "🫥",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -5756,7 +5756,7 @@
         "入门",
         "H.G. Wells"
       ],
-      "icon": "🐆",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 79
@@ -5774,7 +5774,7 @@
         "入门",
         "Rudyard Kipling"
       ],
-      "icon": "🐘",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 78
@@ -5792,7 +5792,7 @@
         "高级",
         "James Joyce"
       ],
-      "icon": "🎶",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 83
@@ -5810,7 +5810,7 @@
         "高级",
         "Thomas Robert Malthus"
       ],
-      "icon": "👥",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 79
@@ -5828,7 +5828,7 @@
         "高级",
         "Thorstein Veblen"
       ],
-      "icon": "💎",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 81
@@ -5846,7 +5846,7 @@
         "入门",
         "Eric Jorgenson 编"
       ],
-      "icon": "🧭",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 87
@@ -5864,7 +5864,7 @@
         "进阶",
         "Charlie Munger"
       ],
-      "icon": "🧠",
+      "icon": "",
       "bg": "",
       "tool": "英文",
       "hot": 88
@@ -5883,7 +5883,7 @@
         "进阶",
         "Datawhale"
       ],
-      "icon": "🍽️",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 92
@@ -5902,7 +5902,7 @@
         "进阶",
         "Datawhale"
       ],
-      "icon": "🔧",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 88
@@ -5920,7 +5920,7 @@
         "进阶",
         "Datawhale"
       ],
-      "icon": "📚",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 86
@@ -5939,7 +5939,7 @@
         "进阶",
         "Datawhale"
       ],
-      "icon": "🚀",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 89
@@ -5958,7 +5958,7 @@
         "进阶",
         "Datawhale"
       ],
-      "icon": "🤗",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 84
@@ -5977,7 +5977,7 @@
         "进阶",
         "Datawhale"
       ],
-      "icon": "🎮",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 93
@@ -5995,7 +5995,7 @@
         "入门",
         "Datawhale"
       ],
-      "icon": "🔬",
+      "icon": "",
       "bg": "",
       "tool": "中文",
       "hot": 80
@@ -6005,62 +6005,62 @@
     {
       "key": "agent",
       "label": "AI Agent",
-      "icon": "🤖"
+      "icon": ""
     },
     {
       "key": "llm",
       "label": "大模型 LLM",
-      "icon": "🧠"
+      "icon": ""
     },
     {
       "key": "dlml",
       "label": "深度学习 / 机器学习",
-      "icon": "📊"
+      "icon": ""
     },
     {
       "key": "code",
       "label": "编程语言",
-      "icon": "💻"
+      "icon": ""
     },
     {
       "key": "cs",
       "label": "计算机核心",
-      "icon": "🏛️"
+      "icon": ""
     },
     {
       "key": "eng",
       "label": "工程实践",
-      "icon": "⚙️"
+      "icon": ""
     },
     {
       "key": "math",
       "label": "数学",
-      "icon": "🔢"
+      "icon": ""
     },
     {
       "key": "science",
       "label": "科学通识",
-      "icon": "🔬"
+      "icon": ""
     },
     {
       "key": "psych",
       "label": "心理与认知",
-      "icon": "💭"
+      "icon": ""
     },
     {
       "key": "philosophy",
       "label": "哲学与思想",
-      "icon": "☯️"
+      "icon": ""
     },
     {
       "key": "lit",
       "label": "文学与人文",
-      "icon": "📖"
+      "icon": ""
     },
     {
       "key": "econ",
       "label": "经济与商业",
-      "icon": "💼"
+      "icon": ""
     }
   ]
 }
