@@ -1,7 +1,7 @@
 # 开源书籍宝库
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-345-2563eb)](https://soycodetrail.github.io/ai-books-treasury/)
+[![Items](https://img.shields.io/badge/items-428-2563eb)](https://soycodetrail.github.io/ai-books-treasury/)
 [![Categories](https://img.shields.io/badge/categories-12-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/ai-books-treasury/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-12 10:34:26 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-12 14:40:29 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,17 +24,17 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（345 个精选条目 / 12 个分类）
+## 内容导航（428 个精选条目 / 12 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/ai-books-treasury/)中按关键字与标签即时筛选。
 
-- [AI Agent](#cat-ai-agent)（18）
-- [大模型 LLM](#cat-大模型-llm)（33）
-- [深度学习 / 机器学习](#cat-深度学习-机器学习)（42）
-- [编程语言](#cat-编程语言)（41）
-- [计算机核心](#cat-计算机核心)（32）
-- [工程实践](#cat-工程实践)（18）
-- [数学](#cat-数学)（25）
+- [AI Agent](#cat-ai-agent)（44）
+- [大模型 LLM](#cat-大模型-llm)（45）
+- [深度学习 / 机器学习](#cat-深度学习-机器学习)（60）
+- [编程语言](#cat-编程语言)（59）
+- [计算机核心](#cat-计算机核心)（35）
+- [工程实践](#cat-工程实践)（20）
+- [数学](#cat-数学)（29）
 - [科学通识](#cat-科学通识)（14）
 - [心理与认知](#cat-心理与认知)（10）
 - [哲学与思想](#cat-哲学与思想)（21）
@@ -45,51 +45,105 @@
 
 <a id="cat-ai-agent" name="cat-ai-agent"></a>
 
-### AI Agent（18）
+### AI Agent（44）
 
 - [深入理解 AI Agent：设计原理与工程实践](https://github.com/bojieli/ai-agent-book) — 围绕「Agent = LLM + 上下文 + 工具」核心公式，10 章从原理讲到工程实战，正文、配图、108 个配套实验全部开源，曾登 GitHub Trending。  
   标签：Agent 架构 / 上下文工程 / 开源实验 / 中文 / 进阶
+- [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) — Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1  
+  标签：Python / agent / agent-development / ai-agent / 英文
 - [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) — Anthropic 官方 Agent 构建指南：区分 workflow 与 agent 两种形态，倡导「从简单组合开始」的工作流优先设计哲学，业界引用最广的 Agent 设计参考。  
   标签：Anthropic 官方 / 设计模式 / 必读指南 / 英文 / 进阶
+- [ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) — In-depth tutorials on LLMs, RAGs and real-world AI agent applications.  
+  标签：Jupyter Notebook / agents / ai / llms / 英文
+- [book-to-skill](https://github.com/virgiliojr94/book-to-skill) — Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.  
+  标签：Python / agent-skills / ai-agents / book-to-skill / 英文
 - [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) — 微软官方 Agent 入门课程书：11 节课从基础概念到工具使用、规划、多 Agent 与生产部署，每课含视频、文字与代码示例。  
   标签：微软官方 / 入门友好 / 配套代码 / 中英 / 入门
+- [CV](https://github.com/AccumulateMore/CV) — （已完结）超级全面的 深度学习 笔记【土堆 Pytorch】【李沐 动手学深度学习】【吴恩达 深度学习】【大飞 大模型Agent】  
+  标签：Jupyter Notebook / agent / agents / book / 中文
+- [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) — Harness engineering beginner tutorial, from 0 to 1  
+  标签：TypeScript / agent / agentic / agentic-ai / 英文
 - [12-Factor Agents](https://github.com/humanlayer/12-factor-agents) — 借鉴 12-Factor App 方法论总结的 Agent 工程十二原则：上下文即状态、拥有自己的循环、把失败当输入，生产级 Agent 设计的必读小册子。  
   标签：工程方法论 / 生产实践 / 高星开源 / 英文 / 进阶
 - [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — Anthropic 官方上下文工程长文：把「提示工程」升级为系统级的上下文管理方法论，Agent 时代最重要的一篇工程文章之一。  
   标签：上下文工程 / Anthropic 官方 / 方法论 / 英文 / 高级
+- [AgentGuide](https://github.com/adongwanai/AgentGuide) — AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型  
+  标签：MDX / agentic-rl / agenticrag / ai-agent / 中文
 - [Claude Code: Best Practices](https://www.anthropic.com/engineering/claude-code-best-practices) — Anthropic 官方 Coding Agent 最佳实践：探索-规划-编码-提交工作流、上下文管理与权限策略，被广泛效仿的 Agentic Coding 操作手册。  
   标签：Agentic Coding / 官方实践 / 工作流 / 英文 / 进阶
 - [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/) — 前 OpenAI 安全研究副总裁的 Agent 领域名篇：系统阐述「规划 + 记忆 + 工具使用」三要素框架，被公认为 Agent 领域最重要的综述文章之一。  
   标签：经典综述 / 三要素框架 / 引用率极高 / 英文 / 高级
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) — MCP 服务器生态第一索引（数万星）：数千个现成的 Model Context Protocol 服务器分类收录，给 Agent 装手脚的第一站。  
   标签：MCP 生态 / 超高星标 / 第一索引 / 英文 / 入门
+- [awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) — A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文  
+  标签：Python / agentic-ai / agentic-workflows / ai-agent / 中文
+- [awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources) — 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources.  
+  标签：awesome-list / book / course / GitHub精选 / 中文
 - [How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system) — Anthropic 官方多 Agent 系统工程复盘：Research 功能的架构设计、prompt 工程、并行 Agent 编排与踩坑教训，生产级多 Agent 的第一手资料。  
   标签：Anthropic 官方 / 多 Agent / 工程复盘 / 英文 / 高级
 - [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) — Hugging Face 官方免费 Agent 认证课程：以 smolagents 框架为主线，覆盖工具调用、观察与行动空间、多 Agent 协作与评估。  
   标签：免费认证 / 实战框架 / HF 官方 / 英文 / 进阶
 - [AI Engineering（配套资源库）](https://github.com/chiphuyen/aie-book) — 《AI Engineering》官方配套仓库：芯片级讲透 AI 应用工程的评测、RAG、微调与推理优化，含全部笔记、案例与更新资料。  
   标签：AI 工程 / 评测体系 / Chip Huyen / 英文 / 高级
+- [ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero) — 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径 + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0  
+  标签：Python / agent / agent-framework / agentic-ai / 中文
 - [A Practical Guide to Building Agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf) — OpenAI 官方 Agent 构建实战手册：以单次会话 Agent 为起点，讲解护栏设计、人机协同接管与渐进式落地路线。  
   标签：OpenAI 官方 / 实战手册 / 免费 PDF / 英文 / 进阶
+- [ai-agents-from-scratch](https://github.com/pguso/ai-agents-from-scratch) — Demystify AI agents by building them yourself. Local LLMs, no black boxes, real understanding of function calling, memory, and ReAct patterns.  
+  标签：JavaScript / ai-agents / educational / function-calling / 英文
+- [AIGC-Interview-Book](https://github.com/WeThinkIn/AIGC-Interview-Book) — 【三年面试五年模拟】AIGC/LLM/AI Agent算法工程师面试资源平台。涵盖AIGC、LLM大模型、AI Agent、具身智能、传统深度学习、计算机视觉、自然语言处理、自动驾驶、机器学习、强化学习、大数据挖掘、世界模型、元宇宙、AGI等AI行业面试笔试干货经验与核心跨周期知识。  
+  标签：Python / ai-agent / aigc / computer-vision / 中文
+- [awesome-openclaw-tutorial](https://github.com/xianyu110/awesome-openclaw-tutorial) — OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部  
+  标签：Shell / agent-skills / ai-agent / ai-assistant / 中文
+- [claude-code-book](https://github.com/lintsinghua/claude-code-book) — 《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站：  
+  标签：Python / agent / agent-architecture / ai-agent / 中文
 - [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) — Anthropic 官方 Agent Skills 工程解析：如何用可组合的技能包扩展 Agent 能力，Skill 设计思想的权威出处。  
   标签：Anthropic 官方 / Agent Skills / 工程设计 / 英文 / 进阶
+- [hermes-agent-orange-book](https://github.com/alchaincyf/hermes-agent-orange-book) — Hermes Agent 从入门到精通 · 橙皮书系列 · Nous Research 开源 AI Agent 框架实战指南  
+  标签：Python / agent-framework / ai-agents / ebook / 中文
+- [AI_Tutorial](https://github.com/cbamls/AI_Tutorial) — 大厂发布的AI落地实践、顶尖实验室的最新论文、工业界的真实踩坑记录  
+  标签：ai-agent / artificial-intelligence / artificial-intelligence-algorithms / GitHub精选 / 中文
+- [Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) — Synapsa Commons: free, hands-on AI courses that run anywhere (Colab, Kaggle, Binder, Codespaces, Jupyter). EU AI Act conformity evidence, model validation, pred  
+  标签：Python / ai-agents / ai-governance / artificial-intelligence / 英文
 - [GenAI Agents: 设计模式与实现合集](https://github.com/NirDiamant/GenAI_Agents) — 数十个从简到繁的 GenAI Agent 实现配方：基础 Agent、工作流、多 Agent 团队与高级图编排，每个配方都有可运行代码与详细讲解。  
   标签：配方合集 / 可运行代码 / 循序渐进 / 英文 / 进阶
+- [harness-books](https://github.com/wquguru/harness-books) — Harness engineering in two books: constraints, query loops, context governance and multi-agent verification in Claude Code and Codex. harness-books.agentway.dev  
+  标签：Python / agentic-ai / ai-agents / ai-engineering / 英文
 - [A Survey on LLM-based Autonomous Agents](https://arxiv.org/abs/2308.11432) — 被引最多的 LLM Agent 综述之一：系统梳理 Agent 的构建、评估与应用全景，学术界对该领域最完整的地图。  
   标签：顶会综述 / 领域地图 / 高引论文 / 英文 / 高级
+- [AI-Agents-Projects-Tutorials](https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials) — Multi-agent systems, memory, planning, reasoning loops  
+  标签：Jupyter Notebook / agent-skills / agentic-ai / agentic-ai-development / 英文
+- [deepagents-in-action](https://github.com/datawhalechina/deepagents-in-action) — 《Deep Agents 实战》—— LangChain 官方大使出品，基于 LangChain / LangGraph 生态，从零构建生产级 AI Agent 的完整指南  
+  标签：Jupyter Notebook / agentic-ai / ai-agents / astro / 中文
+- [translate-book](https://github.com/deusyu/translate-book) — An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language  
+  标签：Python / agent-skills / ai-translation / book-translation / 英文
 - [LLM Agents 开放课程](https://llmagents-learning.org) — 伯克利推出的 LLM Agents 大规模公开课：业界顶尖研究者系列讲座 + 实战竞赛，覆盖推理、规划、工具使用与多 Agent 前沿。  
   标签：伯克利 / 公开课 / 前沿讲座 / 英文 / 进阶
 - [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) — AI Agent 框架与项目的权威清单：AutoGen、CrewAI、LangGraph 等数十个框架分类对比，选型前先看这里。  
   标签：框架清单 / 选型参考 / 社区维护 / 英文 / 入门
+- [generative_ai_with_langchain](https://github.com/benman1/generative_ai_with_langchain) — Build production-ready LLM applications and advanced agents using Python, LangChain, and LangGraph. This is the companion repository for the book on generative  
+  标签：Jupyter Notebook / agent / chatgpt / claude / 英文
+- [bookleme](https://github.com/bookleme/bookleme) — 读了么（BookLeme）· 把一本书编译成 Agent Skill —— 双引擎 + 可插拔体裁插件 + 逐字忠实度回验  
+  标签：Python / agent-skills / book-to-skill / document-processing / 中文
+- [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) — The honest edge layer for Kalshi prediction markets - an agent-native toolkit (CLI, MCP server, Claude skill) that measures whether you actually beat the book i  
+  标签：Python / agentic-ai / ai-agents / ai-trading / 英文
+- [show-me-the-story](https://github.com/Nigh/show-me-the-story) — <10 MB — self-hosted AI novel writer in a single Go binary with a web UI. Turn ideas into outlines and chapters with review, foreshadowing, fact-checking, and f  
+  标签：Go / agent / ai-writing / creative-writing / 英文
+- [ragbook-notebooks](https://github.com/towardsai/ragbook-notebooks) — Repository for the "Building LLMs for Production" book by Towards AI.  
+  标签：Jupyter Notebook / agent / agents / ai / 英文
+- [RecSys-Industrial-Book](https://github.com/jhljx/RecSys-Industrial-Book) — 《推荐系统：工业架构与核心算法》AI Native 书稿｜章节 PDF、知识地图与本地学习 Agent， 网址：https://jhljx.github.io/RecSys-Industrial-Book/  
+  标签：Python / agent-skill / ai / ai-agent-tools / 中文
 - [Anthropic 官方 AI 课程](https://github.com/anthropics/courses) — Anthropic 官方教育课程，涵盖 Claude 与大模型应用开发、提示工程与 Agent 构建，配套练习与示例，官方免费。  
   标签：Anthropic / Claude / 官方课程 / Agent / 英文
 
 <a id="cat-大模型-llm" name="cat-大模型-llm"></a>
 
-### 大模型 LLM（33）
+### 大模型 LLM（45）
 
 - [Build a Large Language Model (From Scratch)](https://github.com/rasbt/LLMs-from-scratch) — 从零用 PyTorch 手写一个类 GPT 大模型：注意力机制、预训练、微调一网打尽，GitHub 5 万+ 星，理解 LLM 内部原理的最佳实践书。  
   标签：从零实现 / PyTorch / 高星开源 / 英文 / 高级
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — Learn AI Engineering! Learn it. Build it. Ship it for others.  
+  标签：Python / agents / ai / ai-agents / 英文
 - [LLM Course](https://github.com/mlabonne/llm-course) — GitHub 6 万+ 星的 LLM 系统学习路线：从数学与神经网络基础，到预训练、后训练、量化与部署，配套 Colab 实验笔记本。  
   标签：学习路线 / 配套实验 / 超高星标 / 英文 / 进阶
 - [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) — 前 Tesla AI 总监 / OpenAI 创始成员的免费课程：从手写 micrograd 反向传播到复现 GPT，被誉为理解大模型内部原理的第一课。  
@@ -98,6 +152,8 @@
   标签：微软官方 / 21 课体系 / 入门首选 / 中英 / 入门
 - [Prompt Engineering Guide](https://www.promptingguide.ai) — 业界最全的提示工程开源指南：从零样本、思维链到 ReAct 与 RAG 提示策略，配套 30+ 论文与 Notebook，多语言版本含中文。  
   标签：提示工程 / 论文合集 / 持续更新 / 中英 / 入门
+- [easy-vibe](https://github.com/datawhalechina/easy-vibe) — Vibe Coding 101｜Your First Course For AI Product Builders.  
+  标签：JavaScript / agent / ai / coding / 英文
 - [self-llm：开源大模型食用指南](https://github.com/datawhalechina/self-llm) — 手把手部署与微调开源大模型的实操手册：环境配置、推理部署、LoRA 微调、量化全流程跑通，中文社区开源 LLM 入门第一站。  
   标签：Datawhale / 微调 / 部署 / 实操 / 中文
 - [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) — 图解 Transformer 的传世名篇：用精致的动图与插画把自注意力、多头机制讲得人人能懂，全球 LLM 学习者的第一篇「必读图解」。  
@@ -110,40 +166,60 @@
   标签：HF 官方 / 生态主线 / 免费 / 英文 / 入门
 - [The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/) — 哈佛 NLP 名篇：逐行用 PyTorch 复现「Attention Is All You Need」，一边读论文一边看代码，理解 Transformer 实现细节的最佳材料。  
   标签：逐行实现 / 论文复现 / 哈佛出品 / 英文 / 高级
+- [llm_engineering](https://github.com/ed-donner/llm_engineering) — Repo to accompany my mastering LLM engineering course  
+  标签：Jupyter Notebook / GitHub精选 / 英文 / 入门 / ed-donner
 - [llm-universe：LLM 应用开发指南](https://github.com/datawhalechina/llm-universe) — 面向应用层的大模型开发课：Prompt 工程、RAG 检索增强、LangChain 框架、向量数据库，从调用 API 到搭出完整应用。  
   标签：Datawhale / RAG / LangChain / 应用开发 / 中文
+- [llm-zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) — LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your  
+  标签：Jupyter Notebook / GitHub精选 / 英文 / 入门 / DataTalksClub
 - [OpenAI Cookbook](https://github.com/openai/openai-cookbook) — OpenAI 官方示例库： embeddings、RAG、函数调用、评估等数百个可运行 Notebook，用 API 构建的实际问题参考答案。  
   标签：官方示例 / Notebook / 实用配方 / 英文 / 进阶
 - [AI for Beginners](https://github.com/microsoft/AI-For-Beginners) — 微软官方 12 周 24 课 AI 入门课程，覆盖生成式 AI、计算机视觉、NLP、机器人与伦理，每课含课程、代码与测验。  
   标签：Microsoft / AI 入门 / 官方课程 / 免费 / 英文
 - [happy-llm：从零训练大模型](https://github.com/datawhalechina/happy-llm) — 从 Transformer 手写开始到完整预训练/微调一个小型 LLM：每一步代码可跑、实验可复现，理解大模型内部原理的最佳中文实践课。  
   标签：Datawhale / 预训练 / 手写实现 / 可复现 / 中文
+- [llm-twin-course](https://github.com/itsdecodingai/llm-twin-course) — 𝗟𝗲𝗮𝗿𝗻 for 𝗳𝗿𝗲𝗲 how to 𝗯𝘂𝗶𝗹𝗱 an end-to-end 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻-𝗿𝗲𝗮𝗱𝘆 𝗟𝗟𝗠 & 𝗥𝗔𝗚 𝘀𝘆𝘀𝘁𝗲𝗺 using 𝗟𝗟𝗠𝗢𝗽𝘀 best practices: ~ 𝘴𝘰𝘶  
+  标签：Python / aws / bytewax / comet-ml / 英文
 - [Prompt Engineering Guide (OpenAI Docs)](https://platform.openai.com/docs/guides/prompt-engineering) — OpenAI 官方提示工程指南：六条核心策略与战术拆解，配可复制示例，所有用 GPT 系模型的工程参照系。  
   标签：OpenAI 官方 / 策略战术 / 权威参照 / 英文 / 入门
 - [Stanford CS336: Language Modeling from Scratch](https://stanford-cs336.github.io) — 斯坦福最新硬核课程：从零构建语言模型的每一个组件——tokenizer、架构、训练系统与数据，追问「为什么是这样」的原理课。  
   标签：从零构建 / 硬核原理 / 新课标杆 / 英文 / 高级
+- [tiny-llm](https://github.com/skyzh/tiny-llm) — learn LLM inference system on Apple Silicon for systems engineers: build a tiny vLLM + Qwen  
+  标签：Python / course / large-language-model / llm / 英文
 - [AI Canon](https://a16z.com/ai-canon/) — 顶级风投 a16z 精选的 AI 技术经典阅读清单：Transformer 以来的关键论文、顶级课程与博客，按主题组织，业内公认的「AI 必读地图」。  
   标签：必读清单 / 论文地图 / a16z / 英文 / 高级
 - [Learn Prompting](https://learnprompting.org) — 最早也最全面的免费提示工程开源课程：从零基础到高级技术，多语言版本含中文，GitHub 数万星。  
   标签：开源课程 / 多语言 / 从零到高阶 / 中英 / 入门
+- [aicodeguide](https://github.com/automata/aicodeguide) — AI Code Guide is a roadmap to start coding with AI  
+  标签：ai / aicode / aicoding / GitHub精选 / 英文
 - [Hands-On Large Language Models（配套资源库）](https://github.com/HandsOnLLM/hands-on-llm) — 《动手学大语言模型》官方配套仓库：图解派大牛 Jay Alammar 与 BERTopic 作者合著，覆盖语义搜索、RAG 与微调的全部 Notebook。  
   标签：图解风格 / 配套 Notebook / O'Reilly / 英文 / 进阶
 - [Prompt Engineering 白皮书](https://www.kaggle.com/whitepaper-prompt-engineering) — Google 官方提示工程白皮书：系统梳理零样本、少样本、CoT、ReAct、自洽性等主流技术及参数调优，Kaggle 免费下载。  
   标签：Google 官方 / 白皮书 / 技术全景 / 英文 / 进阶
+- [second-brain-ai-assistant-course](https://github.com/itsdecodingai/second-brain-ai-assistant-course) — Learn to build your Second Brain AI assistant with LLMs, agents, RAG, fine-tuning, LLMOps and AI systems techniques.  
+  标签：Jupyter Notebook / agents / ai-systems / data-engineering / 英文
 - [so-large-llm：大模型基础](https://github.com/datawhalechina/so-large-llm) — 大模型系统化理论课：发展历程、Transformer 原理、训练技术、评估与对齐，配 happy-llm 实践食用，理论与代码双轨并进。  
   标签：Datawhale / LLM 理论 / 体系课 / 中文 / 进阶
 - [The Illustrated GPT-2](https://jalammar.github.io/illustrated-gpt2/) — 图解 GPT-2：与图解 Transformer 齐名的续作，把自回归生成的每一步可视化，理解 LLM 推理过程的最佳读物。  
   标签：图解系列 / 自回归 / 经典名篇 / 英文 / 进阶
+- [zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) — Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang source and land your firs  
+  标签：Python / cuda / datawhale / inference-engine / 英文
 - [Prompt Engineering Techniques](https://github.com/NirDiamant/prompt_engineering) — 数十个提示工程技术 Notebook 合集：零样本、思维链、自洽性、ReAct 到最新推理时扩展技术，每个都配可运行示例与原理讲解。  
   标签：Notebook 合集 / 技术对照 / 实战导向 / 英文 / 进阶
+- [second-brain-os](https://github.com/undefined-ui/second-brain-os) — Guides and resources for AI engineers: an agents course, five handbooks, a hands-on second-brain project and a vetted reading list.  
+  标签：HTML / agent-skills / ai-agents / ai-engineering / 英文
 - [Stanford CS25: Transformers United](https://web.stanford.edu/class/cs25/) — 斯坦福传奇研讨课：Transformer 领域开创者们亲述各自方向的前沿，从注意力起源到具身智能，免费的学术盛宴。  
   标签：开创者讲座 / 前沿全景 / 免费公开 / 英文 / 高级
+- [ai-engineering-from-scratch-zh](https://github.com/fancyboi999/ai-engineering-from-scratch-zh) — Agent工程师最全学习路径 · 从零精通 AI 工程 · 20 阶段 542 课 · 中文全量翻译 + 配套站点 + 动画讲解视频 · 如何成为 AI Agent 工程师的修成指南  
+  标签：Python / agents / ai / ai-agents / 中文
 - [hugging-llm：HuggingFace 实战](https://github.com/datawhalechina/hugging-llm) — 围绕 HuggingFace 生态的中文实战教程：Transformers/Datasets/PEFT/Accelerate 全家桶用法，微调与部署自己的模型。  
   标签：Datawhale / HuggingFace / Transformers / 实战 / 中文
 - [Made With ML](https://madewithml.com) — 数十万工程师学过的免费 MLOps / LLM 系统课：以生产部署为主线讲机器学习工程全流程，业界口碑极佳。  
   标签：MLOps / 生产主线 / 免费课程 / 英文 / 进阶
 - [The Illustrated BERT](https://jalammar.github.io/illustrated-bert/) — 图解 BERT 与 ELMO：讲透双向编码与预训练-微调范式，NLP 预训练时代的入门必读图解。  
   标签：图解系列 / 预训练范式 / 经典名篇 / 英文 / 进阶
+- [tiny-vllm](https://github.com/jmaczan/tiny-vllm) — Build your own high performance LLM inference engine in C++ and CUDA - a smaller version of vLLM  
+  标签：C++ / ai / attention / batching / 英文
 - [The Full Stack LLM Bootcamp](https://fullstackdeeplearning.com/llm-bootcamp/) — 一天浓缩 LLM 应用工程全景的知名训练营讲义：从 Prompt 到 Ops，十二条主干讲座全部免费公开。  
   标签：工程全景 / 免费公开 / 浓缩精华 / 英文 / 进阶
 - [Brex's Prompt Engineering Guide](https://github.com/brexhq/prompt-engineering) — 金融科技公司 Brex 内部指南开源版：面向生产环境的务实提示工程原则与陷阱清单，工程团队口口相传。  
@@ -157,18 +233,34 @@
 
 <a id="cat-深度学习-机器学习" name="cat-深度学习-机器学习"></a>
 
-### 深度学习 / 机器学习（42）
+### 深度学习 / 机器学习（60）
 
 - [动手学深度学习 (Dive into Deep Learning)](https://zh.d2l.ai) — 中文世界影响力最大的深度学习开源教材：理论与可运行代码一一对应，覆盖 CV、NLP、优化与分布式，全球 500+ 所大学采用。  
   标签：李沐 / 中文经典 / 代码即教材 / 中文 / 进阶
+- [d2l-zh](https://github.com/d2l-ai/d2l-zh) — 《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。  
+  标签：Python / book / chinese / computer-vision / 中文
 - [An Introduction to Statistical Learning (ISL)](https://www.statlearning.com) — 统计学习入门的世界标准教材：官方免费提供全书 PDF 与 R/Python 习题，被誉为机器学习入门的最佳第一本书。  
   标签：官方免费 PDF / 统计学习 / 入门首选 / 英文 / 入门
+- [deeplearningbook-chinese](https://github.com/exacity/deeplearningbook-chinese) — Deep Learning Book Chinese Translation  
+  标签：TeX / GitHub精选 / 英文 / 进阶 / exacity
+- [cs249r_book](https://github.com/harvard-edge/cs249r_book) — Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai  
+  标签：Python / agentic-ai / ai-agents / artificial-intelligence / 英文
+- [d2l-en](https://github.com/d2l-ai/d2l-en) — Interactive deep learning book with multi-framework code, math, and discussions. Adopted at 500 universities from 70 countries including Stanford, MIT, Harvard,  
+  标签：Python / book / computer-vision / data-science / 英文
 - [Dive into Deep Learning (English)](https://d2l.ai) — 《动手学深度学习》英文原版：PyTorch / TensorFlow / JAX 三框架代码并存，Cambridge Press 出版的交互式教科书。  
   标签：三大框架 / 剑桥出版 / 交互式 / 英文 / 进阶
 - [easy-rl：动手学强化学习](https://github.com/datawhalechina/easy-rl) — 国内人气最高的 RL 中文教程：从动态规划到 DQN/PPO/SAC，理论与代码逐章对照，配套蘑菇书笔记，深度强化学习入门标配。  
   标签：Datawhale / 强化学习 / 蘑菇书 / 代码对照 / 中文
 - [Practical Deep Learning for Coders](https://course.fast.ai) — 全球最著名的实战深度学习课程：从训练一个图像分类器开始自顶向下学习，配套 fastbook 全部免费，改变了无数人的职业轨迹。  
   标签：fast.ai / 自顶向下 / 免费课程 / 英文 / 入门
+- [awesome-nlp](https://github.com/keon/awesome-nlp) — :book: A curated list of resources dedicated to Natural Language Processing (NLP)  
+  标签：awesome / awesome-list / deep-learning / GitHub精选 / 英文
+- [deep-learning-with-python-notebooks](https://github.com/fchollet/deep-learning-with-python-notebooks) — Jupyter notebooks for the code samples of the book "Deep Learning with Python"  
+  标签：Jupyter Notebook / GitHub精选 / 英文 / 进阶 / fchollet
+- [ml-engineering](https://github.com/stas00/ml-engineering) — Machine Learning Engineering Open Book  
+  标签：Python / ai / debugging / gpus / 英文
+- [neural-networks-and-deep-learning](https://github.com/mnielsen/neural-networks-and-deep-learning) — Code samples for my book "Neural Networks and Deep Learning"  
+  标签：GitHub精选 / 英文 / 进阶 / mnielsen
 - [Pattern Recognition and Machine Learning (PRML)](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/) — 贝叶斯视角机器学习的圣经「PRML」：微软研究院官方提供全书免费 PDF，理论深度与习题质量的标杆。  
   标签：PRML 圣经 / 贝叶斯视角 / 官方免费 PDF / 英文 / 高级
 - [Practical Deep Learning（fastbook）](https://github.com/fastai/fastbook) — fastai 官方深度学习教材，全部章节以 Jupyter Notebook 呈现，边写代码边学计算机视觉 / NLP / 推荐 / 表格数据，配套免费课程视频。  
@@ -177,6 +269,20 @@
   标签：斯坦福 / CV 圣经 / 官方笔记 / 英文 / 进阶
 - [Deep Learning (花书)](https://www.deeplearningbook.org) — 深度学习奠基之作「花书」：由 GAN 之父与 Bengio 合著，数学基础与理论体系最完整，官方全文免费在线阅读。  
   标签：奠基经典 / 理论体系 / 免费全文 / 英文 / 高级
+- [Deep-Learning-with-TensorFlow-book](https://github.com/dragen1860/Deep-Learning-with-TensorFlow-book) — 深度学习入门开源书，基于TensorFlow 2.0案例实战。Open source Deep Learning book, based on TensorFlow 2.0 framework.  
+  标签：Jupyter Notebook / book / deeplearning / machinelearning / 中文
+- [mit-deep-learning-book-pdf](https://github.com/janishar/mit-deep-learning-book-pdf) — MIT Deep Learning Book in PDF format (complete and parts) by Ian Goodfellow, Yoshua Bengio and Aaron Courville  
+  标签：Java / book / chapter / clear / 英文
+- [mml-book.github.io](https://github.com/mml-book/mml-book.github.io) — Companion webpage to the book "Mathematics For Machine Learning"  
+  标签：Jupyter Notebook / GitHub精选 / 英文 / 进阶 / mml-book
+- [python-machine-learning-book](https://github.com/rasbt/python-machine-learning-book) — The "Python Machine Learning (1st edition)" book code repository and info resource  
+  标签：Jupyter Notebook / data-mining / data-science / logistic-regression / 英文
+- [pytorch-book](https://github.com/chenyuntc/pytorch-book) — PyTorch tutorials and fun projects including neural talk, neural style, poem writing, anime generation (《深度学习框架PyTorch：入门与实战》)  
+  标签：Jupyter Notebook / autograd / caption / charrnn / 中文
+- [Book4_Power-of-Matrix](https://github.com/Visualize-ML/Book4_Power-of-Matrix) — Book_4_《矩阵力量》 | 鸢尾花书：从加减乘除到机器学习；上架！  
+  标签：Jupyter Notebook / linear / linear-algebra / machine-learning / 中文
+- [Deep-Learning-Interview-Book](https://github.com/amusi/Deep-Learning-Interview-Book) — 深度学习面试宝典（含数学、机器学习、深度学习、计算机视觉、自然语言处理和SLAM等方向）  
+  标签：computer-vision / deep-learning / interview / GitHub精选 / 中文
 - [The Elements of Statistical Learning (ESL)](https://hastie.su.domains/ElemStatLearn/) — 统计学习理论的权威巨著「ESL」：斯坦福官方免费提供全书 PDF，与 ISL 配合食用——ISL 管入门，ESL 管深度。  
   标签：ESL / 官方免费 PDF / 理论权威 / 英文 / 高级
 - [Understanding Deep Learning](https://udlbook.github.io/udlbook/) — 近年口碑最好的深度学习教材之一：图示精美、推理严谨，从 MLP 讲到 Diffusion 与 Transformer，官方 PDF 与 Notebook 全部免费。  
@@ -185,6 +291,12 @@
   标签：邱锡鹏 / 高校教材 / 中文原创 / 中文 / 进阶
 - [Deep Learning Tuning Playbook](https://github.com/google-research/tuning_playbook) — 官方调参手册：如何系统地选择学习率、batch size 与训练策略，把「玄学调参」变成可执行的流程，业内口碑极高。  
   标签：调参方法论 / 官方出品 / 高星仓库 / 英文 / 高级
+- [Grokking-Deep-Learning](https://github.com/iamtrask/Grokking-Deep-Learning) — this repository accompanies the book "Grokking Deep Learning"  
+  标签：Jupyter Notebook / GitHub精选 / 英文 / 进阶 / iamtrask
+- [introduction_to_ml_with_python](https://github.com/amueller/introduction_to_ml_with_python) — Notebooks and code for the book "Introduction to Machine Learning with Python"  
+  标签：Jupyter Notebook / GitHub精选 / 英文 / 入门 / amueller
+- [machine-learning-yearning-cn](https://github.com/deeplearning-ai/machine-learning-yearning-cn) — Machine Learning Yearning 中文版 - 《机器学习训练秘籍》 - Andrew Ng 著  
+  标签：CSS / book / deep-learning / machine-learning / 中文
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) — Python 数据科学的免费圣经：NumPy、Pandas、Matplotlib 与 scikit-learn 全栈手册，作者官方全文免费在线。  
   标签：数据科学 / 全文免费 / Jupyter 版 / 英文 / 进阶
 - [Reinforcement Learning: An Introduction (2nd)](http://incompleteideas.net/book/the-book-2nd.html) — 强化学习领域的「圣经」第二版：从多臂老虎机到策略梯度与资格迹，官方免费开放全文，RL 学者的必经之路。  
@@ -246,34 +358,70 @@
 
 <a id="cat-编程语言" name="cat-编程语言"></a>
 
-### 编程语言（41）
+### 编程语言（59）
 
+- [free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) — :books: 免费的计算机编程类中文书籍，欢迎投稿  
+  标签：android / angular / books / GitHub精选 / 中文
 - [freeCodeCamp 开源课程](https://github.com/freeCodeCamp/freeCodeCamp) — 全球最大免费编程学习社区的完整开源课程：Web 开发、Python、数据分析、机器学习等认证路径，全部免费。  
   标签：freeCodeCamp / 编程入门 / 免费课程 / 认证 / 英文
+- [hello-algo](https://github.com/krahets/hello-algo) — 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现  
+  标签：Python / algo / algorithm / algorithms / 中文
 - [Python - 100 天从新手到大师](https://github.com/jackfrued/Python-100-Days) — 中文 Python 学习路线标杆：100 天从语法基础到 Web 开发、数据分析、爬虫与机器学习，配有完整笔记、代码与项目。  
   标签：Python / 中文教程 / 100 天 / 入门 / 中文
 - [JavaGuide（Java 面试与后端指南）](https://github.com/Snailclimb/JavaGuide) — 覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发的中文后端知识库，Java 面试事实标准之一。  
   标签：Java / 后端 / 面试 / 系统设计 / 中文
+- [rust-course](https://github.com/sunface/rust-course) — 什么？你敢放心的把后背交给 AI? 我赌你不敢，那就来学学 AI 时代最酷、最安全、最快的语言吧。本书拥有全面且深入的讲解、生动贴切的示例、德芙般丝滑的内容，这可能是目前最用心的 Rust 中文学习教程 / Book  
+  标签：Rust / book / chinese / course / 中文
+- [book](https://github.com/rust-lang/book) — The Rust Programming Language  
+  标签：Rust / book / mdbook / rust / 英文
 - [Full Stack Open](https://fullstackopen.com) — 赫尔辛基大学王牌免费课程：React、Node、GraphQL、TypeScript 到 React Native 与 CI/CD，质量堪比付费训练营。  
   标签：赫尔辛基大学 / 全栈路线 / 完全免费 / 英文 / 进阶
+- [mdBook](https://github.com/rust-lang/mdBook) — Create book from markdown files. Like Gitbook but implemented in Rust  
+  标签：Rust / GitHub精选 / 英文 / 进阶 / rust-lang
 - [You Don't Know JS Yet (系列)](https://github.com/getify/You-Dont-Know-JS) — JavaScript 领域最具影响力的开源书系第二版：作用域、this、原型、异步与 ES6+ 全部开源在 GitHub，吃透 JS 机制的必读系列。  
   标签：JS 机制 / 开源书系 / 面试必备 / 英文 / 进阶
 - [现代 JavaScript 教程](https://zh.javascript.info) — 全球最受欢迎的免费 JS 教程之一：从基础语法到事件循环与浏览器 API，讲解细致、习题丰富，官方中文版完全免费。  
   标签：官方中文 / 习题丰富 / 前端首选 / 中文 / 入门
+- [rust-clippy](https://github.com/rust-lang/rust-clippy) — A bunch of lints to catch common mistakes and improve your Rust code. Book: https://doc.rust-lang.org/clippy/  
+  标签：Rust / lint / rust / GitHub精选 / 英文
+- [rust-learning](https://github.com/ctjhoa/rust-learning) — A bunch of links to blog posts, articles, videos, etc for learning Rust  
+  标签：blog-article / book / hacktoberfest / GitHub精选 / 英文
 - [LearnCpp.com](https://www.learncpp.com) — 最好的免费 C++ 在线教程：从零到 C++20 系统覆盖，循序渐进+章末习题，社区公认的现代 C++ 入门标准。  
   标签：C++ 标准 / 现代教程 / 免费 / 英文 / 入门
 - [React 官方教程 (Learn React)](https://react.dev/learn) — 重写后的 React 官方文档 Learn 章节：以「描述 UI、管理状态、逃生舱口」三段式重构了学习曲线，官方推荐的唯一起点。  
   标签：React 官方 / 新文档 / 起点首选 / 英文 / 入门
 - [The Rust Programming Language](https://doc.rust-lang.org/book/) — Rust 官方教程「The Book」：所有权、借用检查、生命周期与并发模型的最佳入门读物，官方中文版同步开放。  
   标签：官方教程 / 中文版 / Rust 必读 / 中英 / 进阶
+- [zero-to-production](https://github.com/LukeMathWalker/zero-to-production) — Code for "Zero To Production In Rust", a book on API development using Rust.  
+  标签：Rust / book / rust / GitHub精选 / 英文
 - [Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook) — Python 数据科学手册全文 Notebook：NumPy、pandas、matplotlib 与 scikit-learn 四大工具实战，免费在线阅读。  
   标签：数据科学 / NumPy / pandas / 经典书 / 英文
+- [RustBooks](https://github.com/sger/RustBooks) — List of Rust books  
+  标签：programming-language / programming-rust / rust-book / GitHub精选 / 英文
 - [The Odin Project](https://www.theodinproject.com) — 全球最大的免费全栈开源课程之一：Web 开发从零到求职的完整路径，社区活跃，口碑极佳。  
   标签：开源课程 / 全栈路径 / 社区驱动 / 英文 / 入门
 - [Go by Example](https://gobyexample.com) — 以带注释的示例程序学 Go 的标杆站点：每个语言特性一个可运行例子，Go 官方文档都推荐的入门方式。  
   标签：示例驱动 / 官方推荐 / 免费 / 英文 / 入门
+- [Practical-Cryptography-for-Developers-Book](https://github.com/nakov/Practical-Cryptography-for-Developers-Book) — Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key Cryptosystems, RSA, Elliptic Curves, ECC,  
+  标签：CSS / aes / asymmetric-ciphers / book / 英文
+- [sidex](https://github.com/Sidenai/sidex) — VS Code rebuilt on Tauri. Same architecture, 96% smaller. Made by Kendall Booker  
+  标签：TypeScript / code-editor / electron-alternative / ide / 英文
 - [Web Development for Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) — 微软官方 Web 入门课程：24 节课覆盖 HTML/CSS/JavaScript 基础与生态，配quiz与项目，前端入门的标准免费路径。  
   标签：微软官方 / 24 课 / 前端入门 / 中英 / 入门
+- [bevy-cheatbook](https://github.com/bevy-cheatbook/bevy-cheatbook) — Unofficial Reference Book for the Bevy Game Engine  
+  标签：Rust / bevy / book / documentation / 英文
+- [free-science-books](https://github.com/EbookFoundation/free-science-books) — Inspired by free-programming-books, here's free-science-books  
+  标签：books / hacktoberfest / science-books / GitHub精选 / 英文
+- [perf-book](https://github.com/nnethercote/perf-book) — The Rust Performance Book  
+  标签：GitHub精选 / 英文 / 进阶 / nnethercote
+- [RustBook](https://github.com/QMHTMY/RustBook) — A book about Rust Data Structures and Algorithms.  
+  标签：Rust / GitHub精选 / 英文 / 进阶 / QMHTMY
+- [stump](https://github.com/stumpapp/stump) — A free and open source comics, manga and digital book server with OPDS support  
+  标签：TypeScript / books / comics / media-server / 英文
+- [async-book](https://github.com/rust-lang/async-book) — Asynchronous Programming in Rust  
+  标签：Shell / async-foundations / GitHub精选 / 英文 / 进阶
+- [code](https://github.com/rust-in-action/code) — Source code for the book Rust in Action  
+  标签：Rust / book / manning-publications / rust / 英文
 - [Eloquent JavaScript](https://eloquentjavascript.net) — JS 界的「文学编程」经典：把编程思想与语言机制写成一本引人入胜的书，内置在线沙箱可直接运行书中代码。  
   标签：在线沙箱 / 编程思想 / 免费全文 / 英文 / 进阶
 - [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests) — 用 TDD 学 Go 的开源名作：每个概念从写测试开始驱动实现，同时掌握 Go 与测试驱动开发，GitHub 数万星。  
@@ -333,7 +481,7 @@
 
 <a id="cat-计算机核心" name="cat-计算机核心"></a>
 
-### 计算机核心（32）
+### 计算机核心（35）
 
 - [Hello 算法](https://www.hello-algo.com) — GitHub 10 万+ 星的现象级开源数据结构与算法书：动画图解、一键运行、支持 12 种编程语言，中文世界最好的算法入门书。  
   标签：动画图解 / 12 种语言 / 超高星标 / 中文 / 入门
@@ -343,8 +491,12 @@
   标签：编程圣经 / MIT 经典 / HTML5 精排 / 英文 / 高级
 - [CS-Notes 技术面试基础知识](https://github.com/CyC2018/CS-Notes) — GitHub 18 万+ 星的计算机基础笔记：算法、操作系统、网络、面向对象、数据库与 Java 六大板块，中文校招备考的事实标准。  
   标签：面试笔记 / 八股文 / 超高星标 / 中文 / 进阶
+- [system-design-notes](https://github.com/liquidslr/system-design-notes) — Notes of the book System Desgin Interview - An Insider's Guide  
+  标签：GitHub精选 / 英文 / 入门 / liquidslr
 - [Operating Systems: Three Easy Pieces (OSTEP)](https://pages.cs.wisc.edu/~remzi/OSTEP/) — 最受欢迎的操作系统免费教材：以虚拟化、并发、持久化三个「简单片段」讲透 OS，官方全部章节免费 PDF，高校广泛采用。  
   标签：OS 圣经 / 免费 PDF / 三易片段 / 英文 / 高级
+- [os01](https://github.com/tuhdo/os01) — Bootstrap yourself to write an OS from scratch. A book for self-learner.  
+  标签：TeX / book / operating-system / GitHub精选 / 英文
 - [DDIA 逐章精读](https://github.com/Vonng/ddia) — 《Designing Data-Intensive Applications》高质量中文精读笔记：逐章解读数据系统设计精髓，分布式系统学习者的中文最优路径。  
   标签：DDIA / 分布式系统 / 中文精读 / 中文 / 高级
 - [LearnOpenGL](https://learnopengl.com) — 现代 OpenGL / 图形编程第一教程：从三角形到 PBR 渲染管线，代码与图解质量业界顶级，官方免费并有多语言翻译。  
@@ -369,6 +521,8 @@
   标签：免费 PDF / 证明严谨 / 新经典 / 英文 / 高级
 - [Pro Git (2nd Edition)](https://git-scm.com/book/zh/v2) — Git 官方推荐的开源圣经：从分支模型到 rebase、内部原理与自定义钩子，官方中文版完全免费，用 Git 的都应该读过。  
   标签：Git 圣经 / 官方中文 / 免费 / 中文 / 入门
+- [awesome-programming-books](https://github.com/zero-equals-false/awesome-programming-books) — A curated list of awesome programming books (Algorithms and data structures, Artificial intelligence, Software Architecture, Human–computer interaction, Operati  
+  标签：awesome / awesome-list / books / GitHub精选 / 英文
 - [Distributed Systems (3rd ed.)](https://www.distributed-systems.net) — Tanenbaum 系分布式系统教材：作者官方免费提供全书 PDF，覆盖架构、进程、通信、一致性与容错。  
   标签：分布式系统 / 免费 PDF / Tanenbaum / 英文 / 高级
 - [The Cryptopals Crypto Challenges](https://cryptopals.com) — 密码学攻防挑战的天花板：亲手攻破历史加密方案来理解「为什么不能自己发明密码学」，全行业公认的最强实践路径。  
@@ -402,10 +556,14 @@
 
 <a id="cat-工程实践" name="cat-工程实践"></a>
 
-### 工程实践（18）
+### 工程实践（20）
 
 - [System Design Primer](https://github.com/donnemartin/system-design-primer) — GitHub 29 万+ 星的系统设计学习宝典：可扩展性、一致性、负载均衡与经典题解，英文原版之外还有社区维护的中文翻译。  
   标签：系统设计 / 面试必备 / 超高星标 / 中英 / 高级
+- [expert_readed_books](https://github.com/0voice/expert_readed_books) — 2021年最新总结，推荐工程师合适读本，计算机科学，软件技术，创业，思想类，数学类，人物传记书籍  
+  标签：books / nginx / pdf / GitHub精选 / 中文
+- [software-architecture-books](https://github.com/mhadidg/software-architecture-books) — A comprehensive list of books on Software Architecture.  
+  标签：architecture / awesome / awesome-list / GitHub精选 / 英文
 - [Paul Graham Essays](https://www.paulgraham.com/articles.html) — YC 创始人的全部文集免费公开：《Beating the Averages》《Do Things That Don't Scale》等创业与技术思想名篇的原始出处。  
   标签：YC 创始人 / 思想名篇 / 全部免费 / 英文 / 进阶
 - [Refactoring.Guru 设计模式与重构](https://refactoringguru.cn) — 全网最直观的设计模式学习站：22 个设计模式与重构手法全部用漫画式图解呈现，官方中文版免费开放，Java/PHP/C++ 示例齐全。  
@@ -443,10 +601,12 @@
 
 <a id="cat-数学" name="cat-数学"></a>
 
-### 数学（25）
+### 数学（29）
 
 - [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/) — 凸优化的圣经：斯坦福传奇课程 EE364 配套教材，官方免费 PDF 与全部课件，ML/运筹/控制的共同地基。  
   标签：凸优化圣经 / 免费 PDF / EE364 配套 / 英文 / 高级
+- [Book3_Elements-of-Mathematics](https://github.com/Visualize-ML/Book3_Elements-of-Mathematics) — Book_3_《数学要素》 | 鸢尾花书：从加减乘除到机器学习；上架；欢迎继续纠错，纠错多的同学还会有赠书！  
+  标签：Jupyter Notebook / data-science / linear-algebra / machine-learning / 中文
 - [Introduction to Probability](https://projects.iq.harvard.edu/stat110/home) — 哈佛传奇课程 Stat 110 配套教材：官方免费提供全书 PDF 与全部课程视频，概率论直觉教学的天花板。  
   标签：哈佛 Stat110 / 免费 PDF / 直觉教学 / 英文 / 进阶
 - [Paul's Online Math Notes](https://tutorial.math.lamar.edu) — 被全球学生拯救过无数次的数学笔记站：代数、微积分 I-III、常微分方程全套讲义与习题答案，清晰程度超过多数教科书。  
@@ -455,14 +615,20 @@
   标签：Springer 开放 / 经典教材 / 理解本质 / 英文 / 高级
 - [Mathigon](https://mathigon.org) — 全球最美的交互数学教材：质数、图论、概率到欧几里得几何全部可拖拽可动手，被评价为「数学教科书的未来」。  
   标签：交互式 / 视觉之美 / 免费 / 英文 / 入门
+- [Book7_Visualizations-for-Machine-Learning](https://github.com/Visualize-ML/Book7_Visualizations-for-Machine-Learning) — Book_7_《机器学习》 | 鸢尾花书：从加减乘除到机器学习；欢迎批评指正  
+  标签：Jupyter Notebook / baysian / data-science / linear-algebra / 中文
 - [沉浸式线性代数 (Immersive Math)](http://immersivemath.com/ila/index.html) — 全球第一本「可交互图解」线性代数书：向量、矩阵变换全部可以拖动演示，直观理解线性代数的最佳在线读物。  
   标签：可交互图解 / 直观理解 / 免费在线 / 英文 / 入门
 - [Introduction to Applied Linear Algebra (VMLS)](https://web.stanford.edu/~boyd/vmls/) — Boyd 的应用线性代数入门：以数据科学应用为主线，不用微积分先讲清向量与矩阵的威力，官方免费 PDF。  
   标签：应用线性代数 / 免费 PDF / ML 地基 / 英文 / 入门
+- [awesome-AI-books](https://github.com/zslucky/awesome-AI-books) — Some awesome AI related books and pdfs for learning and downloading, also apply some playground models for learning  
+  标签：Jupyter Notebook / ai / algorithms / artificial-intelligence / 英文
 - [几何原本 (Euclid's Elements)](https://mathcs.clarku.edu/~djoyce/java/elements/toc.html) — 两千三百年前的数学第一书：Clark 大学维护的经典 HTML 版本，含交互几何图示，公理化思维的源头活水。  
   标签：数学第一书 / 公理化的源头 / 交互图示 / 英文 / 进阶
 - [Book of Proof](https://www.people.vcu.edu/~rhammack/BookOfProof/) — 北美高校广泛采用的「数学证明入门」免费教材：集合、逻辑、归纳法到证明策略，从计算数学过渡到严谨数学的第一本书。  
   标签：证明入门 / 高校教材 / 官方免费 / 英文 / 进阶
+- [Deep-Learning-Book-Chapter-Summaries](https://github.com/dalmia/Deep-Learning-Book-Chapter-Summaries) — Attempting to make the Deep Learning Book easier to understand.  
+  标签：Jupyter Notebook / deep-learning / deep-learning-book / machine-learning / 英文
 - [Seeing Theory](https://seeing-theory.brown.edu) — 布朗大学出品的可视化概率统计教程：用可交互的视觉实验讲懂分布、中心极限定理与贝叶斯推断，统计直觉训练神器。  
   标签：可视化教程 / 概率统计 / 名校出品 / 英文 / 入门
 - [Calculus Made Easy](https://www.gutenberg.org/ebooks/33283) — 写于 1910 年却被爱因斯坦推荐的微积分神书：把微积分讲得像游戏一样简单，经 Martin Gardner 增订后成为百年经典，公版免费。  

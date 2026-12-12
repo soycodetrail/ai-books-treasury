@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:34:26.415Z",
+  "updatedAt": "2026-12-12T14:40:29.124Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -6227,6 +6227,1555 @@
       "bg": "",
       "tool": "英文",
       "hot": 80
+    },
+    {
+      "name": "book-to-skill",
+      "desc": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+      "url": "https://github.com/virgiliojr94/book-to-skill",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-agents",
+        "book-to-skill",
+        "英文",
+        "进阶",
+        "virgiliojr94"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "CV",
+      "desc": "（已完结）超级全面的 深度学习 笔记【土堆 Pytorch】【李沐 动手学深度学习】【吴恩达 深度学习】【大飞 大模型Agent】",
+      "url": "https://github.com/AccumulateMore/CV",
+      "category": "agent",
+      "tags": [
+        "Jupyter Notebook",
+        "agent",
+        "agents",
+        "book",
+        "中文",
+        "进阶",
+        "AccumulateMore"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 93
+    },
+    {
+      "name": "awesome-LLM-resources",
+      "desc": "全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources.",
+      "url": "https://github.com/WangRongsheng/awesome-LLM-resources",
+      "category": "agent",
+      "tags": [
+        "awesome-list",
+        "book",
+        "course",
+        "GitHub精选",
+        "中文",
+        "进阶",
+        "WangRongsheng"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 90
+    },
+    {
+      "name": "AIGC-Interview-Book",
+      "desc": "【三年面试五年模拟】AIGC/LLM/AI Agent算法工程师面试资源平台。涵盖AIGC、LLM大模型、AI Agent、具身智能、传统深度学习、计算机视觉、自然语言处理、自动驾驶、机器学习、强化学习、大数据挖掘、世界模型、元宇宙、AGI等AI行业面试笔试干货经验与核心跨周期知识。",
+      "url": "https://github.com/WeThinkIn/AIGC-Interview-Book",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "ai-agent",
+        "aigc",
+        "computer-vision",
+        "中文",
+        "进阶",
+        "WeThinkIn"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 88
+    },
+    {
+      "name": "hermes-agent-orange-book",
+      "desc": "Hermes Agent 从入门到精通 · 橙皮书系列 · Nous Research 开源 AI Agent 框架实战指南",
+      "url": "https://github.com/alchaincyf/hermes-agent-orange-book",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent-framework",
+        "ai-agents",
+        "ebook",
+        "中文",
+        "入门",
+        "alchaincyf"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 88
+    },
+    {
+      "name": "claude-code-book",
+      "desc": "《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站：",
+      "url": "https://github.com/lintsinghua/claude-code-book",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent",
+        "agent-architecture",
+        "ai-agent",
+        "中文",
+        "进阶",
+        "lintsinghua"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 88
+    },
+    {
+      "name": "harness-books",
+      "desc": "Harness engineering in two books: constraints, query loops, context governance and multi-agent verification in Claude Code and Codex. harness-books.agentway.dev",
+      "url": "https://github.com/wquguru/harness-books",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "英文",
+        "进阶",
+        "wquguru"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "translate-book",
+      "desc": "An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language",
+      "url": "https://github.com/deusyu/translate-book",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-translation",
+        "book-translation",
+        "英文",
+        "进阶",
+        "deusyu"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "generative_ai_with_langchain",
+      "desc": "Build production-ready LLM applications and advanced agents using Python, LangChain, and LangGraph. This is the companion repository for the book on generative",
+      "url": "https://github.com/benman1/generative_ai_with_langchain",
+      "category": "agent",
+      "tags": [
+        "Jupyter Notebook",
+        "agent",
+        "chatgpt",
+        "claude",
+        "英文",
+        "高级",
+        "benman1"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "bookleme",
+      "desc": "读了么（BookLeme）· 把一本书编译成 Agent Skill —— 双引擎 + 可插拔体裁插件 + 逐字忠实度回验",
+      "url": "https://github.com/bookleme/bookleme",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "book-to-skill",
+        "document-processing",
+        "中文",
+        "进阶",
+        "bookleme"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 82
+    },
+    {
+      "name": "kalshi-ai-trading-bot",
+      "desc": "The honest edge layer for Kalshi prediction markets - an agent-native toolkit (CLI, MCP server, Claude skill) that measures whether you actually beat the book i",
+      "url": "https://github.com/ryanfrigo/kalshi-ai-trading-bot",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agentic-ai",
+        "ai-agents",
+        "ai-trading",
+        "英文",
+        "进阶",
+        "ryanfrigo"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
+    },
+    {
+      "name": "show-me-the-story",
+      "desc": "<10 MB — self-hosted AI novel writer in a single Go binary with a web UI. Turn ideas into outlines and chapters with review, foreshadowing, fact-checking, and f",
+      "url": "https://github.com/Nigh/show-me-the-story",
+      "category": "agent",
+      "tags": [
+        "Go",
+        "agent",
+        "ai-writing",
+        "creative-writing",
+        "英文",
+        "进阶",
+        "Nigh"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
+    },
+    {
+      "name": "ragbook-notebooks",
+      "desc": "Repository for the \"Building LLMs for Production\" book by Towards AI.",
+      "url": "https://github.com/towardsai/ragbook-notebooks",
+      "category": "agent",
+      "tags": [
+        "Jupyter Notebook",
+        "agent",
+        "agents",
+        "ai",
+        "英文",
+        "进阶",
+        "towardsai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 81
+    },
+    {
+      "name": "RecSys-Industrial-Book",
+      "desc": "《推荐系统：工业架构与核心算法》AI Native 书稿｜章节 PDF、知识地图与本地学习 Agent， 网址：https://jhljx.github.io/RecSys-Industrial-Book/",
+      "url": "https://github.com/jhljx/RecSys-Industrial-Book",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent-skill",
+        "ai",
+        "ai-agent-tools",
+        "中文",
+        "进阶",
+        "jhljx"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 81
+    },
+    {
+      "name": "learn-claude-code",
+      "desc": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
+      "url": "https://github.com/shareAI-lab/learn-claude-code",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent",
+        "agent-development",
+        "ai-agent",
+        "英文",
+        "进阶",
+        "shareAI-lab"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "ai-engineering-hub",
+      "desc": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+      "url": "https://github.com/patchy631/ai-engineering-hub",
+      "category": "agent",
+      "tags": [
+        "Jupyter Notebook",
+        "agents",
+        "ai",
+        "llms",
+        "英文",
+        "进阶",
+        "patchy631"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "learn-harness-engineering",
+      "desc": "Harness engineering beginner tutorial, from 0 to 1",
+      "url": "https://github.com/walkinglabs/learn-harness-engineering",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "agentic",
+        "agentic-ai",
+        "英文",
+        "入门",
+        "walkinglabs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "AgentGuide",
+      "desc": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
+      "url": "https://github.com/adongwanai/AgentGuide",
+      "category": "agent",
+      "tags": [
+        "MDX",
+        "agentic-rl",
+        "agenticrag",
+        "ai-agent",
+        "中文",
+        "入门",
+        "adongwanai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 91
+    },
+    {
+      "name": "awesome-agentic-ai-zh",
+      "desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文",
+      "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agentic-ai",
+        "agentic-workflows",
+        "ai-agent",
+        "中文",
+        "进阶",
+        "WenyuChiou"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 90
+    },
+    {
+      "name": "ai-agents-from-zero",
+      "desc": "2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径 + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0",
+      "url": "https://github.com/didilili/ai-agents-from-zero",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent",
+        "agent-framework",
+        "agentic-ai",
+        "中文",
+        "入门",
+        "didilili"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 89
+    },
+    {
+      "name": "ai-agents-from-scratch",
+      "desc": "Demystify AI agents by building them yourself. Local LLMs, no black boxes, real understanding of function calling, memory, and ReAct patterns.",
+      "url": "https://github.com/pguso/ai-agents-from-scratch",
+      "category": "agent",
+      "tags": [
+        "JavaScript",
+        "ai-agents",
+        "educational",
+        "function-calling",
+        "英文",
+        "进阶",
+        "pguso"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "awesome-openclaw-tutorial",
+      "desc": "OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部",
+      "url": "https://github.com/xianyu110/awesome-openclaw-tutorial",
+      "category": "agent",
+      "tags": [
+        "Shell",
+        "agent-skills",
+        "ai-agent",
+        "ai-assistant",
+        "中文",
+        "入门",
+        "xianyu110"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 88
+    },
+    {
+      "name": "Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials",
+      "desc": "Synapsa Commons: free, hands-on AI courses that run anywhere (Colab, Kaggle, Binder, Codespaces, Jupyter). EU AI Act conformity evidence, model validation, pred",
+      "url": "https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "ai-agents",
+        "ai-governance",
+        "artificial-intelligence",
+        "英文",
+        "入门",
+        "TarrySingh"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "AI_Tutorial",
+      "desc": "大厂发布的AI落地实践、顶尖实验室的最新论文、工业界的真实踩坑记录",
+      "url": "https://github.com/cbamls/AI_Tutorial",
+      "category": "agent",
+      "tags": [
+        "ai-agent",
+        "artificial-intelligence",
+        "artificial-intelligence-algorithms",
+        "GitHub精选",
+        "中文",
+        "进阶",
+        "cbamls"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 87
+    },
+    {
+      "name": "deepagents-in-action",
+      "desc": "《Deep Agents 实战》—— LangChain 官方大使出品，基于 LangChain / LangGraph 生态，从零构建生产级 AI Agent 的完整指南",
+      "url": "https://github.com/datawhalechina/deepagents-in-action",
+      "category": "agent",
+      "tags": [
+        "Jupyter Notebook",
+        "agentic-ai",
+        "ai-agents",
+        "astro",
+        "中文",
+        "进阶",
+        "datawhalechina"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 86
+    },
+    {
+      "name": "AI-Agents-Projects-Tutorials",
+      "desc": "Multi-agent systems, memory, planning, reasoning loops",
+      "url": "https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials",
+      "category": "agent",
+      "tags": [
+        "Jupyter Notebook",
+        "agent-skills",
+        "agentic-ai",
+        "agentic-ai-development",
+        "英文",
+        "进阶",
+        "MARKTECHPOST-AI-MEDIA-INC"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "ai-engineering-from-scratch",
+      "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "agents",
+        "ai",
+        "ai-agents",
+        "英文",
+        "进阶",
+        "rohitg00"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "easy-vibe",
+      "desc": "Vibe Coding 101｜Your First Course For AI Product Builders.",
+      "url": "https://github.com/datawhalechina/easy-vibe",
+      "category": "llm",
+      "tags": [
+        "JavaScript",
+        "agent",
+        "ai",
+        "coding",
+        "英文",
+        "入门",
+        "datawhalechina"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "llm_engineering",
+      "desc": "Repo to accompany my mastering LLM engineering course",
+      "url": "https://github.com/ed-donner/llm_engineering",
+      "category": "llm",
+      "tags": [
+        "Jupyter Notebook",
+        "GitHub精选",
+        "英文",
+        "入门",
+        "ed-donner"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "llm-zoomcamp",
+      "desc": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your",
+      "url": "https://github.com/DataTalksClub/llm-zoomcamp",
+      "category": "llm",
+      "tags": [
+        "Jupyter Notebook",
+        "GitHub精选",
+        "英文",
+        "入门",
+        "DataTalksClub"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "tiny-llm",
+      "desc": "learn LLM inference system on Apple Silicon for systems engineers: build a tiny vLLM + Qwen",
+      "url": "https://github.com/skyzh/tiny-llm",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "course",
+        "large-language-model",
+        "llm",
+        "英文",
+        "进阶",
+        "skyzh"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "llm-twin-course",
+      "desc": "𝗟𝗲𝗮𝗿𝗻 for 𝗳𝗿𝗲𝗲 how to 𝗯𝘂𝗶𝗹𝗱 an end-to-end 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻-𝗿𝗲𝗮𝗱𝘆 𝗟𝗟𝗠 & 𝗥𝗔𝗚 𝘀𝘆𝘀𝘁𝗲𝗺 using 𝗟𝗟𝗠𝗢𝗽𝘀 best practices: ~ 𝘴𝘰𝘶",
+      "url": "https://github.com/itsdecodingai/llm-twin-course",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "aws",
+        "bytewax",
+        "comet-ml",
+        "英文",
+        "入门",
+        "itsdecodingai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "second-brain-ai-assistant-course",
+      "desc": "Learn to build your Second Brain AI assistant with LLMs, agents, RAG, fine-tuning, LLMOps and AI systems techniques.",
+      "url": "https://github.com/itsdecodingai/second-brain-ai-assistant-course",
+      "category": "llm",
+      "tags": [
+        "Jupyter Notebook",
+        "agents",
+        "ai-systems",
+        "data-engineering",
+        "英文",
+        "入门",
+        "itsdecodingai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "aicodeguide",
+      "desc": "AI Code Guide is a roadmap to start coding with AI",
+      "url": "https://github.com/automata/aicodeguide",
+      "category": "llm",
+      "tags": [
+        "ai",
+        "aicode",
+        "aicoding",
+        "GitHub精选",
+        "英文",
+        "入门",
+        "automata"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "zero-to-sglang",
+      "desc": "Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang source and land your firs",
+      "url": "https://github.com/datawhalechina/zero-to-sglang",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "cuda",
+        "datawhale",
+        "inference-engine",
+        "英文",
+        "入门",
+        "datawhalechina"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "second-brain-os",
+      "desc": "Guides and resources for AI engineers: an agents course, five handbooks, a hands-on second-brain project and a vetted reading list.",
+      "url": "https://github.com/undefined-ui/second-brain-os",
+      "category": "llm",
+      "tags": [
+        "HTML",
+        "agent-skills",
+        "ai-agents",
+        "ai-engineering",
+        "英文",
+        "入门",
+        "undefined-ui"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "ai-engineering-from-scratch-zh",
+      "desc": "Agent工程师最全学习路径 · 从零精通 AI 工程 · 20 阶段 542 课 · 中文全量翻译 + 配套站点 + 动画讲解视频 · 如何成为 AI Agent 工程师的修成指南",
+      "url": "https://github.com/fancyboi999/ai-engineering-from-scratch-zh",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "agents",
+        "ai",
+        "ai-agents",
+        "中文",
+        "进阶",
+        "fancyboi999"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 84
+    },
+    {
+      "name": "tiny-vllm",
+      "desc": "Build your own high performance LLM inference engine in C++ and CUDA - a smaller version of vLLM",
+      "url": "https://github.com/jmaczan/tiny-vllm",
+      "category": "llm",
+      "tags": [
+        "C++",
+        "ai",
+        "attention",
+        "batching",
+        "英文",
+        "进阶",
+        "jmaczan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "d2l-zh",
+      "desc": "《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。",
+      "url": "https://github.com/d2l-ai/d2l-zh",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "book",
+        "chinese",
+        "computer-vision",
+        "中文",
+        "进阶",
+        "d2l-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 96
+    },
+    {
+      "name": "deeplearningbook-chinese",
+      "desc": "Deep Learning Book Chinese Translation",
+      "url": "https://github.com/exacity/deeplearningbook-chinese",
+      "category": "dlml",
+      "tags": [
+        "TeX",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "exacity"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "cs249r_book",
+      "desc": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
+      "url": "https://github.com/harvard-edge/cs249r_book",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "agentic-ai",
+        "ai-agents",
+        "artificial-intelligence",
+        "英文",
+        "进阶",
+        "harvard-edge"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "d2l-en",
+      "desc": "Interactive deep learning book with multi-framework code, math, and discussions. Adopted at 500 universities from 70 countries including Stanford, MIT, Harvard,",
+      "url": "https://github.com/d2l-ai/d2l-en",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "book",
+        "computer-vision",
+        "data-science",
+        "英文",
+        "进阶",
+        "d2l-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "deep-learning-with-python-notebooks",
+      "desc": "Jupyter notebooks for the code samples of the book \"Deep Learning with Python\"",
+      "url": "https://github.com/fchollet/deep-learning-with-python-notebooks",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "fchollet"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "awesome-nlp",
+      "desc": ":book: A curated list of resources dedicated to Natural Language Processing (NLP)",
+      "url": "https://github.com/keon/awesome-nlp",
+      "category": "dlml",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "deep-learning",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "keon"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "neural-networks-and-deep-learning",
+      "desc": "Code samples for my book \"Neural Networks and Deep Learning\"",
+      "url": "https://github.com/mnielsen/neural-networks-and-deep-learning",
+      "category": "dlml",
+      "tags": [
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "mnielsen"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "mit-deep-learning-book-pdf",
+      "desc": "MIT Deep Learning Book in PDF format (complete and parts) by Ian Goodfellow, Yoshua Bengio and Aaron Courville",
+      "url": "https://github.com/janishar/mit-deep-learning-book-pdf",
+      "category": "dlml",
+      "tags": [
+        "Java",
+        "book",
+        "chapter",
+        "clear",
+        "英文",
+        "进阶",
+        "janishar"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "Deep-Learning-with-TensorFlow-book",
+      "desc": "深度学习入门开源书，基于TensorFlow 2.0案例实战。Open source Deep Learning book, based on TensorFlow 2.0 framework.",
+      "url": "https://github.com/dragen1860/Deep-Learning-with-TensorFlow-book",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "book",
+        "deeplearning",
+        "machinelearning",
+        "中文",
+        "入门",
+        "dragen1860"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 91
+    },
+    {
+      "name": "pytorch-book",
+      "desc": "PyTorch tutorials and fun projects including neural talk, neural style, poem writing, anime generation (《深度学习框架PyTorch：入门与实战》)",
+      "url": "https://github.com/chenyuntc/pytorch-book",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "autograd",
+        "caption",
+        "charrnn",
+        "中文",
+        "入门",
+        "chenyuntc"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 91
+    },
+    {
+      "name": "Deep-Learning-Interview-Book",
+      "desc": "深度学习面试宝典（含数学、机器学习、深度学习、计算机视觉、自然语言处理和SLAM等方向）",
+      "url": "https://github.com/amusi/Deep-Learning-Interview-Book",
+      "category": "dlml",
+      "tags": [
+        "computer-vision",
+        "deep-learning",
+        "interview",
+        "GitHub精选",
+        "中文",
+        "进阶",
+        "amusi"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 90
+    },
+    {
+      "name": "machine-learning-yearning-cn",
+      "desc": "Machine Learning Yearning 中文版 - 《机器学习训练秘籍》 - Andrew Ng 著",
+      "url": "https://github.com/deeplearning-ai/machine-learning-yearning-cn",
+      "category": "dlml",
+      "tags": [
+        "CSS",
+        "book",
+        "deep-learning",
+        "machine-learning",
+        "中文",
+        "进阶",
+        "deeplearning-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 89
+    },
+    {
+      "name": "Grokking-Deep-Learning",
+      "desc": "this repository accompanies the book \"Grokking Deep Learning\"",
+      "url": "https://github.com/iamtrask/Grokking-Deep-Learning",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "iamtrask"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "ml-engineering",
+      "desc": "Machine Learning Engineering Open Book",
+      "url": "https://github.com/stas00/ml-engineering",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "ai",
+        "debugging",
+        "gpus",
+        "英文",
+        "进阶",
+        "stas00"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "mml-book.github.io",
+      "desc": "Companion webpage to the book \"Mathematics For Machine Learning\"",
+      "url": "https://github.com/mml-book/mml-book.github.io",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "mml-book"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "python-machine-learning-book",
+      "desc": "The \"Python Machine Learning (1st edition)\" book code repository and info resource",
+      "url": "https://github.com/rasbt/python-machine-learning-book",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "data-mining",
+        "data-science",
+        "logistic-regression",
+        "英文",
+        "进阶",
+        "rasbt"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "Book4_Power-of-Matrix",
+      "desc": "Book_4_《矩阵力量》 | 鸢尾花书：从加减乘除到机器学习；上架！",
+      "url": "https://github.com/Visualize-ML/Book4_Power-of-Matrix",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "linear",
+        "linear-algebra",
+        "machine-learning",
+        "中文",
+        "进阶",
+        "Visualize-ML"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 90
+    },
+    {
+      "name": "introduction_to_ml_with_python",
+      "desc": "Notebooks and code for the book \"Introduction to Machine Learning with Python\"",
+      "url": "https://github.com/amueller/introduction_to_ml_with_python",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "GitHub精选",
+        "英文",
+        "入门",
+        "amueller"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "free-programming-books-zh_CN",
+      "desc": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
+      "url": "https://github.com/justjavac/free-programming-books-zh_CN",
+      "category": "code",
+      "tags": [
+        "android",
+        "angular",
+        "books",
+        "GitHub精选",
+        "中文",
+        "进阶",
+        "justjavac"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 98
+    },
+    {
+      "name": "free-science-books",
+      "desc": "Inspired by free-programming-books, here's free-science-books",
+      "url": "https://github.com/EbookFoundation/free-science-books",
+      "category": "code",
+      "tags": [
+        "books",
+        "hacktoberfest",
+        "science-books",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "EbookFoundation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "hello-algo",
+      "desc": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
+      "url": "https://github.com/krahets/hello-algo",
+      "category": "code",
+      "tags": [
+        "Python",
+        "algo",
+        "algorithm",
+        "algorithms",
+        "中文",
+        "入门",
+        "krahets"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 98
+    },
+    {
+      "name": "rust-course",
+      "desc": "什么？你敢放心的把后背交给 AI? 我赌你不敢，那就来学学 AI 时代最酷、最安全、最快的语言吧。本书拥有全面且深入的讲解、生动贴切的示例、德芙般丝滑的内容，这可能是目前最用心的 Rust 中文学习教程 / Book",
+      "url": "https://github.com/sunface/rust-course",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "book",
+        "chinese",
+        "course",
+        "中文",
+        "入门",
+        "sunface"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 93
+    },
+    {
+      "name": "mdBook",
+      "desc": "Create book from markdown files. Like Gitbook but implemented in Rust",
+      "url": "https://github.com/rust-lang/mdBook",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "rust-lang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "book",
+      "desc": "The Rust Programming Language",
+      "url": "https://github.com/rust-lang/book",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "book",
+        "mdbook",
+        "rust",
+        "英文",
+        "进阶",
+        "rust-lang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "rust-clippy",
+      "desc": "A bunch of lints to catch common mistakes and improve your Rust code. Book: https://doc.rust-lang.org/clippy/",
+      "url": "https://github.com/rust-lang/rust-clippy",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "lint",
+        "rust",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "rust-lang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "rust-learning",
+      "desc": "A bunch of links to blog posts, articles, videos, etc for learning Rust",
+      "url": "https://github.com/ctjhoa/rust-learning",
+      "category": "code",
+      "tags": [
+        "blog-article",
+        "book",
+        "hacktoberfest",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "ctjhoa"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "zero-to-production",
+      "desc": "Code for \"Zero To Production In Rust\", a book on API development using Rust.",
+      "url": "https://github.com/LukeMathWalker/zero-to-production",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "book",
+        "rust",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "LukeMathWalker"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "RustBooks",
+      "desc": "List of Rust books",
+      "url": "https://github.com/sger/RustBooks",
+      "category": "code",
+      "tags": [
+        "programming-language",
+        "programming-rust",
+        "rust-book",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "sger"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "sidex",
+      "desc": "VS Code rebuilt on Tauri. Same architecture, 96% smaller. Made by Kendall Booker",
+      "url": "https://github.com/Sidenai/sidex",
+      "category": "code",
+      "tags": [
+        "TypeScript",
+        "code-editor",
+        "electron-alternative",
+        "ide",
+        "英文",
+        "高级",
+        "Sidenai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "RustBook",
+      "desc": "A book about Rust Data Structures and Algorithms.",
+      "url": "https://github.com/QMHTMY/RustBook",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "QMHTMY"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "stump",
+      "desc": "A free and open source comics, manga and digital book server with OPDS support",
+      "url": "https://github.com/stumpapp/stump",
+      "category": "code",
+      "tags": [
+        "TypeScript",
+        "books",
+        "comics",
+        "media-server",
+        "英文",
+        "进阶",
+        "stumpapp"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "perf-book",
+      "desc": "The Rust Performance Book",
+      "url": "https://github.com/nnethercote/perf-book",
+      "category": "code",
+      "tags": [
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "nnethercote"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "bevy-cheatbook",
+      "desc": "Unofficial Reference Book for the Bevy Game Engine",
+      "url": "https://github.com/bevy-cheatbook/bevy-cheatbook",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "bevy",
+        "book",
+        "documentation",
+        "英文",
+        "进阶",
+        "bevy-cheatbook"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "async-book",
+      "desc": "Asynchronous Programming in Rust",
+      "url": "https://github.com/rust-lang/async-book",
+      "category": "code",
+      "tags": [
+        "Shell",
+        "async-foundations",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "rust-lang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "code",
+      "desc": "Source code for the book Rust in Action",
+      "url": "https://github.com/rust-in-action/code",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "book",
+        "manning-publications",
+        "rust",
+        "英文",
+        "进阶",
+        "rust-in-action"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "Practical-Cryptography-for-Developers-Book",
+      "desc": "Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key Cryptosystems, RSA, Elliptic Curves, ECC,",
+      "url": "https://github.com/nakov/Practical-Cryptography-for-Developers-Book",
+      "category": "code",
+      "tags": [
+        "CSS",
+        "aes",
+        "asymmetric-ciphers",
+        "book",
+        "英文",
+        "进阶",
+        "nakov"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "system-design-notes",
+      "desc": "Notes of the book System Desgin Interview - An Insider's Guide",
+      "url": "https://github.com/liquidslr/system-design-notes",
+      "category": "cs",
+      "tags": [
+        "GitHub精选",
+        "英文",
+        "入门",
+        "liquidslr"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "os01",
+      "desc": "Bootstrap yourself to write an OS from scratch. A book for self-learner.",
+      "url": "https://github.com/tuhdo/os01",
+      "category": "cs",
+      "tags": [
+        "TeX",
+        "book",
+        "operating-system",
+        "GitHub精选",
+        "英文",
+        "进阶",
+        "tuhdo"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "awesome-programming-books",
+      "desc": "A curated list of awesome programming books (Algorithms and data structures, Artificial intelligence, Software Architecture, Human–computer interaction, Operati",
+      "url": "https://github.com/zero-equals-false/awesome-programming-books",
+      "category": "cs",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "books",
+        "GitHub精选",
+        "英文",
+        "高级",
+        "zero-equals-false"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "expert_readed_books",
+      "desc": "2021年最新总结，推荐工程师合适读本，计算机科学，软件技术，创业，思想类，数学类，人物传记书籍",
+      "url": "https://github.com/0voice/expert_readed_books",
+      "category": "eng",
+      "tags": [
+        "books",
+        "nginx",
+        "pdf",
+        "GitHub精选",
+        "中文",
+        "进阶",
+        "0voice"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 91
+    },
+    {
+      "name": "software-architecture-books",
+      "desc": "A comprehensive list of books on Software Architecture.",
+      "url": "https://github.com/mhadidg/software-architecture-books",
+      "category": "eng",
+      "tags": [
+        "architecture",
+        "awesome",
+        "awesome-list",
+        "GitHub精选",
+        "英文",
+        "高级",
+        "mhadidg"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "awesome-AI-books",
+      "desc": "Some awesome AI related books and pdfs for learning and downloading, also apply some playground models for learning",
+      "url": "https://github.com/zslucky/awesome-AI-books",
+      "category": "math",
+      "tags": [
+        "Jupyter Notebook",
+        "ai",
+        "algorithms",
+        "artificial-intelligence",
+        "英文",
+        "进阶",
+        "zslucky"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "Deep-Learning-Book-Chapter-Summaries",
+      "desc": "Attempting to make the Deep Learning Book easier to understand.",
+      "url": "https://github.com/dalmia/Deep-Learning-Book-Chapter-Summaries",
+      "category": "math",
+      "tags": [
+        "Jupyter Notebook",
+        "deep-learning",
+        "deep-learning-book",
+        "machine-learning",
+        "英文",
+        "进阶",
+        "dalmia"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "Book3_Elements-of-Mathematics",
+      "desc": "Book_3_《数学要素》 | 鸢尾花书：从加减乘除到机器学习；上架；欢迎继续纠错，纠错多的同学还会有赠书！",
+      "url": "https://github.com/Visualize-ML/Book3_Elements-of-Mathematics",
+      "category": "math",
+      "tags": [
+        "Jupyter Notebook",
+        "data-science",
+        "linear-algebra",
+        "machine-learning",
+        "中文",
+        "进阶",
+        "Visualize-ML"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 89
+    },
+    {
+      "name": "Book7_Visualizations-for-Machine-Learning",
+      "desc": "Book_7_《机器学习》 | 鸢尾花书：从加减乘除到机器学习；欢迎批评指正",
+      "url": "https://github.com/Visualize-ML/Book7_Visualizations-for-Machine-Learning",
+      "category": "math",
+      "tags": [
+        "Jupyter Notebook",
+        "baysian",
+        "data-science",
+        "linear-algebra",
+        "中文",
+        "进阶",
+        "Visualize-ML"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 87
     }
   ],
   "categories": [
