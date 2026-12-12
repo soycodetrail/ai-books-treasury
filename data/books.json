@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:45:21.180Z",
+  "updatedAt": "2026-12-12T10:34:26.415Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -5998,6 +5998,234 @@
       "icon": "",
       "bg": "",
       "tool": "中文",
+      "hot": 80
+    },
+    {
+      "name": "Practical Deep Learning（fastbook）",
+      "desc": "fastai 官方深度学习教材，全部章节以 Jupyter Notebook 呈现，边写代码边学计算机视觉 / NLP / 推荐 / 表格数据，配套免费课程视频。",
+      "url": "https://github.com/fastai/fastbook",
+      "category": "dlml",
+      "tags": [
+        "fastai",
+        "深度学习",
+        "Jupyter",
+        "官方教材",
+        "英文",
+        "进阶",
+        "fastai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "AI for Beginners",
+      "desc": "微软官方 12 周 24 课 AI 入门课程，覆盖生成式 AI、计算机视觉、NLP、机器人与伦理，每课含课程、代码与测验。",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "category": "llm",
+      "tags": [
+        "Microsoft",
+        "AI 入门",
+        "官方课程",
+        "免费",
+        "英文",
+        "入门",
+        "Microsoft"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "Data Science for Beginners",
+      "desc": "微软官方 10 周 20 课数据科学入门，从数据清洗、可视化到统计与机器学习，全部中文可读、含练习与测验。",
+      "url": "https://github.com/microsoft/Data-Science-For-Beginners",
+      "category": "dlml",
+      "tags": [
+        "Microsoft",
+        "数据科学",
+        "官方课程",
+        "免费",
+        "英文",
+        "入门",
+        "Microsoft"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
+    },
+    {
+      "name": "Hands-On Machine Learning 3rd Edition",
+      "desc": "《机器学习实战》第三版配套 Jupyter Notebook，系统讲透 scikit-learn、TensorFlow 与深度学习全流程，经典 ML 入门到进阶书。",
+      "url": "https://github.com/ageron/handson-ml3",
+      "category": "dlml",
+      "tags": [
+        "Hands-On ML",
+        "机器学习",
+        "TensorFlow",
+        "经典书",
+        "英文",
+        "进阶",
+        "Aurélien Géron"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "Python - 100 天从新手到大师",
+      "desc": "中文 Python 学习路线标杆：100 天从语法基础到 Web 开发、数据分析、爬虫与机器学习，配有完整笔记、代码与项目。",
+      "url": "https://github.com/jackfrued/Python-100-Days",
+      "category": "code",
+      "tags": [
+        "Python",
+        "中文教程",
+        "100 天",
+        "入门",
+        "中文",
+        "入门",
+        "jackfrued"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 95
+    },
+    {
+      "name": "南瓜书（机器学习西瓜书公式详解）",
+      "desc": "逐节推导周志华《机器学习》（西瓜书）的复杂公式，把跳跃的数学步骤讲清楚，是中文 ML 学习者的必备补丁。",
+      "url": "https://github.com/Datawhalechina/pumpkin-book",
+      "category": "dlml",
+      "tags": [
+        "Datawhale",
+        "南瓜书",
+        "西瓜书",
+        "公式详解",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 85
+    },
+    {
+      "name": "玩转算法面试（LeetCode 详解）",
+      "desc": "经典算法面试课程配套代码，C++ / Java 双实现，按专题讲透数组、链表、树、图、动态规划与二分查找。",
+      "url": "https://github.com/liuyubobobo/Play-with-Algorithms",
+      "category": "cs",
+      "tags": [
+        "算法",
+        "数据结构",
+        "面试",
+        "LeetCode",
+        "中文",
+        "进阶",
+        "liuyubobobo"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 70
+    },
+    {
+      "name": "JavaGuide（Java 面试与后端指南）",
+      "desc": "覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发的中文后端知识库，Java 面试事实标准之一。",
+      "url": "https://github.com/Snailclimb/JavaGuide",
+      "category": "code",
+      "tags": [
+        "Java",
+        "后端",
+        "面试",
+        "系统设计",
+        "中文",
+        "进阶",
+        "Snailclimb"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 93
+    },
+    {
+      "name": "Python Data Science Handbook",
+      "desc": "Python 数据科学手册全文 Notebook：NumPy、pandas、matplotlib 与 scikit-learn 四大工具实战，免费在线阅读。",
+      "url": "https://github.com/jakevdp/PythonDataScienceHandbook",
+      "category": "code",
+      "tags": [
+        "数据科学",
+        "NumPy",
+        "pandas",
+        "经典书",
+        "英文",
+        "进阶",
+        "Jake VanderPlas"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "大模型白盒子构建指南（Tiny-Universe）",
+      "desc": "从零手搓大模型世界的开源教程：Transformer、RLHF、Agent、RAG、评测逐模块从原理写到可运行代码，中文友好。",
+      "url": "https://github.com/Datawhalechina/tiny-universe",
+      "category": "llm",
+      "tags": [
+        "Datawhale",
+        "大模型",
+        "从零实现",
+        "RAG",
+        "中文",
+        "高级",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 75
+    },
+    {
+      "name": "freeCodeCamp 开源课程",
+      "desc": "全球最大免费编程学习社区的完整开源课程：Web 开发、Python、数据分析、机器学习等认证路径，全部免费。",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "category": "code",
+      "tags": [
+        "freeCodeCamp",
+        "编程入门",
+        "免费课程",
+        "认证",
+        "英文",
+        "入门",
+        "freeCodeCamp"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "Anthropic 官方 AI 课程",
+      "desc": "Anthropic 官方教育课程，涵盖 Claude 与大模型应用开发、提示工程与 Agent 构建，配套练习与示例，官方免费。",
+      "url": "https://github.com/anthropics/courses",
+      "category": "agent",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "官方课程",
+        "Agent",
+        "英文",
+        "入门",
+        "Anthropic"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
       "hot": 80
     }
   ],

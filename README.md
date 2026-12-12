@@ -4,7 +4,7 @@
 >
 > **返回主站对应模块**：[开源书籍宝库](https://soycodetrail.top/books) · **全站**：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 本仓库内容由脚本自动同步自 **豆码涌现学习站（BeanCode Emergence）**，与主站保持实时同步。最近同步：2026-12-11 15:45:21 UTC
+> 本仓库内容由脚本自动同步自 **豆码涌现学习站（BeanCode Emergence）**，与主站保持实时同步。最近同步：2026-12-12 10:34:26 UTC
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -12,7 +12,7 @@
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块](https://soycodetrail.top/dsh-plugins) · [在线浏览](https://soycodetrail.github.io/deepseek-harness-plugins/)
 - [AI 技能工坊](https://github.com/soycodetrail/ai-skills-workshop) · [主站模块](https://soycodetrail.top/skills) · [在线浏览](https://soycodetrail.github.io/ai-skills-workshop/)
 
-## 内容导航（333 个条目 / 12 个分类）
+## 内容导航（345 个条目 / 12 个分类）
 
 - [AI Agent](#cat-ai-agent)
 - [大模型 LLM](#cat-大模型-llm)
@@ -67,6 +67,8 @@
   标签：框架清单 / 选型参考 / 社区维护 / 英文 / 入门 / e2b-dev 社区维护
 - [A Survey on LLM-based Autonomous Agents](https://arxiv.org/abs/2308.11432) — 被引最多的 LLM Agent 综述之一：系统梳理 Agent 的构建、评估与应用全景，学术界对该领域最完整的地图。  
   标签：顶会综述 / 领域地图 / 高引论文 / 英文 / 高级 / Fudan NLP 等
+- [Anthropic 官方 AI 课程](https://github.com/anthropics/courses) — Anthropic 官方教育课程，涵盖 Claude 与大模型应用开发、提示工程与 Agent 构建，配套练习与示例，官方免费。  
+  标签：Anthropic / Claude / 官方课程 / Agent / 英文 / 入门 / Anthropic
 
 <a id="cat-大模型-llm" name="cat-大模型-llm"></a>
 
@@ -134,6 +136,10 @@
   标签：Datawhale / HuggingFace / Transformers / 实战 / 中文 / 进阶 / Datawhale
 - [LLMScience：大模型驱动的科研指南](https://github.com/datawhalechina/llm-science) — 面向科研人的 LLM 工具课：文献检索、实验设计、论文写作中的大模型用法，把 AI 变成科研生产力。  
   标签：Datawhale / 科研 / AI 工具 / 中文 / 入门 / Datawhale
+- [AI for Beginners](https://github.com/microsoft/AI-For-Beginners) — 微软官方 12 周 24 课 AI 入门课程，覆盖生成式 AI、计算机视觉、NLP、机器人与伦理，每课含课程、代码与测验。  
+  标签：Microsoft / AI 入门 / 官方课程 / 免费 / 英文 / 入门 / Microsoft
+- [大模型白盒子构建指南（Tiny-Universe）](https://github.com/Datawhalechina/tiny-universe) — 从零手搓大模型世界的开源教程：Transformer、RLHF、Agent、RAG、评测逐模块从原理写到可运行代码，中文友好。  
+  标签：Datawhale / 大模型 / 从零实现 / RAG / 中文 / 高级 / Datawhale
 
 <a id="cat-深度学习-机器学习" name="cat-深度学习-机器学习"></a>
 
@@ -215,6 +221,14 @@
   标签：工程全周期 / 免费公开 / 生产导向 / 英文 / 高级 / FSDL 团队 (UC Berkeley 等)
 - [easy-rl：动手学强化学习](https://github.com/datawhalechina/easy-rl) — 国内人气最高的 RL 中文教程：从动态规划到 DQN/PPO/SAC，理论与代码逐章对照，配套蘑菇书笔记，深度强化学习入门标配。  
   标签：Datawhale / 强化学习 / 蘑菇书 / 代码对照 / 中文 / 进阶 / Datawhale
+- [Practical Deep Learning（fastbook）](https://github.com/fastai/fastbook) — fastai 官方深度学习教材，全部章节以 Jupyter Notebook 呈现，边写代码边学计算机视觉 / NLP / 推荐 / 表格数据，配套免费课程视频。  
+  标签：fastai / 深度学习 / Jupyter / 官方教材 / 英文 / 进阶 / fastai
+- [Data Science for Beginners](https://github.com/microsoft/Data-Science-For-Beginners) — 微软官方 10 周 20 课数据科学入门，从数据清洗、可视化到统计与机器学习，全部中文可读、含练习与测验。  
+  标签：Microsoft / 数据科学 / 官方课程 / 免费 / 英文 / 入门 / Microsoft
+- [Hands-On Machine Learning 3rd Edition](https://github.com/ageron/handson-ml3) — 《机器学习实战》第三版配套 Jupyter Notebook，系统讲透 scikit-learn、TensorFlow 与深度学习全流程，经典 ML 入门到进阶书。  
+  标签：Hands-On ML / 机器学习 / TensorFlow / 经典书 / 英文 / 进阶 / Aurélien Géron
+- [南瓜书（机器学习西瓜书公式详解）](https://github.com/Datawhalechina/pumpkin-book) — 逐节推导周志华《机器学习》（西瓜书）的复杂公式，把跳跃的数学步骤讲清楚，是中文 ML 学习者的必备补丁。  
+  标签：Datawhale / 南瓜书 / 西瓜书 / 公式详解 / 中文 / 进阶 / Datawhale
 
 <a id="cat-编程语言" name="cat-编程语言"></a>
 
@@ -294,6 +308,14 @@
   标签：最佳实践 / 社区标准 / 中文版 / 中英 / 进阶 / Josh Lockhart 等社区
 - [Build Your Own Lisp](https://www.buildyourownlisp.com) — 用 C 语言从零写一个 Lisp 解释器的免费书：一门语言+一个解释器双收获，极客圈口碑之作。  
   标签：C + Lisp / 解释器实战 / 免费在线 / 英文 / 高级 / Zed A. Shaw
+- [Python - 100 天从新手到大师](https://github.com/jackfrued/Python-100-Days) — 中文 Python 学习路线标杆：100 天从语法基础到 Web 开发、数据分析、爬虫与机器学习，配有完整笔记、代码与项目。  
+  标签：Python / 中文教程 / 100 天 / 入门 / 中文 / 入门 / jackfrued
+- [JavaGuide（Java 面试与后端指南）](https://github.com/Snailclimb/JavaGuide) — 覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发的中文后端知识库，Java 面试事实标准之一。  
+  标签：Java / 后端 / 面试 / 系统设计 / 中文 / 进阶 / Snailclimb
+- [Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook) — Python 数据科学手册全文 Notebook：NumPy、pandas、matplotlib 与 scikit-learn 四大工具实战，免费在线阅读。  
+  标签：数据科学 / NumPy / pandas / 经典书 / 英文 / 进阶 / Jake VanderPlas
+- [freeCodeCamp 开源课程](https://github.com/freeCodeCamp/freeCodeCamp) — 全球最大免费编程学习社区的完整开源课程：Web 开发、Python、数据分析、机器学习等认证路径，全部免费。  
+  标签：freeCodeCamp / 编程入门 / 免费课程 / 认证 / 英文 / 入门 / freeCodeCamp
 
 <a id="cat-计算机核心" name="cat-计算机核心"></a>
 
@@ -361,6 +383,8 @@
   标签：形式化验证 / Coq 实战 / 免费在线 / 英文 / 高级 / UPenn / 普林斯顿等
 - [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/) — 程序员视角范畴理论的传奇开源书：把抽象代数讲成编程直觉，配视频课程，GitHub 全文免费，函数式进阶必读。  
   标签：范畴理论 / 程序员视角 / 开源书 / 英文 / 高级 / Bartosz Milewski
+- [玩转算法面试（LeetCode 详解）](https://github.com/liuyubobobo/Play-with-Algorithms) — 经典算法面试课程配套代码，C++ / Java 双实现，按专题讲透数组、链表、树、图、动态规划与二分查找。  
+  标签：算法 / 数据结构 / 面试 / LeetCode / 中文 / 进阶 / liuyubobobo
 
 <a id="cat-工程实践" name="cat-工程实践"></a>
 
