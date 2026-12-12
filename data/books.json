@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:40:29.124Z",
+  "updatedAt": "2026-12-12T14:47:20.636Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -7776,6 +7776,1793 @@
       "bg": "",
       "tool": "中文",
       "hot": 87
+    },
+    {
+      "name": "CS-Books",
+      "desc": "超过1000本的计算机经典书籍、个人笔记资料以及本人在各平台发表文章中所涉及的资源等。书籍资源包括C/C++、Java、Python、Go语言、数据结构与算法、操作系统、后端架构、计算机系统知识、数据库、计算机网络、设计模式、前端、汇编以及校招社招各种面经~",
+      "url": "https://github.com/forthespada/CS-Books",
+      "category": "cs",
+      "tags": [
+        "algorithms",
+        "c",
+        "cpp",
+        "顶流开源",
+        "中文",
+        "进阶",
+        "forthespada"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 95
+    },
+    {
+      "name": "reinforcement-learning",
+      "desc": "Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorflow. Exercises and Solutions to accompany Sutton's Book and David Silver's cours",
+      "url": "https://github.com/dennybritz/reinforcement-learning",
+      "category": "cs",
+      "tags": [
+        "Jupyter Notebook",
+        "顶流开源",
+        "英文",
+        "进阶",
+        "dennybritz"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "grokking_algorithms",
+      "desc": "Code for the book Grokking Algorithms (https://www.amazon.com/dp/1633438538)",
+      "url": "https://github.com/egonSchiele/grokking_algorithms",
+      "category": "cs",
+      "tags": [
+        "JavaScript",
+        "顶流开源",
+        "英文",
+        "进阶",
+        "egonSchiele"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "CS-Book",
+      "desc": "计算机类常用电子书整理，并且附带下载链接，包括Java，Python，Linux，Go，C，C++，数据结构与算法，人工智能，计算机基础，面试，设计模式，数据库，前端等书籍",
+      "url": "https://github.com/iamshuaidi/CS-Book",
+      "category": "cs",
+      "tags": [
+        "algorithms",
+        "books",
+        "c",
+        "顶流开源",
+        "中文",
+        "进阶",
+        "iamshuaidi"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 92
+    },
+    {
+      "name": "LeetCode-Book",
+      "desc": "《剑指 Offer》《图解算法数据结构》《Krahets 笔面试精选 88 题》Python, Java, C++ 解题代码",
+      "url": "https://github.com/krahets/LeetCode-Book",
+      "category": "cs",
+      "tags": [
+        "Java",
+        "algorithm",
+        "algorithms",
+        "algorithms-and-data-structures",
+        "中文",
+        "进阶",
+        "krahets"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 92
+    },
+    {
+      "name": "algorithms",
+      "desc": "Bug-tracking for Jeff's algorithms book, notes, etc.",
+      "url": "https://github.com/jeffgerickson/algorithms",
+      "category": "cs",
+      "tags": [
+        "algorithm",
+        "course-materials",
+        "lecture-notes",
+        "顶流开源",
+        "英文",
+        "进阶",
+        "jeffgerickson"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "dsa.js-data-structures-algorithms-javascript",
+      "desc": "Data Structures and Algorithms explained and implemented in JavaScript + eBook",
+      "url": "https://github.com/amejiarosario/dsa.js-data-structures-algorithms-javascript",
+      "category": "cs",
+      "tags": [
+        "JavaScript",
+        "algorithm",
+        "algorithms",
+        "book",
+        "英文",
+        "进阶",
+        "amejiarosario"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "AlgoXY",
+      "desc": "Book of Elementary Functional Algorithms and Data structures",
+      "url": "https://github.com/liuxinyu95/AlgoXY",
+      "category": "cs",
+      "tags": [
+        "TeX",
+        "algorithms",
+        "functional-programming",
+        "haskell",
+        "英文",
+        "进阶",
+        "liuxinyu95"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "PRMLT",
+      "desc": "Matlab code of machine learning algorithms in book PRML",
+      "url": "https://github.com/PRML/PRMLT",
+      "category": "cs",
+      "tags": [
+        "MATLAB",
+        "algorithms",
+        "machine-learning",
+        "machine-learning-algorithms",
+        "英文",
+        "进阶",
+        "PRML"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "javascript-datastructures-algorithms",
+      "desc": ":books: collection of JavaScript and TypeScript data structures and algorithms for education purposes. Source code bundle of JavaScript algorithms and data stru",
+      "url": "https://github.com/loiane/javascript-datastructures-algorithms",
+      "category": "cs",
+      "tags": [
+        "TypeScript",
+        "algorithm",
+        "avl-tree",
+        "binary-tree",
+        "英文",
+        "进阶",
+        "loiane"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "papers-we-love",
+      "desc": "Papers from the computer science community to read and discuss.",
+      "url": "https://github.com/papers-we-love/papers-we-love",
+      "category": "cs",
+      "tags": [
+        "Shell",
+        "awesome",
+        "computer-science",
+        "meetup",
+        "英文",
+        "高级",
+        "papers-we-love"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "awesome-courses",
+      "desc": ":books: List of awesome university courses for learning Computer Science!",
+      "url": "https://github.com/prakhar1989/awesome-courses",
+      "category": "cs",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "computer-science",
+        "顶流开源",
+        "英文",
+        "入门",
+        "prakhar1989"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "awesome-youtubers",
+      "desc": "An awesome list of awesome YouTubers that teach about technology. Tutorials about web development, computer science, machine learning, game development, cyberse",
+      "url": "https://github.com/JoseDeFreitas/awesome-youtubers",
+      "category": "cs",
+      "tags": [
+        "Markdown",
+        "awesome",
+        "awesome-list",
+        "list",
+        "英文",
+        "入门",
+        "JoseDeFreitas"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "etcd",
+      "desc": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "url": "https://github.com/etcd-io/etcd",
+      "category": "eng",
+      "tags": [
+        "Go",
+        "cncf",
+        "consensus",
+        "database",
+        "英文",
+        "高级",
+        "etcd-io"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "seaweedfs",
+      "desc": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of",
+      "url": "https://github.com/seaweedfs/seaweedfs",
+      "category": "eng",
+      "tags": [
+        "Go",
+        "blob-storage",
+        "cloud-drive",
+        "distributed-file-system",
+        "英文",
+        "高级",
+        "seaweedfs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "Hystrix",
+      "desc": "Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, stop cascading failur",
+      "url": "https://github.com/Netflix/Hystrix",
+      "category": "eng",
+      "tags": [
+        "Java",
+        "顶流开源",
+        "英文",
+        "高级",
+        "Netflix"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "zipkin",
+      "desc": "Zipkin is a distributed tracing system",
+      "url": "https://github.com/openzipkin/zipkin",
+      "category": "eng",
+      "tags": [
+        "Java",
+        "distributed-tracing",
+        "observability",
+        "openzipkin",
+        "英文",
+        "高级",
+        "openzipkin"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "pulsar",
+      "desc": "Apache Pulsar - distributed pub-sub messaging system",
+      "url": "https://github.com/apache/pulsar",
+      "category": "eng",
+      "tags": [
+        "Java",
+        "event-streaming",
+        "messaging",
+        "pubsub",
+        "英文",
+        "高级",
+        "apache"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "Qix",
+      "desc": "Machine Learning、Deep Learning、PostgreSQL、Distributed System、Node.Js、Golang",
+      "url": "https://github.com/ty4z2008/Qix",
+      "category": "eng",
+      "tags": [
+        "awesome",
+        "deep-learning",
+        "distributed-computing",
+        "顶流开源",
+        "英文",
+        "高级",
+        "ty4z2008"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "juicefs",
+      "desc": "JuiceFS is a distributed POSIX file system built on top of Redis and S3.",
+      "url": "https://github.com/juicedata/juicefs",
+      "category": "eng",
+      "tags": [
+        "Go",
+        "bigdata",
+        "cloud-native",
+        "distributed-systems",
+        "英文",
+        "高级",
+        "juicedata"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "pinpoint",
+      "desc": "APM, (Application Performance Management) tool for large-scale distributed systems.",
+      "url": "https://github.com/pinpoint-apm/pinpoint",
+      "category": "eng",
+      "tags": [
+        "Java",
+        "agent",
+        "apm",
+        "distributed-tracing",
+        "英文",
+        "高级",
+        "pinpoint-apm"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "core",
+      "desc": "A toolchain for building scalable, enterprise-ready component systems on top of TypeScript and Web Component standards. Stencil components can be distributed na",
+      "url": "https://github.com/stenciljs/core",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "custom-element",
+        "design-system",
+        "ionic",
+        "英文",
+        "高级",
+        "stenciljs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "awesome-system-design",
+      "desc": "A curated list of awesome System Design (A.K.A. Distributed Systems) resources.",
+      "url": "https://github.com/madd86/awesome-system-design",
+      "category": "eng",
+      "tags": [
+        "distributed-systems",
+        "hadoop-ecosystem",
+        "interview",
+        "顶流开源",
+        "英文",
+        "入门",
+        "madd86"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "awesome-distributed-systems",
+      "desc": "A curated list to learn about distributed systems",
+      "url": "https://github.com/theanalyst/awesome-distributed-systems",
+      "category": "eng",
+      "tags": [
+        "architecture",
+        "consensus",
+        "distributed-systems",
+        "顶流开源",
+        "英文",
+        "入门",
+        "theanalyst"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "talent-plan",
+      "desc": "open source training courses about distributed database and distributed systems",
+      "url": "https://github.com/pingcap/talent-plan",
+      "category": "eng",
+      "tags": [
+        "Rust",
+        "distributed-database",
+        "distributed-systems",
+        "golang",
+        "英文",
+        "高级",
+        "pingcap"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "Activiti",
+      "desc": "Activiti is a light-weight workflow and Business Process Management (BPM) Platform targeted at business people, developers and system admins. Its core is a supe",
+      "url": "https://github.com/Activiti/Activiti",
+      "category": "eng",
+      "tags": [
+        "Java",
+        "activiti",
+        "bpm",
+        "bpmn",
+        "英文",
+        "高级",
+        "Activiti"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "3FS",
+      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "category": "eng",
+      "tags": [
+        "C++",
+        "distributed-file-system",
+        "顶流开源",
+        "英文",
+        "高级",
+        "deepseek-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "distsys-class",
+      "desc": "Class materials for a distributed systems lecture series",
+      "url": "https://github.com/aphyr/distsys-class",
+      "category": "eng",
+      "tags": [
+        "顶流开源",
+        "英文",
+        "高级",
+        "aphyr"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "wtfjs",
+      "desc": "A list of funny and tricky JavaScript examples",
+      "url": "https://github.com/denysdovhan/wtfjs",
+      "category": "code",
+      "tags": [
+        "JavaScript",
+        "book",
+        "handbook",
+        "javascript",
+        "英文",
+        "进阶",
+        "denysdovhan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "Some-Many-Books",
+      "desc": "个人收藏书籍列表 PDF下载 百度云 电子书下载 ==礠緢舝揽躋瑥玮獺捈遍縤湑玤怃顷橲誕鞀覄琤镾忺鬵齶陛飙驨庤憗诡熇荝蹿巾鴡饌斄碀遯遠傪囷詊偍澐匁庾曾戢悒猄迵徬摵宬甂孺郳糣螨吮覘綔氊豀纴嫤惗跚銸莻箤惉輘芴蛣謙蘲脐冇穖謥貛璕掸災廟釨儼滘茧懦蝾谘睃玿鱪飄雓棽歗闸譐争癒搉谠栝陶林焉訨寵贶盼珲洝箒赤瓱鵸磕韡溋阩棉兤诚厐噆熙",
+      "url": "https://github.com/Dujltqzv/Some-Many-Books",
+      "category": "code",
+      "tags": [
+        "顶流开源",
+        "中文",
+        "入门",
+        "Dujltqzv"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 95
+    },
+    {
+      "name": "node-lessons",
+      "desc": ":closed_book:《Node.js 包教不包会》 by alsotang",
+      "url": "https://github.com/alsotang/node-lessons",
+      "category": "code",
+      "tags": [
+        "JavaScript",
+        "javascript",
+        "nodejs",
+        "顶流开源",
+        "中文",
+        "进阶",
+        "alsotang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 94
+    },
+    {
+      "name": "typescript-book",
+      "desc": "The Concise TypeScript Book: A Concise Guide to Effective Development in TypeScript. Free and Open Source.",
+      "url": "https://github.com/gibbok/typescript-book",
+      "category": "code",
+      "tags": [
+        "TypeScript",
+        "book",
+        "free",
+        "javascript",
+        "英文",
+        "进阶",
+        "gibbok"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "Awsome-Front-End-learning-resource",
+      "desc": ":octocat:GitHub最全的前端资源汇总仓库（包括前端学习、开发资源、求职面试等）",
+      "url": "https://github.com/helloqingfeng/Awsome-Front-End-learning-resource",
+      "category": "code",
+      "tags": [
+        "PHP",
+        "book",
+        "frontend",
+        "interview",
+        "中文",
+        "进阶",
+        "helloqingfeng"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 92
+    },
+    {
+      "name": "you-dont-know-js-ru",
+      "desc": "Russian translation of \"You Don't Know JS\" book series",
+      "url": "https://github.com/azat-io/you-dont-know-js-ru",
+      "category": "code",
+      "tags": [
+        "book",
+        "javascript",
+        "translation",
+        "顶流开源",
+        "英文",
+        "进阶",
+        "azat-io"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "thejsway",
+      "desc": "The JavaScript Way book",
+      "url": "https://github.com/thejsway/thejsway",
+      "category": "code",
+      "tags": [
+        "CSS",
+        "book",
+        "es2015",
+        "es6",
+        "英文",
+        "进阶",
+        "thejsway"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "bookshelf",
+      "desc": "A simple Node.js ORM for PostgreSQL, MySQL and SQLite3 built on top of Knex.js",
+      "url": "https://github.com/bookshelf/bookshelf",
+      "category": "code",
+      "tags": [
+        "JavaScript",
+        "bookshelf",
+        "database",
+        "javascript",
+        "英文",
+        "进阶",
+        "bookshelf"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "project-based-learning",
+      "desc": "Curated list of project-based tutorials",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "category": "code",
+      "tags": [
+        "Python",
+        "beginner-project",
+        "cpp",
+        "golang",
+        "英文",
+        "入门",
+        "practical-tutorials"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "awesome-go",
+      "desc": "A curated list of awesome Go frameworks, libraries and software",
+      "url": "https://github.com/avelino/awesome-go",
+      "category": "code",
+      "tags": [
+        "Go",
+        "awesome",
+        "awesome-list",
+        "go",
+        "英文",
+        "入门",
+        "avelino"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "ollama",
+      "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "url": "https://github.com/ollama/ollama",
+      "category": "code",
+      "tags": [
+        "Go",
+        "deepseek",
+        "gemma",
+        "glm",
+        "英文",
+        "进阶",
+        "ollama"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "go",
+      "desc": "The Go programming language",
+      "url": "https://github.com/golang/go",
+      "category": "code",
+      "tags": [
+        "Go",
+        "go",
+        "golang",
+        "language",
+        "英文",
+        "进阶",
+        "golang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "last30days-skill",
+      "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "code",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "artificial-intelligence",
+        "automation",
+        "英文",
+        "进阶",
+        "mvanhorn"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "caddy",
+      "desc": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+      "url": "https://github.com/caddyserver/caddy",
+      "category": "code",
+      "tags": [
+        "Go",
+        "acme",
+        "automatic-https",
+        "caddy",
+        "英文",
+        "进阶",
+        "caddyserver"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "union",
+      "desc": "The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance.",
+      "url": "https://github.com/unionlabs/union",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "astro",
+        "blockchain",
+        "cosmos",
+        "英文",
+        "进阶",
+        "unionlabs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "act",
+      "desc": "Run your GitHub Actions locally",
+      "url": "https://github.com/nektos/act",
+      "category": "code",
+      "tags": [
+        "Go",
+        "ci",
+        "devops",
+        "github-actions",
+        "英文",
+        "进阶",
+        "nektos"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "moby",
+      "desc": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+      "url": "https://github.com/moby/moby",
+      "category": "code",
+      "tags": [
+        "Go",
+        "containers",
+        "docker",
+        "go",
+        "英文",
+        "进阶",
+        "moby"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "traefik",
+      "desc": "The Cloud Native Application Proxy",
+      "url": "https://github.com/traefik/traefik",
+      "category": "code",
+      "tags": [
+        "Go",
+        "consul",
+        "docker",
+        "gateway",
+        "英文",
+        "进阶",
+        "traefik"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "rclone",
+      "desc": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex File",
+      "url": "https://github.com/rclone/rclone",
+      "category": "code",
+      "tags": [
+        "Go",
+        "azure-blob",
+        "azure-blob-storage",
+        "azure-files",
+        "英文",
+        "进阶",
+        "rclone"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "gitea",
+      "desc": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry an",
+      "url": "https://github.com/go-gitea/gitea",
+      "category": "code",
+      "tags": [
+        "Go",
+        "bitbucket",
+        "cicd",
+        "devops",
+        "英文",
+        "进阶",
+        "go-gitea"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "project-layout",
+      "desc": "Standard Go Project Layout",
+      "url": "https://github.com/golang-standards/project-layout",
+      "category": "code",
+      "tags": [
+        "Makefile",
+        "go",
+        "golang",
+        "project-structure",
+        "英文",
+        "进阶",
+        "golang-standards"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "alist",
+      "desc": "A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。",
+      "url": "https://github.com/AlistGo/alist",
+      "category": "code",
+      "tags": [
+        "Go",
+        "file-server",
+        "gin",
+        "golang",
+        "中文",
+        "进阶",
+        "AlistGo"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 97
+    },
+    {
+      "name": "prompts.chat",
+      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete pr",
+      "url": "https://github.com/f/prompts.chat",
+      "category": "llm",
+      "tags": [
+        "MDX",
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "英文",
+        "入门",
+        "f"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "awesome-llm-apps",
+      "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "agents",
+        "llms",
+        "python",
+        "英文",
+        "入门",
+        "Shubhamsaboo"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "awesome-claude-code",
+      "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "agentic-code",
+        "agentic-coding",
+        "英文",
+        "入门",
+        "hesreallyhim"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "Awesome-LLM",
+      "desc": "Awesome-LLM: a curated list of Large Language Model",
+      "url": "https://github.com/Hannibal046/Awesome-LLM",
+      "category": "llm",
+      "tags": [
+        "顶流开源",
+        "英文",
+        "入门",
+        "Hannibal046"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "Self-Hosting-Guide",
+      "desc": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Inc",
+      "url": "https://github.com/mikeroyal/Self-Hosting-Guide",
+      "category": "llm",
+      "tags": [
+        "Dockerfile",
+        "authentication",
+        "awesome",
+        "awesome-list",
+        "英文",
+        "进阶",
+        "mikeroyal"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "Awesome-Chinese-LLM",
+      "desc": "整理开源的中文大语言模型，以规模较小、可私有化部署、训练成本较低的模型为主，包括底座模型，垂直领域微调及应用，数据集与教程等。",
+      "url": "https://github.com/AiHubCN/Awesome-Chinese-LLM",
+      "category": "llm",
+      "tags": [
+        "awesome-lists",
+        "chatglm",
+        "chinese",
+        "顶流开源",
+        "中文",
+        "入门",
+        "AiHubCN"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 95
+    },
+    {
+      "name": "awesome-ai-engineering",
+      "desc": "A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI",
+      "url": "https://github.com/dipakkr/awesome-ai-engineering",
+      "category": "llm",
+      "tags": [
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "顶流开源",
+        "英文",
+        "入门",
+        "dipakkr"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "awesome-codex-skills",
+      "desc": "A curated list of practical Codex skills for automating workflows across the Codex CLI and API.",
+      "url": "https://github.com/composio-community/awesome-codex-skills",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "awesome",
+        "awesome-lists",
+        "awesome-resources",
+        "英文",
+        "入门",
+        "composio-community"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "awesome-ai-apps",
+      "desc": "A collection of projects showcasing RAG, agents, workflows, and other AI use cases",
+      "url": "https://github.com/Arindam200/awesome-ai-apps",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "agents",
+        "ai",
+        "hacktoberfest",
+        "英文",
+        "入门",
+        "Arindam200"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "awesome-free-llm-apis",
+      "desc": "List of Permanent Free LLM API (API Keys)",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "category": "llm",
+      "tags": [
+        "JavaScript",
+        "ai",
+        "aion",
+        "api",
+        "英文",
+        "入门",
+        "mnfst"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "PaddleNLP",
+      "desc": "Easy-to-use and powerful LLM and SLM library with awesome model zoo.",
+      "url": "https://github.com/PaddlePaddle/PaddleNLP",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "bert",
+        "compression",
+        "distributed-training",
+        "英文",
+        "入门",
+        "PaddlePaddle"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "awesome-generative-ai",
+      "desc": "A curated list of modern Generative Artificial Intelligence projects and services",
+      "url": "https://github.com/steven2358/awesome-generative-ai",
+      "category": "llm",
+      "tags": [
+        "ai",
+        "artificial-intelligence",
+        "awesome",
+        "顶流开源",
+        "英文",
+        "入门",
+        "steven2358"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "awesome-langchain",
+      "desc": "Awesome list of tools and projects with the awesome LangChain framework",
+      "url": "https://github.com/kyrolabs/awesome-langchain",
+      "category": "llm",
+      "tags": [
+        "ai",
+        "awesome",
+        "awesome-list",
+        "顶流开源",
+        "英文",
+        "入门",
+        "kyrolabs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "anomaly-detection-resources",
+      "desc": "Anomaly detection related books, papers, videos, and toolboxes. Last update late 2025 for LLM and VLM works!",
+      "url": "https://github.com/yzhao062/anomaly-detection-resources",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "anomaly-detection",
+        "awesome",
+        "awesome-list",
+        "英文",
+        "高级",
+        "yzhao062"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "awesome-prompts",
+      "desc": "Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.",
+      "url": "https://github.com/ai-boost/awesome-prompts",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "agents",
+        "awesome",
+        "awesome-list",
+        "英文",
+        "入门",
+        "ai-boost"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "funNLP",
+      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中",
+      "url": "https://github.com/fighting41love/funNLP",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "顶流开源",
+        "中文",
+        "入门",
+        "fighting41love"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 99
+    },
+    {
+      "name": "awesome-machine-learning",
+      "desc": "A curated list of awesome Machine Learning frameworks, libraries and software.",
+      "url": "https://github.com/josephmisiti/awesome-machine-learning",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "顶流开源",
+        "英文",
+        "入门",
+        "josephmisiti"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "desc": "500 AI Machine learning Deep learning Computer vision NLP Projects with code",
+      "url": "https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "category": "dlml",
+      "tags": [
+        "artificial-intelligence",
+        "artificial-intelligence-projects",
+        "awesome",
+        "顶流开源",
+        "英文",
+        "进阶",
+        "ashishpatel26"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "best-of-ml-python",
+      "desc": "A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "category": "dlml",
+      "tags": [
+        "automl",
+        "chatgpt",
+        "data-analysis",
+        "顶流开源",
+        "英文",
+        "入门",
+        "lukasmasuch"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "awesome-production-machine-learning",
+      "desc": "A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning",
+      "url": "https://github.com/EthicalML/awesome-production-machine-learning",
+      "category": "dlml",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "data-mining",
+        "顶流开源",
+        "英文",
+        "入门",
+        "EthicalML"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "Machine-Learning-Tutorials",
+      "desc": "machine learning and deep learning tutorials, articles and other resources",
+      "url": "https://github.com/ujjwalkarn/Machine-Learning-Tutorials",
+      "category": "dlml",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "deep-learning",
+        "顶流开源",
+        "英文",
+        "入门",
+        "ujjwalkarn"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "awesome-ml-for-cybersecurity",
+      "desc": ":octocat: Machine Learning for Cyber Security",
+      "url": "https://github.com/jivoi/awesome-ml-for-cybersecurity",
+      "category": "dlml",
+      "tags": [
+        "awesome-list",
+        "cyber-security",
+        "data-mining",
+        "顶流开源",
+        "英文",
+        "入门",
+        "jivoi"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "awesome-project-ideas",
+      "desc": "Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas",
+      "url": "https://github.com/NirantK/awesome-project-ideas",
+      "category": "dlml",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "classification",
+        "顶流开源",
+        "英文",
+        "入门",
+        "NirantK"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "awesome-multimodal-ml",
+      "desc": "Reading list for research topics in multimodal machine learning",
+      "url": "https://github.com/pliang279/awesome-multimodal-ml",
+      "category": "dlml",
+      "tags": [
+        "computer-vision",
+        "deep-learning",
+        "healthcare",
+        "顶流开源",
+        "英文",
+        "入门",
+        "pliang279"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "awesome-machine-learning-on-source-code",
+      "desc": "Cool links & research papers related to Machine Learning applied to source code (MLonCode)",
+      "url": "https://github.com/src-d/awesome-machine-learning-on-source-code",
+      "category": "dlml",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "machine-learning",
+        "顶流开源",
+        "英文",
+        "入门",
+        "src-d"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "Book5_Essentials-of-Probability-and-Statistics",
+      "desc": "Book_5_《统计至简》 | 鸢尾花书：从加减乘除到机器学习；上架！",
+      "url": "https://github.com/Visualize-ML/Book5_Essentials-of-Probability-and-Statistics",
+      "category": "math",
+      "tags": [
+        "Jupyter Notebook",
+        "machine-learning",
+        "multivariate-statistics",
+        "pca",
+        "中文",
+        "进阶",
+        "Visualize-ML"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 89
+    },
+    {
+      "name": "practical-statistics-for-data-scientists",
+      "desc": "Code repository for O'Reilly book",
+      "url": "https://github.com/gedeck/practical-statistics-for-data-scientists",
+      "category": "math",
+      "tags": [
+        "Jupyter Notebook",
+        "顶流开源",
+        "英文",
+        "进阶",
+        "gedeck"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "stat-cookbook",
+      "desc": ":orange_book: The probability and statistics cookbook",
+      "url": "https://github.com/mavam/stat-cookbook",
+      "category": "math",
+      "tags": [
+        "TeX",
+        "cheatsheet",
+        "cookbook",
+        "probability",
+        "英文",
+        "进阶",
+        "mavam"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "Books",
+      "desc": "Books / PDFS / EPUBS for different fields of programming . READ GROW AND ENJOY",
+      "url": "https://github.com/Rishabh-creator601/Books",
+      "category": "math",
+      "tags": [
+        "computer-vision",
+        "cpp",
+        "deep-learning",
+        "顶流开源",
+        "英文",
+        "进阶",
+        "Rishabh-creator601"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "statistics-for-data-scientists",
+      "desc": "Code and data associated with the book \"Statistics for Data Scientists: 50 Essential Concepts\"",
+      "url": "https://github.com/andrewgbruce/statistics-for-data-scientists",
+      "category": "math",
+      "tags": [
+        "R",
+        "顶流开源",
+        "英文",
+        "进阶",
+        "andrewgbruce"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "typescript-book",
+      "desc": ":books: The definitive guide to TypeScript and possibly the best TypeScript book :book:. Free and Open Source",
+      "url": "https://github.com/basarat/typescript-book",
+      "category": "science",
+      "tags": [
+        "TypeScript",
+        "free",
+        "open-source",
+        "typescript",
+        "英文",
+        "进阶",
+        "basarat"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "LeetCUDA",
+      "desc": "An Open-source book with Modern CUDA learning Notes for Beginners - BF16/FP8/FP4, HGEMM, CuTe, Flash-Attention, etc.",
+      "url": "https://github.com/xlite-dev/LeetCUDA",
+      "category": "science",
+      "tags": [
+        "TeX",
+        "cuda",
+        "cuda-12",
+        "cuda-cpp",
+        "英文",
+        "入门",
+        "xlite-dev"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "PhiCookBook",
+      "desc": "This is a Phi Family of SLMs book for getting started with Phi Models. Phi a family of open sourced AI models developed by Microsoft. Phi models are the most ca",
+      "url": "https://github.com/microsoft/PhiCookBook",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "cookbook",
+        "language-model",
+        "phi-4",
+        "英文",
+        "进阶",
+        "microsoft"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "the-sourdough-framework",
+      "desc": "Open source book dedicated to helping you to make the best possible sourdough bread at home.",
+      "url": "https://github.com/hendricius/the-sourdough-framework",
+      "category": "science",
+      "tags": [
+        "TeX",
+        "baking",
+        "bread",
+        "cooking",
+        "英文",
+        "进阶",
+        "hendricius"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "awesome-opensource-documents",
+      "desc": ":blue_book: A curated list of awesome open source or open source licensed documents, guides, books.",
+      "url": "https://github.com/44bits/awesome-opensource-documents",
+      "category": "science",
+      "tags": [
+        "顶流开源",
+        "英文",
+        "入门",
+        "44bits"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "python-coding-interview",
+      "desc": "A middle-to-high level open source algorithm book designed with coding interview at heart!",
+      "url": "https://github.com/liyin2015/python-coding-interview",
+      "category": "science",
+      "tags": [
+        "TeX",
+        "algorithm",
+        "algorithms",
+        "algorithms-and-data-structures",
+        "英文",
+        "进阶",
+        "liyin2015"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "bookracy",
+      "desc": "Free, open-source book search, reader and library.",
+      "url": "https://github.com/BookracyFOS/bookracy",
+      "category": "science",
+      "tags": [
+        "TypeScript",
+        "顶流开源",
+        "英文",
+        "进阶",
+        "BookracyFOS"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "geocompr",
+      "desc": "Geocomputation with R: an open source book",
+      "url": "https://github.com/geocompx/geocompr",
+      "category": "science",
+      "tags": [
+        "R",
+        "book",
+        "course",
+        "education",
+        "英文",
+        "进阶",
+        "geocompx"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "state-of-open-source-ai",
+      "desc": ":closed_book: Clarity in the current fast-paced mess of Open Source innovation",
+      "url": "https://github.com/premAI-io/state-of-open-source-ai",
+      "category": "science",
+      "tags": [
+        "TeX",
+        "ai",
+        "book",
+        "hacktoberfest",
+        "英文",
+        "进阶",
+        "premAI-io"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "gotgithub",
+      "desc": "GotGitHub: an open source E-book about GitHub in Chinese",
+      "url": "https://github.com/gotgit/gotgithub",
+      "category": "science",
+      "tags": [
+        "CSS",
+        "顶流开源",
+        "英文",
+        "进阶",
+        "gotgit"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "book-story",
+      "desc": "Book's Story — Material You eBook reader built with Jetpack Compose. Free & Open source & Ad-free, with extensive customization options and support for multiple",
+      "url": "https://github.com/Acclorite/book-story",
+      "category": "science",
+      "tags": [
+        "Kotlin",
+        "android",
+        "app",
+        "application",
+        "英文",
+        "进阶",
+        "Acclorite"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "bfe-book",
+      "desc": "In-depth Understanding of BFE《深入理解BFE》（Book for BFE, a CNCF open source project. both in English and in Chinese）",
+      "url": "https://github.com/baidu/bfe-book",
+      "category": "science",
+      "tags": [
+        "顶流开源",
+        "中文",
+        "高级",
+        "baidu"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 86
+    },
+    {
+      "name": "awesome-quant",
+      "desc": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "category": "econ",
+      "tags": [
+        "Python",
+        "algorithmic-trading-engine",
+        "algorithmic-trading-library",
+        "algotrading",
+        "英文",
+        "入门",
+        "wilsonfreitas"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "quant-trading",
+      "desc": "Python quantitative trading strategies including VIX Calculator, Pattern Recognition, Commodity Trading Advisor, Monte Carlo, Options Straddle, Shooting Star, L",
+      "url": "https://github.com/je-suis-tm/quant-trading",
+      "category": "econ",
+      "tags": [
+        "Python",
+        "algorithmic-trading",
+        "bollinger-bands",
+        "commodity-trading",
+        "英文",
+        "入门",
+        "je-suis-tm"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "Team-Cognitive-Load-Assessment",
+      "desc": "A template for a team cognitive load assessment. Based on some of the ideas in the book _Team Topologies_ by Matthew Skelton [@matthewskelton](https://github.co",
+      "url": "https://github.com/TeamTopologies/Team-Cognitive-Load-Assessment",
+      "category": "psych",
+      "tags": [
+        "顶流开源",
+        "英文",
+        "进阶",
+        "TeamTopologies"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
+    },
+    {
+      "name": "book",
+      "desc": "Computational Cognitive Neuroscience textbook",
+      "url": "https://github.com/compcogneuro/book",
+      "category": "psych",
+      "tags": [
+        "TeX",
+        "basal-ganglia",
+        "cognitive-neuroscience",
+        "computational-neuroscience",
+        "英文",
+        "进阶",
+        "compcogneuro"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
     }
   ],
   "categories": [
