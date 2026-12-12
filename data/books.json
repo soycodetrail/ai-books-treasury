@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:54:10.085Z",
+  "updatedAt": "2026-12-12T16:39:27.094Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -8556,25 +8556,6 @@
         "英文",
         "进阶",
         "caddyserver"
-      ],
-      "icon": "",
-      "bg": "",
-      "tool": "英文",
-      "hot": 98
-    },
-    {
-      "name": "union",
-      "desc": "The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance.",
-      "url": "https://github.com/unionlabs/union",
-      "category": "code",
-      "tags": [
-        "Rust",
-        "astro",
-        "blockchain",
-        "cosmos",
-        "英文",
-        "进阶",
-        "unionlabs"
       ],
       "icon": "",
       "bg": "",

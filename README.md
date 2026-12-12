@@ -1,7 +1,7 @@
 # 开源书籍宝库
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-846-2563eb)](https://soycodetrail.github.io/ai-books-treasury/)
+[![Items](https://img.shields.io/badge/items-845-2563eb)](https://soycodetrail.github.io/ai-books-treasury/)
 [![Categories](https://img.shields.io/badge/categories-12-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/ai-books-treasury/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-12 14:54:10 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-12 16:39:27 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,14 +24,14 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（846 个精选条目 / 12 个分类）
+## 内容导航（845 个精选条目 / 12 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/ai-books-treasury/)中按关键字与标签即时筛选。
 
 - [AI Agent](#cat-ai-agent)（90）
 - [大模型 LLM](#cat-大模型-llm)（84）
 - [深度学习 / 机器学习](#cat-深度学习-机器学习)（131）
-- [编程语言](#cat-编程语言)（129）
+- [编程语言](#cat-编程语言)（128）
 - [计算机核心](#cat-计算机核心)（90）
 - [工程实践](#cat-工程实践)（74）
 - [数学](#cat-数学)（34）
@@ -670,7 +670,7 @@
 
 <a id="cat-编程语言" name="cat-编程语言"></a>
 
-### 编程语言（129）
+### 编程语言（128）
 
 - [awesome-go](https://github.com/avelino/awesome-go) — A curated list of awesome Go frameworks, libraries and software  
   标签：Go / awesome / awesome-list / go / 英文
@@ -718,8 +718,6 @@
   标签：Python / cli / cti / cybersecurity / 英文
 - [traefik](https://github.com/traefik/traefik) — The Cloud Native Application Proxy  
   标签：Go / consul / docker / gateway / 英文
-- [union](https://github.com/unionlabs/union) — The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance.  
-  标签：Rust / astro / blockchain / cosmos / 英文
 - [alist](https://github.com/AlistGo/alist) — A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。  
   标签：Go / file-server / gin / golang / 中文
 - [core](https://github.com/home-assistant/core) — :house_with_garden: Open source home automation that puts local control and privacy first.  
