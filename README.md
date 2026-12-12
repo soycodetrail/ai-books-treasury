@@ -1,7 +1,7 @@
 # 开源书籍宝库
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-524-2563eb)](https://soycodetrail.github.io/ai-books-treasury/)
+[![Items](https://img.shields.io/badge/items-846-2563eb)](https://soycodetrail.github.io/ai-books-treasury/)
 [![Categories](https://img.shields.io/badge/categories-12-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/ai-books-treasury/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-12 14:47:20 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-12 14:54:10 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,33 +24,125 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（524 个精选条目 / 12 个分类）
+## 内容导航（846 个精选条目 / 12 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/ai-books-treasury/)中按关键字与标签即时筛选。
 
-- [AI Agent](#cat-ai-agent)（44）
-- [大模型 LLM](#cat-大模型-llm)（60）
-- [深度学习 / 机器学习](#cat-深度学习-机器学习)（70）
-- [编程语言](#cat-编程语言)（81）
-- [计算机核心](#cat-计算机核心)（48）
-- [工程实践](#cat-工程实践)（35）
+- [AI Agent](#cat-ai-agent)（90）
+- [大模型 LLM](#cat-大模型-llm)（84）
+- [深度学习 / 机器学习](#cat-深度学习-机器学习)（131）
+- [编程语言](#cat-编程语言)（129）
+- [计算机核心](#cat-计算机核心)（90）
+- [工程实践](#cat-工程实践)（74）
 - [数学](#cat-数学)（34）
-- [科学通识](#cat-科学通识)（26）
+- [科学通识](#cat-科学通识)（70）
 - [心理与认知](#cat-心理与认知)（12）
 - [哲学与思想](#cat-哲学与思想)（21）
-- [文学与人文](#cat-文学与人文)（77）
-- [经济与商业](#cat-经济与商业)（16）
+- [文学与人文](#cat-文学与人文)（81）
+- [经济与商业](#cat-经济与商业)（30）
 
 ---
 
 <a id="cat-ai-agent" name="cat-ai-agent"></a>
 
-### AI Agent（44）
+### AI Agent（90）
 
 - [深入理解 AI Agent：设计原理与工程实践](https://github.com/bojieli/ai-agent-book) — 围绕「Agent = LLM + 上下文 + 工具」核心公式，10 章从原理讲到工程实战，正文、配图、108 个配套实验全部开源，曾登 GitHub Trending。  
   标签：Agent 架构 / 上下文工程 / 开源实验 / 中文 / 进阶
+- [agency-agents](https://github.com/msitarzewski/agency-agents) — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specializ  
+  标签：Shell / 精选书籍 / 英文 / 进阶 / msitarzewski
+- [claw-code](https://github.com/ultraworkers/claw-code) — An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.  
+  标签：Rust / 精选书籍 / 英文 / 进阶 / ultraworkers
+- [ECC](https://github.com/affaan-m/ECC) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor  
+  标签：JavaScript / ai-agents / anthropic / claude / 英文
+- [firecrawl](https://github.com/firecrawl/firecrawl) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.  
+  标签：TypeScript / ai / ai-agents / ai-crawler / 英文
+- [hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you  
+  标签：Python / ai / ai-agent / ai-agents / 英文
+- [opencode](https://github.com/anomalyco/opencode) — The open source coding agent.  
+  标签：TypeScript / 精选书籍 / 英文 / 进阶 / anomalyco
+- [ponytail](https://github.com/DietrichGebert/ponytail) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.  
+  标签：JavaScript / agent-skills / ai-agents / claude / 英文
+- [skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory.  
+  标签：Shell / 精选书籍 / 英文 / 进阶 / mattpocock
+- [skills](https://github.com/anthropics/skills) — Public repository for Agent Skills  
+  标签：Python / agent-skills / 精选书籍 / 英文 / 进阶
+- [superpowers](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works.  
+  标签：Shell / ai / brainstorming / coding / 英文
+- [Agent-Reach](https://github.com/Panniantong/Agent-Reach) — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.  
+  标签：Python / agent-infrastructure / ai-agent / ai-search / 英文
+- [agent-skills](https://github.com/addyosmani/agent-skills) — Production-grade engineering skills for AI coding agents.  
+  标签：JavaScript / agent-skills / antigravity / claude-code / 英文
+- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.  
+  标签：awesome-list / design-md / design-system / 精选书籍 / 英文
+- [browser-use](https://github.com/browser-use/browser-use) — Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.  
+  标签：Python / ai-agents / ai-tools / browser-agent / 英文
+- [caveman](https://github.com/JuliusBrussee/caveman) — why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.  
+  标签：Go / ai / anthropic / caveman / 英文
+- [claude-code](https://github.com/anthropics/claude-code) — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining c  
+  标签：TypeScript / 精选书籍 / 英文 / 进阶 / anthropics
+- [claude-mem](https://github.com/thedotmack/claude-mem) — Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context ba  
+  标签：TypeScript / ai / ai-agents / ai-memory / 英文
+- [codex](https://github.com/openai/codex) — Lightweight coding agent that runs in your terminal  
+  标签：Rust / 精选书籍 / 英文 / 进阶 / openai
+- [dify](https://github.com/langgenius/dify) — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move  
+  标签：Python / agent / agentic-ai / agentic-framework / 英文
+- [gstack](https://github.com/garrytan/gstack) — Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.  
+  标签：TypeScript / agent-skills / ai-agents / claude-code / 英文
+- [impeccable](https://github.com/pbakaus/impeccable) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.  
+  标签：Rust / agent-skills / ai / anti-slop / 英文
+- [langchain](https://github.com/langchain-ai/langchain) — The agent engineering platform.  
+  标签：Python / agents / ai / ai-agents / 英文
+- [langflow](https://github.com/langflow-ai/langflow) — Langflow is a powerful tool for building and deploying AI-powered agents and workflows.  
+  标签：Python / agents / chatgpt / generative-ai / 英文
+- [paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at work  
+  标签：TypeScript / acpx / agent-orchestration / agent-skills / 英文
+- [pi](https://github.com/earendil-works/pi) — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI  
+  标签：TypeScript / 精选书籍 / 英文 / 进阶 / earendil-works
+- [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) — FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qode  
+  标签：ai / bolt / cluely / 精选书籍 / 英文
+- [taste-skill](https://github.com/Leonxlnx/taste-skill) — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages  
+  标签：JavaScript / agent-skills / ai-agents / anti-slop / 英文
+- [TradingAgents](https://github.com/TauricResearch/TradingAgents) — TradingAgents: Towards Agentic Finance Research  
+  标签：TypeScript / agent / finance / investment / 英文
+- [archify](https://github.com/tt-a1i/archify) — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An A  
+  标签：JavaScript / agent-skills / ai-agents / architecture-diagram / 英文
+- [autoresearch](https://github.com/karpathy/autoresearch) — AI agents running research on single-GPU nanochat training automatically  
+  标签：Python / 精选书籍 / 英文 / 进阶 / karpathy
+- [career-ops](https://github.com/career-ops-hq/career-ops) — Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover le  
+  标签：JavaScript / agent-skills / ai-agent / ai-job-search / 英文
+- [crawl4ai](https://github.com/unclecode/crawl4ai) — Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this  
+  标签：Python / ai / ai-agents / crawl4ai-cloud / 英文
+- [deer-flow](https://github.com/bytedance/deer-flow) — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message ga  
+  标签：Python / agent / agentic / agentic-framework / 英文
+- [gemini-cli](https://github.com/google-gemini/gemini-cli) — An open-source AI agent that brings the power of Gemini directly into your terminal.  
+  标签：TypeScript / ai / ai-agents / cli / 英文
+- [hello-agents](https://github.com/datawhalechina/hello-agents) — 《从零开始构建智能体》——从零开始的智能体原理与实践教程  
+  标签：Python / agent / llm / rag / 中文
+- [lobehub](https://github.com/lobehub/lobehub) — LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.  
+  标签：TypeScript / agent / agent-collaboration / agent-harness / 英文
+- [MinerU](https://github.com/opendatalab/MinerU) — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.  
+  标签：Python / ai4science / document-analysis / docx / 英文
+- [open-design](https://github.com/nexu-io/open-design) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and  
+  标签：TypeScript / agent-skills / ai-design / byok / 英文
+- [OpenHands](https://github.com/OpenHands/OpenHands) — OpenHands: AI-Driven Development  
+  标签：TypeScript / agent / artificial-intelligence / chatgpt / 英文
+- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI c  
+  标签：Python / agent / agentic-ai / ai / 英文
+- [ragflow](https://github.com/infiniflow/ragflow) — RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.  
+  标签：Go / agent-harness / agent-native-database / agentic-ai / 英文
+- [security-audit-skill](https://github.com/cloudflare/security-audit-skill) — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings  
+  标签：JavaScript / 精选书籍 / 英文 / 进阶 / cloudflare
+- [worldmonitor](https://github.com/koala73/worldmonitor) — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.  
+  标签：TypeScript / agent / ai / dashboard / 英文
+- [headroom](https://github.com/headroomlabs-ai/headroom) — Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Li  
+  标签：Python / agent / ai / anthropic / 英文
 - [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) — Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1  
   标签：Python / agent / agent-development / ai-agent / 英文
+- [ruflo](https://github.com/ruvnet/ruflo) — The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memo  
+  标签：TypeScript / agent-memory / agent-orchestration / agentic-ai / 英文
+- [unsloth](https://github.com/unslothai/unsloth) — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.  
+  标签：Python / agent / ai / chatgpt / 英文
 - [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) — Anthropic 官方 Agent 构建指南：区分 workflow 与 agent 两种形态，倡导「从简单组合开始」的工作流优先设计哲学，业界引用最广的 Agent 设计参考。  
   标签：Anthropic 官方 / 设计模式 / 必读指南 / 英文 / 进阶
 - [ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) — In-depth tutorials on LLMs, RAGs and real-world AI agent applications.  
@@ -138,20 +230,68 @@
 
 <a id="cat-大模型-llm" name="cat-大模型-llm"></a>
 
-### 大模型 LLM（60）
+### 大模型 LLM（84）
 
+- [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.  
+  标签：精选书籍 / 英文 / 进阶 / multica-ai
+- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and mode  
+  标签：Python / agentic-ai / agentic-workflow / agents / 英文
 - [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.  
   标签：Python / agents / llms / python / 英文
 - [prompts.chat](https://github.com/f/prompts.chat) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete pr  
   标签：MDX / ai / artificial-intelligence / awesome-list / 英文
+- [transformers](https://github.com/huggingface/transformers) — Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and  
+  标签：Python / audio / deep-learning / deepseek / 英文
 - [Build a Large Language Model (From Scratch)](https://github.com/rasbt/LLMs-from-scratch) — 从零用 PyTorch 手写一个类 GPT 大模型：注意力机制、预训练、微调一网打尽，GitHub 5 万+ 星，理解 LLM 内部原理的最佳实践书。  
   标签：从零实现 / PyTorch / 高星开源 / 英文 / 高级
+- [graphify](https://github.com/Graphify-Labs/graphify) — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini  
+  标签：Python / ai-agents / antigravity / ast / 英文
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) — LLM inference in C/C++  
+  标签：C++ / ggml / 精选书籍 / 英文 / 进阶
+- [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.  
+  标签：Python / ai-video-generator / content-creation / ffmpeg / 中文
+- [open-webui](https://github.com/open-webui/open-webui) — User-friendly AI Interface (Supports Ollama, OpenAI API, ...)  
+  标签：Svelte / ai / llm / llm-ui / 英文
 - [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa  
   标签：Python / agent-skills / agentic-code / agentic-coding / 英文
+- [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k  
+  标签：JavaScript / ai-agents / deepseek / deepseek-harness / 中文
+- [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) — Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports  
+  标签：Python / ai4science / chineseocr / document-parsing / 英文
+- [rtk](https://github.com/rtk-ai/rtk) — CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies  
+  标签：Rust / agentic-coding / ai-coding / anthropic / 英文
+- [vllm](https://github.com/vllm-project/vllm) — A high-throughput and memory-efficient inference and serving engine for LLMs  
+  标签：Python / amd / blackwell / cuda / 英文
 - [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — Learn AI Engineering! Learn it. Build it. Ship it for others.  
   标签：Python / agents / ai / ai-agents / 英文
+- [anything-llm](https://github.com/Mintplex-Labs/anything-llm) — Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience  
+  标签：JavaScript / agent-computer / agent-harness / agent-orchestration / 英文
+- [context7](https://github.com/upstash/context7) — Context7 Platform -- Up-to-date docs for AI agents  
+  标签：TypeScript / llm / mcp / mcp-server / 英文
+- [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboa  
+  标签：Python / a-stock / ai-agent / aigc / 中文
+- [freellmapi](https://github.com/tashfeenahmed/freellmapi) — 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart  
+  标签：TypeScript / 精选书籍 / 英文 / 进阶 / tashfeenahmed
+- [gpt_academic](https://github.com/binary-husky/gpt_academic) — 为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接入通义千问, deepseekcoder,  
+  标签：Python / academic / chatglm-6b / chatgpt / 中文
+- [gpt4all](https://github.com/nomic-ai/gpt4all) — GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.  
+  标签：C++ / ai-chat / llm-inference / 精选书籍 / 英文
+- [humanizer](https://github.com/blader/humanizer) — Agent skill that removes signs of AI-generated writing from text  
+  标签：Python / agent-skills / ai-humanizer / ai-writing / 英文
+- [litellm](https://github.com/BerriAI/litellm) — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l  
+  标签：Python / ai-gateway / anthropic / azure-openai / 英文
+- [LlamaFactory](https://github.com/hiyouga/LlamaFactory) — Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)  
+  标签：Python / agent / ai / deepseek / 英文
 - [LLM Course](https://github.com/mlabonne/llm-course) — GitHub 6 万+ 星的 LLM 系统学习路线：从数学与神经网络基础，到预训练、后训练、量化与部署，配套 Colab 实验笔记本。  
   标签：学习路线 / 配套实验 / 超高星标 / 英文 / 进阶
+- [mem0](https://github.com/mem0ai/mem0) — The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.  
+  标签：Python / agentic-memory / agentic-memory-system / agents / 英文
+- [MetaGPT](https://github.com/FoundationAgents/MetaGPT) — The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming  
+  标签：Python / agent / gpt / llm / 英文
+- [minimind](https://github.com/jingyaogong/minimind) — 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.  
+  标签：Python / artificial-intelligence / large-language-model / 精选书籍 / 中文
+- [system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) — Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthro  
+  标签：Python / ai / ai-agents / ai-prompts / 英文
 - [Awesome-Chinese-LLM](https://github.com/AiHubCN/Awesome-Chinese-LLM) — 整理开源的中文大语言模型，以规模较小、可私有化部署、训练成本较低的模型为主，包括底座模型，垂直领域微调及应用，数据集与教程等。  
   标签：awesome-lists / chatglm / chinese / 顶流开源 / 中文
 - [Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM) — Awesome-LLM: a curated list of Large Language Model  
@@ -263,72 +403,194 @@
 
 <a id="cat-深度学习-机器学习" name="cat-深度学习-机器学习"></a>
 
-### 深度学习 / 机器学习（70）
+### 深度学习 / 机器学习（131）
 
 - [funNLP](https://github.com/fighting41love/funNLP) — 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中  
   标签：Python / 顶流开源 / 中文 / 入门 / fighting41love
+- [tensorflow](https://github.com/tensorflow/tensorflow) — An Open Source Machine Learning Framework for Everyone  
+  标签：C++ / deep-learning / deep-neural-networks / distributed / 英文
 - [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) — A curated list of awesome Machine Learning frameworks, libraries and software.  
   标签：Python / 顶流开源 / 英文 / 入门 / josephmisiti
 - [动手学深度学习 (Dive into Deep Learning)](https://zh.d2l.ai) — 中文世界影响力最大的深度学习开源教材：理论与可运行代码一一对应，覆盖 CV、NLP、优化与分布式，全球 500+ 所大学采用。  
   标签：李沐 / 中文经典 / 代码即教材 / 中文 / 进阶
 - [500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) — 500 AI Machine learning Deep learning Computer vision NLP Projects with code  
   标签：artificial-intelligence / artificial-intelligence-projects / awesome / 顶流开源 / 英文
+- [annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) — 60+ Implementations/tutorials of deep learning papers with side-by-side notes ; including transformers (original, xl, switch, feedback, vit, ...), optimizers (a  
+  标签：Python / attention / deep-learning / deep-learning-tutorial / 英文
 - [d2l-zh](https://github.com/d2l-ai/d2l-zh) — 《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。  
   标签：Python / book / chinese / computer-vision / 中文
+- [keras](https://github.com/keras-team/keras) — Deep Learning for humans  
+  标签：Python / data-science / deep-learning / jax / 英文
+- [scikit-learn](https://github.com/scikit-learn/scikit-learn) — scikit-learn: machine learning in Python  
+  标签：Python / data-analysis / data-science / machine-learning / 英文
 - [best-of-ml-python](https://github.com/lukasmasuch/best-of-ml-python) — A ranked list of awesome machine learning Python libraries. Updated weekly.  
   标签：automl / chatgpt / data-analysis / 顶流开源 / 英文
+- [DeepLearning-500-questions](https://github.com/scutan90/DeepLearning-500-questions) — 深度学习500问，以问答形式对常用的概率知识、线性代数、机器学习、深度学习、计算机视觉等热点问题进行阐述，以帮助自己及有需要的读者。 全书分为18个章节，50余万字。由于水平有限，书中不妥之处恳请广大读者批评指正。 未完待续............ 如有意合作，联系scutjy2015@163.com 版权所有，违权必  
+  标签：JavaScript / 精选书籍 / 中文 / 进阶 / scutan90
+- [gradio](https://github.com/gradio-app/gradio) — Build and share delightful machine learning apps, all in Python. Star to support our work!  
+  标签：Python / data-analysis / data-science / data-visualization / 英文
+- [TTS](https://github.com/coqui-ai/TTS) — - a deep learning toolkit for Text-to-Speech, battle-tested in research and production  
+  标签：Python / deep-learning / glow-tts / hifigan / 英文
 - [An Introduction to Statistical Learning (ISL)](https://www.statlearning.com) — 统计学习入门的世界标准教材：官方免费提供全书 PDF 与 R/Python 习题，被誉为机器学习入门的最佳第一本书。  
   标签：官方免费 PDF / 统计学习 / 入门首选 / 英文 / 入门
 - [awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) — A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning  
   标签：awesome / awesome-list / data-mining / 顶流开源 / 英文
+- [C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus) — Collection of various algorithms in mathematics, machine learning, computer science and physics implemented in C++ for educational purposes.  
+  标签：C++ / algorithm / algorithm-competitions / algorithms-implemented / 英文
+- [caffe](https://github.com/BVLC/caffe) — Caffe: a fast open framework for deep learning.  
+  标签：C++ / deep-learning / machine-learning / vision / 英文
+- [Deep-Learning-Papers-Reading-Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) — Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech!  
+  标签：Python / deep-learning / 精选书籍 / 英文 / 高级
 - [deeplearningbook-chinese](https://github.com/exacity/deeplearningbook-chinese) — Deep Learning Book Chinese Translation  
   标签：TeX / GitHub精选 / 英文 / 进阶 / exacity
+- [DeepSpeed](https://github.com/deepspeedai/DeepSpeed) — DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.  
+  标签：Python / billion-parameters / compression / data-parallelism / 英文
 - [Machine-Learning-Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials) — machine learning and deep learning tutorials, articles and other resources  
   标签：awesome / awesome-list / deep-learning / 顶流开源 / 英文
+- [ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) — Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everythin  
+  标签：Python / data-mining / data-science / deep-learning / 英文
+- [netron](https://github.com/lutzroeder/netron) — Visualizer for neural network, deep learning and machine learning models  
+  标签：JavaScript / ai / coreml / deep-learning / 英文
+- [pytorch-tutorial](https://github.com/yunjey/pytorch-tutorial) — PyTorch Tutorial for Deep Learning Researchers  
+  标签：Python / deep-learning / neural-networks / pytorch / 英文
+- [applied-ml](https://github.com/eugeneyan/applied-ml) — Papers & tech blogs by companies sharing their work on data science & machine learning in production.  
+  标签：applied-data-science / applied-machine-learning / computer-vision / 精选书籍 / 英文
+- [audiocraft](https://github.com/facebookresearch/audiocraft) — Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along wit  
+  标签：Jupyter Notebook / 精选书籍 / 英文 / 进阶 / facebookresearch
+- [awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning) — A curated list of awesome Deep Learning tutorials, projects and communities.  
+  标签：awesome / awesome-list / deep-learning / 精选书籍 / 英文
+- [awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers) — The most cited deep learning papers  
+  标签：TeX / deep-learning / deep-neural-networks / machine-learning / 英文
 - [cs249r_book](https://github.com/harvard-edge/cs249r_book) — Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai  
   标签：Python / agentic-ai / ai-agents / artificial-intelligence / 英文
 - [d2l-en](https://github.com/d2l-ai/d2l-en) — Interactive deep learning book with multi-framework code, math, and discussions. Adopted at 500 universities from 70 countries including Stanford, MIT, Harvard,  
   标签：Python / book / computer-vision / data-science / 英文
+- [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) — Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras), scikit-learn, Kaggle, big data (Spark, Hadoop MapReduce, HDFS), matplotlib, pan  
+  标签：Python / aws / big-data / caffe / 英文
+- [deep-learning-for-image-processing](https://github.com/WZMIAOMIAO/deep-learning-for-image-processing) — deep learning for image processing including classification and object-detection etc.  
+  标签：Python / bilibili / classification / deep-learning / 英文
 - [Dive into Deep Learning (English)](https://d2l.ai) — 《动手学深度学习》英文原版：PyTorch / TensorFlow / JAX 三框架代码并存，Cambridge Press 出版的交互式教科书。  
   标签：三大框架 / 剑桥出版 / 交互式 / 英文 / 进阶
 - [easy-rl：动手学强化学习](https://github.com/datawhalechina/easy-rl) — 国内人气最高的 RL 中文教程：从动态规划到 DQN/PPO/SAC，理论与代码逐章对照，配套蘑菇书笔记，深度强化学习入门标配。  
   标签：Datawhale / 强化学习 / 蘑菇书 / 代码对照 / 中文
+- [fastai](https://github.com/fastai/fastai) — The fastai deep learning library  
+  标签：Jupyter Notebook / colab / deep-learning / fastai / 英文
+- [homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) — Python examples of popular machine learning algorithms with interactive Jupyter demos and math being explained  
+  标签：Jupyter Notebook / algorithm / jupyter / jupyter-notebook / 英文
+- [linkedin-skill-assessments-quizzes](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes) — Full reference of LinkedIn answers 2024 for skill assessments (aws-lambda, rest-api, javascript, react, git, html, jquery, mongodb, java, Go, python, machine-le  
+  标签：Python / answers / assessment / english / 英文
+- [machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers) — A complete daily plan for studying to become a machine learning engineer.  
+  标签：artificial-intelligence / deep-learning / machine-learning / 精选书籍 / 英文
+- [Paddle](https://github.com/PaddlePaddle/Paddle) — PArallel Distributed Deep LEarning: Machine Learning Framework from Industrial Practice （『飞桨』核心框架，深度学习&机器学习高性能单机、分布式训练和跨平台部署）  
+  标签：C++ / deep-learning / distributed-training / efficiency / 中文
 - [Practical Deep Learning for Coders](https://course.fast.ai) — 全球最著名的实战深度学习课程：从训练一个图像分类器开始自顶向下学习，配套 fastbook 全部免费，改变了无数人的职业轨迹。  
   标签：fast.ai / 自顶向下 / 免费课程 / 英文 / 入门
+- [shap](https://github.com/shap/shap) — A game theoretic approach to explain the output of any machine learning model.  
+  标签：Jupyter Notebook / deep-learning / explainability / gradient-boosting / 英文
+- [video2x](https://github.com/k4yt3x/video2x) — A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.  
+  标签：C++ / anime4k / frame-interpolation / machine-learning / 英文
 - [awesome-ml-for-cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity) — :octocat: Machine Learning for Cyber Security  
   标签：awesome-list / cyber-security / data-mining / 顶流开源 / 英文
 - [awesome-nlp](https://github.com/keon/awesome-nlp) — :book: A curated list of resources dedicated to Natural Language Processing (NLP)  
   标签：awesome / awesome-list / deep-learning / GitHub精选 / 英文
 - [awesome-project-ideas](https://github.com/NirantK/awesome-project-ideas) — Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas  
   标签：awesome / awesome-list / classification / 顶流开源 / 英文
+- [brpc](https://github.com/apache/brpc) — brpc is an Industrial-grade RPC framework using C++ Language, which is often used in high performance system such as Search, Storage, Machine learning, Advertis  
+  标签：C++ / rpc / 精选书籍 / 英文 / 进阶
+- [burn](https://github.com/tracel-ai/burn) — Burn is a next generation tensor library and Deep Learning Framework that doesn't compromise on flexibility, efficiency and portability.  
+  标签：Rust / autodiff / cross-platform / cuda / 英文
+- [C](https://github.com/TheAlgorithms/C) — Collection of various algorithms in mathematics, machine learning, computer science, physics, etc implemented in C for educational purposes.  
+  标签：C / algorithm-challenges / algorithm-competitions / algorithms / 英文
 - [deep-learning-with-python-notebooks](https://github.com/fchollet/deep-learning-with-python-notebooks) — Jupyter notebooks for the code samples of the book "Deep Learning with Python"  
   标签：Jupyter Notebook / GitHub精选 / 英文 / 进阶 / fchollet
+- [DeepLearning](https://github.com/Mikoto10032/DeepLearning) — 深度学习入门教程, 优秀文章, Deep Learning Tutorial  
+  标签：Jupyter Notebook / cnn / deep-learning / deeplearning / 中文
+- [deeplearning-models](https://github.com/rasbt/deeplearning-models) — A collection of various deep learning architectures, models, and tips  
+  标签：Jupyter Notebook / 精选书籍 / 英文 / 高级 / rasbt
+- [Dive-into-DL-PyTorch](https://github.com/ShusenTang/Dive-into-DL-PyTorch) — 本项目将《动手学深度学习》(Dive into Deep Learning)原书中的MXNet实现改为PyTorch实现。  
+  标签：Jupyter Notebook / computer-vision / d2l / deep-learning / 中文
+- [ggml](https://github.com/ggml-org/ggml) — Tensor library for machine learning  
+  标签：C++ / machine-learning / 精选书籍 / 英文 / 进阶
+- [LightGBM](https://github.com/lightgbm-org/LightGBM) — A fast, distributed, high performance gradient boosting (GBT, GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for ranking, classifica  
+  标签：C++ / data-mining / decision-trees / distributed / 英文
+- [machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) — Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.  
+  标签：Jupyter Notebook / algorithmic-trading / artificial-intelligence / backtesting / 英文
+- [ml-agents](https://github.com/Unity-Technologies/ml-agents) — The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to serve as environments for training intelli  
+  标签：C# / deep-learning / deep-reinforcement-learning / machine-learning / 英文
 - [ml-engineering](https://github.com/stas00/ml-engineering) — Machine Learning Engineering Open Book  
   标签：Python / ai / debugging / gpus / 英文
+- [ML-NLP](https://github.com/NLP-LOVE/ML-NLP) — 此项目是机器学习(Machine Learning)、深度学习(Deep Learning)、NLP面试中常考到的知识点和代码实现，也是作为一个算法工程师必会的理论基础知识。  
+  标签：Jupyter Notebook / deep-learning / machine-learning / nlp / 中文
+- [ML-YouTube-Courses](https://github.com/dair-ai/ML-YouTube-Courses) — Discover the latest machine learning / AI courses on YouTube.  
+  标签：ai / data-science / deep-learning / 精选书籍 / 英文
 - [neural-networks-and-deep-learning](https://github.com/mnielsen/neural-networks-and-deep-learning) — Code samples for my book "Neural Networks and Deep Learning"  
   标签：GitHub精选 / 英文 / 进阶 / mnielsen
+- [onnx](https://github.com/onnx/onnx) — Open standard for machine learning interoperability  
+  标签：Python / ai / artificial-intelligence / deep-learning / 英文
 - [Pattern Recognition and Machine Learning (PRML)](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/) — 贝叶斯视角机器学习的圣经「PRML」：微软研究院官方提供全书免费 PDF，理论深度与习题质量的标杆。  
   标签：PRML 圣经 / 贝叶斯视角 / 官方免费 PDF / 英文 / 高级
 - [Practical Deep Learning（fastbook）](https://github.com/fastai/fastbook) — fastai 官方深度学习教材，全部章节以 Jupyter Notebook 呈现，边写代码边学计算机视觉 / NLP / 推荐 / 表格数据，配套免费课程视频。  
   标签：fastai / 深度学习 / Jupyter / 官方教材 / 英文
+- [pytorch-deep-learning](https://github.com/mrdbourke/pytorch-deep-learning) — Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.  
+  标签：Jupyter Notebook / deep-learning / machine-learning / pytorch / 英文
+- [rasa](https://github.com/RasaHQ/rasa) — Open source machine learning framework to automate text- and voice-based conversations: NLU, dialogue management, connect to Slack, Facebook, and more - Create  
+  标签：Python / bot / bot-framework / botkit / 英文
+- [stanford-cs-229-machine-learning](https://github.com/afshinea/stanford-cs-229-machine-learning) — VIP cheatsheets for Stanford's CS 229 Machine Learning  
+  标签：cheatsheet / cs229 / data-science / 精选书籍 / 英文
+- [transformers.js](https://github.com/huggingface/transformers.js) — State-of-the-art Machine Learning for the web. Run Transformers directly in your browser, with no need for a server!  
+  标签：JavaScript / browser / javascript / transformers / 英文
+- [Ai-Learn](https://github.com/tangyudi/Ai-Learn) — 人工智能学习路线图，整理近200个实战案例与项目，免费提供配套教材，零基础入门，就业实战！包括：Python，数学，机器学习，数据分析，深度学习，计算机视觉，自然语言处理，PyTorch tensorflow machine-learning,deep-learning data-analysis data-minin  
+  标签：algorithm / artificial-intelligence / caffe / 精选书籍 / 中文
 - [awesome-machine-learning-on-source-code](https://github.com/src-d/awesome-machine-learning-on-source-code) — Cool links & research papers related to Machine Learning applied to source code (MLonCode)  
   标签：awesome / awesome-list / machine-learning / 顶流开源 / 英文
 - [awesome-multimodal-ml](https://github.com/pliang279/awesome-multimodal-ml) — Reading list for research topics in multimodal machine learning  
   标签：computer-vision / deep-learning / healthcare / 顶流开源 / 英文
+- [bullet3](https://github.com/bulletphysics/bullet3) — Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.  
+  标签：C++ / computer-animation / game-development / kinematics / 英文
+- [ChatterBot](https://github.com/gunthercox/ChatterBot) — ChatterBot is a machine learning, conversational dialog engine for creating chat bots  
+  标签：Python / bot / chatbot / chatterbot / 英文
+- [cheatsheets-ai](https://github.com/kailashahirwar/cheatsheets-ai) — Essential Cheat Sheets for deep learning and machine learning researchers https://medium.com/@kailashahirwar/essential-cheat-sheets-for-machine-learning-and-dee  
+  标签：artificial-intelligence / deep-learning / keras / 精选书籍 / 英文
 - [CS231n 课程笔记](https://cs231n.github.io) — 计算机视觉第一课的官方笔记：卷积网络、反向传播到注意力机制，全球转载最多的深度学习讲义之一。  
   标签：斯坦福 / CV 圣经 / 官方笔记 / 英文 / 进阶
 - [Deep Learning (花书)](https://www.deeplearningbook.org) — 深度学习奠基之作「花书」：由 GAN 之父与 Bengio 合著，数学基础与理论体系最完整，官方全文免费在线阅读。  
   标签：奠基经典 / 理论体系 / 免费全文 / 英文 / 高级
+- [deep-learning-drizzle](https://github.com/kmario23/deep-learning-drizzle) — Drench yourself in Deep Learning, Reinforcement Learning, Machine Learning, Computer Vision, and NLP by learning from these exciting lectures!!  
+  标签：HTML / artificial-intelligence-algorithms / artificial-neural-networks / bayesian-statistics / 英文
 - [Deep-Learning-with-TensorFlow-book](https://github.com/dragen1860/Deep-Learning-with-TensorFlow-book) — 深度学习入门开源书，基于TensorFlow 2.0案例实战。Open source Deep Learning book, based on TensorFlow 2.0 framework.  
   标签：Jupyter Notebook / book / deeplearning / machinelearning / 中文
+- [deeplearning4j](https://github.com/deeplearning4j/deeplearning4j) — Suite of tools for deploying and training deep learning models using the JVM. Highlights include model import for keras, tensorflow, and onnx/pytorch, a modular  
+  标签：Java / artificial-intelligence / clojure / deeplearning / 英文
+- [DeepLearningExamples](https://github.com/NVIDIA/DeepLearningExamples) — State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastruct  
+  标签：Jupyter Notebook / computer-vision / deep-learning / drug-discovery / 英文
+- [dgl](https://github.com/dmlc/dgl) — Python package built to ease deep learning on graph, on top of existing DL frameworks.  
+  标签：Python / deep-learning / graph-neural-networks / 精选书籍 / 英文
+- [dlib](https://github.com/davisking/dlib) — A toolkit for making real world machine learning and data analysis applications in C++  
+  标签：C++ / c-plus-plus / computer-vision / deep-learning / 英文
+- [imgaug](https://github.com/aleju/imgaug) — Image augmentation for machine learning experiments.  
+  标签：Python / affine-transformation / augment-images / augmentation / 英文
+- [ivy](https://github.com/djl11/ivy) — Convert Machine Learning Code Between Frameworks  
+  标签：Python / jax / numpy / python / 英文
+- [machine-learning-zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp) — Learn ML engineering for free in 4 months! Register here 🏼  
+  标签：Jupyter Notebook / course / deployment / docker / 英文
 - [mit-deep-learning-book-pdf](https://github.com/janishar/mit-deep-learning-book-pdf) — MIT Deep Learning Book in PDF format (complete and parts) by Ian Goodfellow, Yoshua Bengio and Aaron Courville  
   标签：Java / book / chapter / clear / 英文
 - [mml-book.github.io](https://github.com/mml-book/mml-book.github.io) — Companion webpage to the book "Mathematics For Machine Learning"  
   标签：Jupyter Notebook / GitHub精选 / 英文 / 进阶 / mml-book
+- [nlp-tutorial](https://github.com/graykode/nlp-tutorial) — Natural Language Processing Tutorial for Deep Learning Researchers  
+  标签：Jupyter Notebook / attention / bert / natural-language-processing / 英文
+- [numpy-ml](https://github.com/ddbourgin/numpy-ml) — Machine learning, in numpy  
+  标签：Python / attention / bayesian-inference / gaussian-mixture-models / 英文
 - [python-machine-learning-book](https://github.com/rasbt/python-machine-learning-book) — The "Python Machine Learning (1st edition)" book code repository and info resource  
   标签：Jupyter Notebook / data-mining / data-science / logistic-regression / 英文
 - [pytorch-book](https://github.com/chenyuntc/pytorch-book) — PyTorch tutorials and fun projects including neural talk, neural style, poem writing, anime generation (《深度学习框架PyTorch：入门与实战》)  
   标签：Jupyter Notebook / autograd / caption / charrnn / 中文
+- [spinningup](https://github.com/openai/spinningup) — An educational resource to help anyone learn deep reinforcement learning.  
+  标签：Python / 精选书籍 / 英文 / 进阶 / openai
+- [TensorRT](https://github.com/NVIDIA/TensorRT) — NVIDIA TensorRT is an SDK for high-performance deep learning inference on NVIDIA GPUs. This repository contains the open source components of TensorRT.  
+  标签：C++ / deep-learning / gpu-acceleration / inference / 英文
+- [tvm](https://github.com/apache/tvm) — Open Machine Learning Compiler Framework  
+  标签：Python / compiler / deep-learning / gpu / 英文
 - [Book4_Power-of-Matrix](https://github.com/Visualize-ML/Book4_Power-of-Matrix) — Book_4_《矩阵力量》 | 鸢尾花书：从加减乘除到机器学习；上架！  
   标签：Jupyter Notebook / linear / linear-algebra / machine-learning / 中文
 - [Deep-Learning-Interview-Book](https://github.com/amusi/Deep-Learning-Interview-Book) — 深度学习面试宝典（含数学、机器学习、深度学习、计算机视觉、自然语言处理和SLAM等方向）  
@@ -408,20 +670,38 @@
 
 <a id="cat-编程语言" name="cat-编程语言"></a>
 
-### 编程语言（81）
+### 编程语言（129）
 
 - [awesome-go](https://github.com/avelino/awesome-go) — A curated list of awesome Go frameworks, libraries and software  
   标签：Go / awesome / awesome-list / go / 英文
+- [awesome-python](https://github.com/vinta/awesome-python) — The definitive list that answers "I want to do X in Python, which tool should I use?"  
+  标签：Python / awesome / awesome-list / python / 英文
 - [go](https://github.com/golang/go) — The Go programming language  
   标签：Go / go / golang / language / 英文
+- [HelloGitHub](https://github.com/521xueweihan/HelloGitHub) — :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.  
+  标签：Python / awesome / github / hellogithub / 中文
+- [markitdown](https://github.com/microsoft/markitdown) — Python tool for converting files and office documents to Markdown.  
+  标签：Python / autogen / autogen-extension / langchain / 英文
+- [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node,  
+  标签：Shell / cli / cli-app / oh-my-zsh / 英文
 - [ollama](https://github.com/ollama/ollama) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.  
   标签：Go / deepseek / gemma / glm / 英文
 - [project-based-learning](https://github.com/practical-tutorials/project-based-learning) — Curated list of project-based tutorials  
   标签：Python / beginner-project / cpp / golang / 英文
+- [Python](https://github.com/TheAlgorithms/Python) — All Algorithms implemented in Python  
+  标签：Python / algorithm / algorithm-competitions / algorithms-implemented / 英文
+- [rea](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools  
+  标签：TypeScript / agent-skills / ai / android / 英文
+- [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) — A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.  
+  标签：awesome / awesome-list / bsd / 精选书籍 / 英文
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — A feature-rich command-line audio/video downloader  
+  标签：Python / cli / downloader / python / 英文
 - [act](https://github.com/nektos/act) — Run your GitHub Actions locally  
   标签：Go / ci / devops / github-actions / 英文
 - [caddy](https://github.com/caddyserver/caddy) — Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS  
   标签：Go / acme / automatic-https / caddy / 英文
+- [ComfyUI](https://github.com/Comfy-Org/ComfyUI) — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.  
+  标签：Python / ai / comfy / comfyui / 英文
 - [free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) — :books: 免费的计算机编程类中文书籍，欢迎投稿  
   标签：android / angular / books / GitHub精选 / 中文
 - [freeCodeCamp 开源课程](https://github.com/freeCodeCamp/freeCodeCamp) — 全球最大免费编程学习社区的完整开源课程：Web 开发、Python、数据分析、机器学习等认证路径，全部免费。  
@@ -434,34 +714,102 @@
   标签：Go / containers / docker / go / 英文
 - [rclone](https://github.com/rclone/rclone) — "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex File  
   标签：Go / azure-blob / azure-blob-storage / azure-files / 英文
+- [sherlock](https://github.com/sherlock-project/sherlock) — Hunt down social media accounts by username across social networks  
+  标签：Python / cli / cti / cybersecurity / 英文
 - [traefik](https://github.com/traefik/traefik) — The Cloud Native Application Proxy  
   标签：Go / consul / docker / gateway / 英文
 - [union](https://github.com/unionlabs/union) — The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance.  
   标签：Rust / astro / blockchain / cosmos / 英文
 - [alist](https://github.com/AlistGo/alist) — A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。  
   标签：Go / file-server / gin / golang / 中文
+- [core](https://github.com/home-assistant/core) — :house_with_garden: Open source home automation that puts local control and privacy first.  
+  标签：Python / asyncio / hacktoberfest / home-automation / 英文
+- [devops-exercises](https://github.com/bregman-arie/devops-exercises) — Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualizat  
+  标签：Python / ansible / aws / azure / 英文
+- [django](https://github.com/django/django) — The Web framework for perfectionists with deadlines.  
+  标签：Python / apps / django / framework / 英文
+- [fastapi](https://github.com/fastapi/fastapi) — FastAPI framework, high performance, easy to learn, fast to code, ready for production  
+  标签：Python / api / async / fastapi / 英文
 - [gitea](https://github.com/go-gitea/gitea) — Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry an  
   标签：Go / bitbucket / cicd / devops / 英文
+- [manim](https://github.com/3b1b/manim) — Animation engine for explanatory math videos  
+  标签：Python / 3b1b-videos / animation / explanatory-math-videos / 英文
 - [project-layout](https://github.com/golang-standards/project-layout) — Standard Go Project Layout  
   标签：Makefile / go / golang / project-structure / 英文
+- [pytorch](https://github.com/pytorch/pytorch) — Tensors and Dynamic neural networks in Python with strong GPU acceleration  
+  标签：Python / autograd / deep-learning / gpu / 英文
+- [Scrapling](https://github.com/D4Vinci/Scrapling) — The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and  
+  标签：Python / ai / ai-scraping / automation / 英文
+- [thefuck](https://github.com/nvbn/thefuck) — Magnificent app which corrects your previous console command.  
+  标签：Python / python / shell / 精选书籍 / 英文
+- [uv](https://github.com/astral-sh/uv) — An extremely fast Python package and project manager, written in Rust.  
+  标签：Rust / packaging / python / resolver / 英文
+- [30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) — The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 100 d  
+  标签：Python / 30-days-of-python / data / data-science / 英文
+- [cpython](https://github.com/python/cpython) — The Python programming language  
+  标签：Python / 精选书籍 / 英文 / 进阶 / python
+- [flask](https://github.com/pallets/flask) — The Python micro framework for building web applications.  
+  标签：Python / flask / jinja / pallets / 英文
+- [OpenBB](https://github.com/openbq-org/OpenBB) — Open Data Platform for analysts, quants and AI agents.  
+  标签：Python / ai / crypto / derivatives / 英文
+- [superset](https://github.com/apache/superset) — Apache Superset is a Data Visualization and Data Exploration Platform  
+  标签：Python / analytics / apache / apache-superset / 英文
 - [wtfjs](https://github.com/denysdovhan/wtfjs) — A list of funny and tricky JavaScript examples  
   标签：JavaScript / book / handbook / javascript / 英文
+- [frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) — Manually curated collection of resources for frontend web developers.  
+  标签：awesome / awesome-list / frontend / 精选书籍 / 英文
+- [legado](https://github.com/gedoor/legado) — Legado 3.0 Book Reader with powerful controls & full functions阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。  
+  标签：Kotlin / 精选书籍 / 中文 / 进阶 / gedoor
 - [Python - 100 天从新手到大师](https://github.com/jackfrued/Python-100-Days) — 中文 Python 学习路线标杆：100 天从语法基础到 Web 开发、数据分析、爬虫与机器学习，配有完整笔记、代码与项目。  
   标签：Python / 中文教程 / 100 天 / 入门 / 中文
 - [Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) — 个人收藏书籍列表 PDF下载 百度云 电子书下载 ==礠緢舝揽躋瑥玮獺捈遍縤湑玤怃顷橲誕鞀覄琤镾忺鬵齶陛飙驨庤憗诡熇荝蹿巾鴡饌斄碀遯遠傪囷詊偍澐匁庾曾戢悒猄迵徬摵宬甂孺郳糣螨吮覘綔氊豀纴嫤惗跚銸莻箤惉輘芴蛣謙蘲脐冇穖謥貛璕掸災廟釨儼滘茧懦蝾谘睃玿鱪飄雓棽歗闸譐争癒搉谠栝陶林焉訨寵贶盼珲洝箒赤瓱鵸磕韡溋阩棉兤诚厐噆熙  
   标签：顶流开源 / 中文 / 入门 / Dujltqzv
+- [linux-insides](https://github.com/0xAX/linux-insides) — A book-in-progress about the Linux kernel and its insides.  
+  标签：Python / linux / linux-insides / linux-kernel / 英文
 - [node-lessons](https://github.com/alsotang/node-lessons) — :closed_book:《Node.js 包教不包会》 by alsotang  
   标签：JavaScript / javascript / nodejs / 顶流开源 / 中文
+- [the-way-to-go_ZH_CN](https://github.com/unknwon/the-way-to-go_ZH_CN) — 《The Way to Go》中文译本，中文正式名《Go 入门指南》  
+  标签：Go / book / go / translation / 中文
+- [Anime-Girls-Holding-Programming-Books](https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books) — Anime Girls Holding Programming Books  
+  标签：anime / 精选书籍 / 英文 / 进阶 / cat-milk
+- [docker_practice](https://github.com/yeasy/docker_practice) — 容器领域开山之作，从入门到实战，全网破亿次阅读。| Docker Practice, the first book to introduce container techniques, with real devops practices. Over 100 Million's reads!  
+  标签：Go / book / cloud-computing / container / 中文
+- [Hands-On-Large-Language-Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) — Official code repo for the O'Reilly Book - "Hands-On Large Language Models"  
+  标签：Jupyter Notebook / artificial-intelligence / book / large-language-models / 英文
 - [JavaGuide（Java 面试与后端指南）](https://github.com/Snailclimb/JavaGuide) — 覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发的中文后端知识库，Java 面试事实标准之一。  
   标签：Java / 后端 / 面试 / 系统设计 / 中文
+- [koodo-reader](https://github.com/koodo-reader/koodo-reader) — A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web  
+  标签：JavaScript / book / cb7 / cbr / 英文
+- [pydata-book](https://github.com/wesm/pydata-book) — Materials and IPython notebooks for "Python for Data Analysis" by Wes McKinney, published by O'Reilly Media  
+  标签：Jupyter Notebook / 精选书籍 / 英文 / 进阶 / wesm
+- [python-guide](https://github.com/realpython/python-guide) — Python best practices guidebook, written for humans.  
+  标签：Batchfile / book / guide / python / 英文
 - [rust-course](https://github.com/sunface/rust-course) — 什么？你敢放心的把后背交给 AI? 我赌你不敢，那就来学学 AI 时代最酷、最安全、最快的语言吧。本书拥有全面且深入的讲解、生动贴切的示例、德芙般丝滑的内容，这可能是目前最用心的 Rust 中文学习教程 / Book  
   标签：Rust / book / chinese / course / 中文
+- [advanced-go-programming-book](https://github.com/chai2010/advanced-go-programming-book) — :books: 《Go语言高级编程》开源图书，涵盖CGO、Go汇编语言、RPC实现、Protobuf插件实现、Web框架实现、分布式系统等高阶主题(完稿)  
+  标签：Go / asm / book / cgo / 中文
 - [Awsome-Front-End-learning-resource](https://github.com/helloqingfeng/Awsome-Front-End-learning-resource) — :octocat:GitHub最全的前端资源汇总仓库（包括前端学习、开发资源、求职面试等）  
   标签：PHP / book / frontend / interview / 中文
 - [book](https://github.com/rust-lang/book) — The Rust Programming Language  
   标签：Rust / book / mdbook / rust / 英文
+- [Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) — This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning."  
+  标签：MATLAB / artificial-intelligence / book / courses / 英文
+- [books](https://github.com/programthink/books) — 【编程随想】收藏的电子书清单（多个学科，含下载链接）  
+  标签：精选书籍 / 中文 / 进阶 / programthink
+- [BookStack](https://github.com/BookStackApp/BookStack) — NOW MANAGED ON CODEBERG  
+  标签：PHP / bookstack / documentation / laravel / 英文
+- [deeplearning_ai_books](https://github.com/fengdu78/deeplearning_ai_books) — deeplearning.ai（吴恩达老师的深度学习课程笔记及资源）  
+  标签：HTML / deeplearning-ai / 精选书籍 / 中文 / 进阶
+- [ethereumbook](https://github.com/ethereumbook/ethereumbook) — Mastering Ethereum: 2nd Edition, by Andreas M. Antonopoulos, Gavin Wood, Carlo Parisi, Alessandro Mazza, Niccolò Pozzolini  
+  标签：blockchain / book / dapp / 精选书籍 / 英文
+- [Foundations-of-LLMs](https://github.com/ZJU-LLMs/Foundations-of-LLMs) — A book for Learning the Foundations of LLMs  
+  标签：精选书籍 / 英文 / 进阶 / ZJU-LLMs
 - [Full Stack Open](https://fullstackopen.com) — 赫尔辛基大学王牌免费课程：React、Node、GraphQL、TypeScript 到 React Native 与 CI/CD，质量堪比付费训练营。  
   标签：赫尔辛基大学 / 全栈路线 / 完全免费 / 英文 / 进阶
+- [GoBooks](https://github.com/dariubs/GoBooks) — List of Golang books  
+  标签：Go / awesome / awesome-go / awesome-golang / 英文
+- [Kalman-and-Bayesian-Filters-in-Python](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python) — Kalman Filter book using Jupyter Notebook. Focuses on building intuition and experience, not formal proofs. Includes Kalman filters,extended Kalman filters, uns  
+  标签：Jupyter Notebook / 精选书籍 / 英文 / 进阶 / rlabbe
 - [mdBook](https://github.com/rust-lang/mdBook) — Create book from markdown files. Like Gitbook but implemented in Rust  
   标签：Rust / GitHub精选 / 英文 / 进阶 / rust-lang
 - [typescript-book](https://github.com/gibbok/typescript-book) — The Concise TypeScript Book: A Concise Guide to Effective Development in TypeScript. Free and Open Source.  
@@ -528,6 +876,10 @@
   标签：官方指南 / 惯用法 / 必经读物 / 英文 / 进阶
 - [Practical Python Programming](https://github.com/dabeaz-course/practical-python) — Python 大牛 Dave Beazley 二十年企业培训课程开源：以实战应用为主线讲透 Python 核心特性，被誉为最实用的 Python 中级教程。  
   标签：企业级课程 / 实战主线 / 大师出品 / 英文 / 进阶
+- [react-book](https://github.com/softchris/react-book) — Free book on React. Beginner to intermediate.  
+  标签：JavaScript / book / free / javascript / 英文
+- [sofp](https://github.com/winitzki/sofp) — A free book: "The Science of Functional Programming"  
+  标签：TeX / 精选书籍 / 英文 / 进阶 / winitzki
 - [TypeScript Deep Dive](https://basarat.gitbook.io/typescript) — 最受欢迎的 TS 进阶免费电子书：类型系统、编译器行为与工程实践，被无数团队列为 TypeScript 必读。  
   标签：TS 进阶 / 免费在线 / 团队必读 / 英文 / 进阶
 - [Automate the Boring Stuff with Python](https://automatetheboringstuff.com) — 全球销量最高的 Python 实用书之一：教你怎么用代码自动化办公与日常琐事，官方在线版完全免费，非程序员也能轻松上手。  
@@ -536,6 +888,8 @@
   标签：socket 编程 / 传奇教程 / 免费 / 英文 / 进阶
 - [The Hitchhiker's Guide to Python](https://docs.python-guide.org) — Python 最佳实践权威指南：由 Requests 作者发起、社区共同维护，讲「怎么写 Pythonic 的代码与项目」，免费在线。  
   标签：最佳实践 / Pythonic / 免费在线 / 英文 / 进阶
+- [free-programming-books-zh_CN](https://github.com/yinhonggen/free-programming-books-zh_CN) — https://github.com/justjavac/free-programming-books-zh_CN.git  
+  标签：JavaScript / 精选书籍 / 英文 / 进阶 / yinhonggen
 - [Modern C](https://gustedt.gitlabpages.inria.fr/modern-c/) — ISO C 委员会成员撰写的现代 C 语言教材：以 C17 为准，官方免费提供 PDF，把 C 从「古老语言」讲成现代工程语言。  
   标签：C17 / 委员会成员 / 免费 PDF / 英文 / 进阶
 - [Rust by Example](https://doc.rust-lang.org/rust-by-example/) — Rust 官方可运行示例集：每个语言特性配一段能直接跑的代码，与 The Book 互补的官方学习路径。  
@@ -546,6 +900,10 @@
   标签：思维导向 / 免费在线 / 高校采用 / 英文 / 入门
 - [Use The Index, Luke!](https://use-the-index-luke.com) — SQL 索引调优的免费权威书：讲透 B-Tree 索引原理与执行计划，性能工程视角的数据库必读，官方免费在线。  
   标签：索引调优 / 性能工程 / 免费在线 / 英文 / 高级
+- [Free-Courses](https://github.com/Leocardoso94/Free-Courses) — A collection of free courses about programming :book:  
+  标签：TypeScript / course / courses / education / 英文
+- [free-programming-books](https://github.com/CasterWx/free-programming-books) — 免费的计算机书籍资源，欢迎投稿添加  
+  标签：精选书籍 / 中文 / 进阶 / CasterWx
 - [Ruby on Rails Tutorial](https://www.railstutorial.org/book) — 史上最著名的 Web 框架教程：从零做一个完整产品级应用，官方全文免费在线，Rails 与 Web 开发的双料经典。  
   标签：Rails 经典 / 完整项目 / 免费全文 / 英文 / 进阶
 - [The Rustonomicon](https://doc.rust-lang.org/nomicon/) — Rust 官方「黑暗圣经」：Unsafe Rust 与底层未定义行为的世界，写系统级 Rust 的必读进阶书。  
@@ -575,12 +933,16 @@
 
 <a id="cat-计算机核心" name="cat-计算机核心"></a>
 
-### 计算机核心（48）
+### 计算机核心（90）
 
+- [coding-interview-university](https://github.com/jwasham/coding-interview-university) — A complete computer science study plan to become a software engineer.  
+  标签：algorithm / algorithms / coding-interview / 精选书籍 / 英文
 - [papers-we-love](https://github.com/papers-we-love/papers-we-love) — Papers from the computer science community to read and discuss.  
   标签：Shell / awesome / computer-science / meetup / 英文
 - [awesome-courses](https://github.com/prakhar1989/awesome-courses) — :books: List of awesome university courses for learning Computer Science!  
   标签：awesome / awesome-list / computer-science / 顶流开源 / 英文
+- [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) — List of Computer Science courses with video lectures.  
+  标签：algorithms / bioinformatics / computational-biology / 精选书籍 / 英文
 - [Hello 算法](https://www.hello-algo.com) — GitHub 10 万+ 星的现象级开源数据结构与算法书：动画图解、一键运行、支持 12 种编程语言，中文世界最好的算法入门书。  
   标签：动画图解 / 12 种语言 / 超高星标 / 中文 / 入门
 - [Free Programming Books（免费编程书籍索引）](https://github.com/EbookFoundation/free-programming-books) — GitHub 第一星标仓库（35 万+ 星）：数十种语言的免费编程书籍与课程总索引，中文资源极其丰富，程序员的公共图书馆。  
@@ -593,6 +955,8 @@
   标签：面试笔记 / 八股文 / 超高星标 / 中文 / 进阶
 - [reinforcement-learning](https://github.com/dennybritz/reinforcement-learning) — Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorflow. Exercises and Solutions to accompany Sutton's Book and David Silver's cours  
   标签：Jupyter Notebook / 顶流开源 / 英文 / 进阶 / dennybritz
+- [REKCARC-TSC-UHT](https://github.com/PKUanonym/REKCARC-TSC-UHT) — 清华大学计算机系课程攻略 Guidance for courses in Department of Computer Science and Technology, Tsinghua University  
+  标签：HTML / computer-science / course / course-assignment / 中文
 - [grokking_algorithms](https://github.com/egonSchiele/grokking_algorithms) — Code for the book Grokking Algorithms (https://www.amazon.com/dp/1633438538)  
   标签：JavaScript / 顶流开源 / 英文 / 进阶 / egonSchiele
 - [system-design-notes](https://github.com/liquidslr/system-design-notes) — Notes of the book System Desgin Interview - An Insider's Guide  
@@ -615,6 +979,12 @@
   标签：TeX / book / operating-system / GitHub精选 / 英文
 - [PRMLT](https://github.com/PRML/PRMLT) — Matlab code of machine learning algorithms in book PRML  
   标签：MATLAB / algorithms / machine-learning / machine-learning-algorithms / 英文
+- [computer-science-flash-cards](https://github.com/jwasham/computer-science-flash-cards) — Mini website for testing both general CS knowledge and enforce coding practice and common algorithm/data structure memorization.  
+  标签：HTML / 精选书籍 / 英文 / 进阶 / jwasham
+- [computer-science-in-javascript](https://github.com/humanwhocodes/computer-science-in-javascript) — Collection of classic computer science paradigms, algorithms, and approaches written in JavaScript.  
+  标签：JavaScript / 精选书籍 / 英文 / 进阶 / humanwhocodes
+- [Crash-Course-Computer-Science-Chinese](https://github.com/1c7/Crash-Course-Computer-Science-Chinese) — 计算机速成课（播放量 509 万） （共40集，每一集 10 分钟）2018 年完成翻译。评论区有大量好评  
+  标签：JavaScript / computer-science / crash-course / cs / 中文
 - [DDIA 逐章精读](https://github.com/Vonng/ddia) — 《Designing Data-Intensive Applications》高质量中文精读笔记：逐章解读数据系统设计精髓，分布式系统学习者的中文最优路径。  
   标签：DDIA / 分布式系统 / 中文精读 / 中文 / 高级
 - [javascript-datastructures-algorithms](https://github.com/loiane/javascript-datastructures-algorithms) — :books: collection of JavaScript and TypeScript data structures and algorithms for education purposes. Source code bundle of JavaScript algorithms and data stru  
@@ -625,32 +995,104 @@
   标签：MIT 名课 / Raft 实验 / 全公开 / 英文 / 高级
 - [CMU 15-445: Database Systems](https://15445.courses.cs.cmu.edu) — 全球最受欢迎的数据库系统课程：BusTub 实验框架动手造数据库内核，历年视频与讲义全部公开。  
   标签：CMU 名课 / 动手造内核 / 全公开 / 英文 / 高级
+- [javascript-algorithms](https://github.com/mgechev/javascript-algorithms) — JavaScript implementations of computer science algorithms  
+  标签：JavaScript / algorithm / computer-science-algorithms / hacktoberfest / 英文
 - [Open Source Society University: CS](https://github.com/ossu/computer-science) — GitHub 17 万+ 星的开源大学计算机课程体系：从零基础到 CS 本科完整课程路径，含学习顺序、时长估算与社区互助。  
   标签：完整课程体系 / 免费大学 / 超高星标 / 英文 / 入门
 - [The Elements of Computing Systems (Nand2Tetris)](https://www.nand2tetris.org) — 从与非门造到俄罗斯方块的传奇课程：自底向上构建完整计算机系统，官方全套材料免费，理解计算机本质的最佳路径。  
   标签：自底向上 / 官方免费 / 传奇课程 / 英文 / 进阶
+- [algorithmica](https://github.com/algorithmica-org/algorithmica) — A computer science textbook  
+  标签：Jupyter Notebook / computer-science / education / markdown / 英文
 - [Crafting Interpreters](https://craftinginterpreters.com) — 手写解释器的传世之作：前半本用 Java 实现 jlox，后半本用 C 实现 clox，排版精美、全文免费，理解语言如何运行的最佳读物。  
   标签：手写解释器 / 排版精美 / 免费全文 / 英文 / 高级
+- [Deedy-Resume](https://github.com/deedy/Deedy-Resume) — A one page , two asymmetric column resume template in XeTeX that caters to an undergraduate Computer Science student  
+  标签：TeX / 精选书籍 / 英文 / 进阶 / deedy
+- [ML-foundations](https://github.com/jonkrohn/ML-foundations) — Machine Learning Foundations: Linear Algebra, Calculus, Statistics & Computer Science  
+  标签：Jupyter Notebook / calculus / computer-science / data-science / 英文
 - [Ray Tracing in One Weekend](https://raytracing.github.io) — 全球最流行的图形学入门：一个周末从零写出路径追踪渲染器，三部曲官方全部免费在线，效果惊艳。  
   标签：图形学入门 / 一个周末 / 三部曲免费 / 英文 / 进阶
+- [Self-learning-Computer-Science](https://github.com/PKUFlyingPig/Self-learning-Computer-Science) — the resources I use to learn computer science in my spare time  
+  标签：精选书籍 / 英文 / 进阶 / PKUFlyingPig
 - [The Missing Semester of Your CS Education](https://missing-semester-cn.github.io) — MIT 名课程配套讲义：Shell、Vim、Git、调试与性能分析这些课堂不教但工作天天用的技能，中文版由社区高质量翻译维护。  
   标签：MIT 课程 / 工具链 / 中文版 / 中文 / 入门
+- [AlgoWiki](https://github.com/vicky002/AlgoWiki) — Repository which contains links and resources on different topics of Computer Science.  
+  标签：CSS / algorithm / artificial-intelligence / competitive-programming / 英文
+- [awesome-computer-science-opportunities](https://github.com/anu0012/awesome-computer-science-opportunities) — An awesome list of events and fellowship opportunities for Computer Science students  
+  标签：android / awesome / awesome-list / 精选书籍 / 英文
+- [awesome-pcaptools](https://github.com/caesar0301/awesome-pcaptools) — A collection of tools developed by other researchers in the Computer Science area to process network traces. All the right reserved for the original authors.  
+  标签：精选书籍 / 英文 / 进阶 / caesar0301
+- [CSrankings](https://github.com/emeryberger/CSrankings) — A web app for ranking computer science departments according to their research output in selective venues, and for finding active faculty across a wide range of  
+  标签：Python / computer-science / computer-science-rankings / conference / 英文
+- [open-source-cs-degree](https://github.com/mvillaloboz/open-source-cs-degree) — The Open Source Computer Science Degree  
+  标签：精选书籍 / 英文 / 进阶 / mvillaloboz
+- [reading](https://github.com/amilajack/reading) — A list of computer-science readings I recommend  
+  标签：academia / compiler / computer-science / 精选书籍 / 英文
 - [Teach Yourself Computer Science](https://teachyourselfcs.com) — 自学计算机科学的最优路线图：为九大核心领域各精选一门课与一本书并说明理由，被广泛认为是自学者最值得信赖的指南。  
   标签：自学路线 / 九大领域 / 精选书单 / 英文 / 进阶
+- [ultimate-coding-resources](https://github.com/Dylan-Israel/ultimate-coding-resources) — A collection of the best resources for programming, web development, computer science and more.  
+  标签：javascript / learntocode / programming / 精选书籍 / 英文
+- [912_project](https://github.com/stellarkey/912_project) — 清华大学计算机系考研攻略 Guidance for postgraduate entrance examination in Department of Computer Science and Technology, Tsinghua University  
+  标签：HTML / 精选书籍 / 中文 / 进阶 / stellarkey
 - [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/) — UIUC 二十年教学沉淀的算法教材：证明与直觉并重，官方免费 PDF，近年口碑直逼 CLRS 的算法书。  
   标签：免费 PDF / 证明严谨 / 新经典 / 英文 / 高级
+- [booknotes](https://github.com/presmihaylov/booknotes) — A collection of my book notes on various subjects, mainly computer science  
+  标签：Java / booknotes / books / 精选书籍 / 英文
+- [computer-science-in-javascript](https://github.com/benoitvallon/computer-science-in-javascript) — Computer science reimplemented in JavaScript  
+  标签：JavaScript / computer-science / data-structures / javascript / 英文
+- [Computer-Science-Resources](https://github.com/the-akira/Computer-Science-Resources) — Collection of resources spanning key areas of Computer Science  
+  标签：artificial-intelligence / assembly / awesome-list / 精选书籍 / 英文
+- [MLE-Flashcards](https://github.com/b7leung/MLE-Flashcards) — 200+ detailed flashcards useful for reviewing topics in machine learning, computer vision, and computer science.  
+  标签：ai / artificial-intelligence / computer-science / 精选书籍 / 英文
 - [Pro Git (2nd Edition)](https://git-scm.com/book/zh/v2) — Git 官方推荐的开源圣经：从分支模型到 rebase、内部原理与自定义钩子，官方中文版完全免费，用 Git 的都应该读过。  
   标签：Git 圣经 / 官方中文 / 免费 / 中文 / 入门
+- [whatthefuck.is](https://github.com/gaearon/whatthefuck.is) — An opinionated glossary of computer science terms for front-end developers. Written by Dan Abramov.  
+  标签：CSS / glossary / javascript / 精选书籍 / 英文
 - [awesome-programming-books](https://github.com/zero-equals-false/awesome-programming-books) — A curated list of awesome programming books (Algorithms and data structures, Artificial intelligence, Software Architecture, Human–computer interaction, Operati  
   标签：awesome / awesome-list / books / GitHub精选 / 英文
+- [bigoposter](https://github.com/ro31337/bigoposter) — Big-O Complexities / Poster of common algorithms used in Computer Science  
+  标签：JavaScript / 精选书籍 / 英文 / 进阶 / ro31337
+- [computer-science-cn](https://github.com/ossu/computer-science-cn) — 计算机技术与科学自学之旅  
+  标签：chinese / computer-science / courses / 精选书籍 / 中文
 - [Distributed Systems (3rd ed.)](https://www.distributed-systems.net) — Tanenbaum 系分布式系统教材：作者官方免费提供全书 PDF，覆盖架构、进程、通信、一致性与容错。  
   标签：分布式系统 / 免费 PDF / Tanenbaum / 英文 / 高级
+- [ebook](https://github.com/weaiken/ebook) — classic books of computer science!  
+  标签：ebook / learning / 精选书籍 / 英文 / 进阶
+- [ebook](https://github.com/jyfc/ebook) — classic books of computer science  
+  标签：精选书籍 / 英文 / 进阶 / jyfc
+- [HITSZ-OpenCS](https://github.com/HITSZ-OpenCS/HITSZ-OpenCS) — 哈尔滨工业大学（深圳）计算机专业课程攻略 | Guidance for courses in Department of Computer Science, Harbin Institute of Technology (Shenzhen)  
+  标签：C / 精选书籍 / 中文 / 进阶 / HITSZ-OpenCS
+- [Learn_Computer_Science_in_5_Months](https://github.com/llSourcell/Learn_Computer_Science_in_5_Months) — This is the Curriculum for "Learn Computer Science in 5 Months" By Siraj Raval on Youtube  
+  标签：精选书籍 / 英文 / 进阶 / llSourcell
+- [my_notes](https://github.com/merveenoyan/my_notes) — My small cheatsheets for data science, ML, computer science and more.  
+  标签：精选书籍 / 英文 / 进阶 / merveenoyan
+- [notes](https://github.com/darshanime/notes) — detailed notes on computer science topics, in one page  
+  标签：computer-science / interview / interview-preparation / 精选书籍 / 英文
+- [programming-math-science](https://github.com/bobeff/programming-math-science) — This is a list of links to different freely available learning resources about computer programming, math, and science.  
+  标签：awesome-list / math / programming / 精选书籍 / 英文
 - [The Cryptopals Crypto Challenges](https://cryptopals.com) — 密码学攻防挑战的天花板：亲手攻破历史加密方案来理解「为什么不能自己发明密码学」，全行业公认的最强实践路径。  
   标签：攻防挑战 / 业界公认 / 实践为王 / 英文 / 高级
+- [yt-channels-DS-AI-ML-CS](https://github.com/benthecoder/yt-channels-DS-AI-ML-CS) — A comprehensive list of 180+ YouTube Channels for Data Science, Data Engineering, Machine Learning, Deep learning, Computer Science, programming, software engin  
+  标签：ai / artificial-intelligence / awesome / 精选书籍 / 英文
+- [bottomupcs](https://github.com/ianw/bottomupcs) — Bottom Up Computer Science  
+  标签：CSS / 精选书籍 / 英文 / 进阶 / ianw
+- [Canadian-Tech-Internships-2027](https://github.com/negarprh/Canadian-Tech-Internships-2027) — A curated, regularly updated list of Canadian tech internships for Summer, Fall, and Winter 2027. Includes computer science, software engineering, software deve  
+  标签：2026 / 2027 / canada / 精选书籍 / 英文
 - [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/) — 程序员视角范畴理论的传奇开源书：把抽象代数讲成编程直觉，配视频课程，GitHub 全文免费，函数式进阶必读。  
   标签：范畴理论 / 程序员视角 / 开源书 / 英文 / 高级
+- [ComputerScienceBooks](https://github.com/AatmikJain/ComputerScienceBooks) — Some Useful books for Computer Science  
+  标签：books / computer-science / 精选书籍 / 英文 / 进阶
+- [formal-papers](https://github.com/google-deepmind/formal-papers) — Open collection of machine-checked mathematical and computer science formalizations in Lean 4  
+  标签：Lean / autoformalization / formal-verification / lean4 / 英文
+- [Java-Notes](https://github.com/PansonPanson/Java-Notes) — :books: 计算机科学基础知识、Java开发、后端/服务端、面试相关 :books: computer-science/Java-development/backend/interview  
+  标签：backend / computer-network / computer-science / 精选书籍 / 中文
 - [Mastering Bitcoin (开源版)](https://github.com/bitcoinbook/bitcoinbook) — 最权威的比特币技术书，作者开放全部内容：从密钥、交易到共识网络讲透区块链底层，GitHub 全书免费。  
   标签：区块链底层 / 全书开放 / 权威之作 / 英文 / 进阶
+- [NotANumber](https://github.com/nandanmen/NotANumber) — An interactive blog on computer science and web dev  
+  标签：TypeScript / 精选书籍 / 英文 / 进阶 / nandanmen
+- [notes-to-cs-freshmen-from-the-future](https://github.com/nushackers/notes-to-cs-freshmen-from-the-future) — Notes to (NUS) Computer Science Freshmen, From The Future (Original by @ejamesc)  
+  标签：advice / college / computer-science / 精选书籍 / 英文
+- [succinct-cybernetics](https://github.com/espadrine/succinct-cybernetics) — Computer Science Cheatsheets.  
+  标签：JavaScript / 精选书籍 / 英文 / 进阶 / espadrine
 - [Computer Networks: A Systems Approach](https://book.systemsapproach.org) — 经典计算机网络教材的开源版：官方免费在线，以系统视角讲透协议、拥塞控制与分布式系统设计。  
   标签：开源教材 / 系统视角 / 经典 / 英文 / 高级
 - [Readings in Database Systems (红宝书)](http://www.redbook.io) — 数据库教父 Stonebraker 主编的「红宝书」：精选数据库领域最关键论文并附评述，官方免费，进阶数据库内核的地图。  
@@ -676,24 +1118,38 @@
 
 <a id="cat-工程实践" name="cat-工程实践"></a>
 
-### 工程实践（35）
+### 工程实践（74）
 
 - [etcd](https://github.com/etcd-io/etcd) — Distributed reliable key-value store for the most critical data of a distributed system  
   标签：Go / cncf / consensus / database / 英文
+- [system-design-101](https://github.com/ByteByteGoHq/system-design-101) — Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.  
+  标签：aws / cloud-computing / coding-interviews / 精选书籍 / 英文
 - [seaweedfs](https://github.com/seaweedfs/seaweedfs) — SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of  
   标签：Go / blob-storage / cloud-drive / distributed-file-system / 英文
 - [Hystrix](https://github.com/Netflix/Hystrix) — Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, stop cascading failur  
   标签：Java / 顶流开源 / 英文 / 高级 / Netflix
 - [System Design Primer](https://github.com/donnemartin/system-design-primer) — GitHub 29 万+ 星的系统设计学习宝典：可扩展性、一致性、负载均衡与经典题解，英文原版之外还有社区维护的中文翻译。  
   标签：系统设计 / 面试必备 / 超高星标 / 中英 / 高级
+- [system-design](https://github.com/karanpratapsingh/system-design) — Learn how to design systems at scale and prepare for system design interviews  
+  标签：architecture / distributed-systems / engineering / 精选书籍 / 英文
+- [astryx](https://github.com/meta/astryx) — An open source design system that's fully customizable and agent ready  
+  标签：TypeScript / 精选书籍 / 英文 / 进阶 / meta
+- [awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) — Learn System Design concepts and prepare for interviews using free resources.  
+  标签：Java / awesome / backend / computer-science / 英文
 - [zipkin](https://github.com/openzipkin/zipkin) — Zipkin is a distributed tracing system  
   标签：Java / distributed-tracing / observability / openzipkin / 英文
+- [awesome-design-systems](https://github.com/alexpate/awesome-design-systems) — 🏻 A collection of awesome design systems  
+  标签：awesome / awesome-list / design-systems / 精选书籍 / 英文
 - [awesome-distributed-systems](https://github.com/theanalyst/awesome-distributed-systems) — A curated list to learn about distributed systems  
   标签：architecture / consensus / distributed-systems / 顶流开源 / 英文
 - [awesome-system-design](https://github.com/madd86/awesome-system-design) — A curated list of awesome System Design (A.K.A. Distributed Systems) resources.  
   标签：distributed-systems / hadoop-ecosystem / interview / 顶流开源 / 英文
 - [core](https://github.com/stenciljs/core) — A toolchain for building scalable, enterprise-ready component systems on top of TypeScript and Web Component standards. Stencil components can be distributed na  
   标签：TypeScript / custom-element / design-system / ionic / 英文
+- [design.md](https://github.com/google-labs-code/design.md) — A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.  
+  标签：TypeScript / 精选书籍 / 英文 / 进阶 / google-labs-code
+- [haystack](https://github.com/deepset-ai/haystack) — Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with exp  
+  标签：Python / agent-framework / agentic-ai / agentic-rag / 英文
 - [juicefs](https://github.com/juicedata/juicefs) — JuiceFS is a distributed POSIX file system built on top of Redis and S3.  
   标签：Go / bigdata / cloud-native / distributed-systems / 英文
 - [pinpoint](https://github.com/pinpoint-apm/pinpoint) — APM, (Application Performance Management) tool for large-scale distributed systems.  
@@ -702,18 +1158,82 @@
   标签：Java / event-streaming / messaging / pubsub / 英文
 - [Qix](https://github.com/ty4z2008/Qix) — Machine Learning、Deep Learning、PostgreSQL、Distributed System、Node.Js、Golang  
   标签：awesome / deep-learning / distributed-computing / 顶流开源 / 英文
+- [system-design-academy](https://github.com/systemdesign42/system-design-academy) — If you want to become good at AI engineering & system design, join this newsletter  
+  标签：computer-science / development / distributed-systems / 精选书籍 / 英文
+- [system-design-interview](https://github.com/checkcheckzz/system-design-interview) — System design interview for IT companies  
+  标签：design-systems / interview / interview-preparation / 精选书籍 / 英文
 - [3FS](https://github.com/deepseek-ai/3FS) — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.  
   标签：C++ / distributed-file-system / 顶流开源 / 英文 / 高级
 - [Activiti](https://github.com/Activiti/Activiti) — Activiti is a light-weight workflow and Business Process Management (BPM) Platform targeted at business people, developers and system admins. Its core is a supe  
   标签：Java / activiti / bpm / bpmn / 英文
+- [blueprint](https://github.com/palantir/blueprint) — A React-based UI toolkit for the web  
+  标签：TypeScript / blueprint / components / design / 英文
+- [community-skeleton](https://github.com/uvdesk/community-skeleton) — UVdesk Open Source Community Helpdesk is a comprehensive ticketing support system designed for everyone, offering robust features to streamline customer support  
+  标签：CSS / agent-privilege / backbonejs / customer-support / 英文
 - [distsys-class](https://github.com/aphyr/distsys-class) — Class materials for a distributed systems lecture series  
   标签：顶流开源 / 英文 / 高级 / aphyr
+- [Nim](https://github.com/nim-lang/Nim) — Nim is a statically typed compiled systems programming language. It combines successful concepts from mature languages like Python, Ada and Modula. Its design f  
+  标签：Nim / compiler / efficient / hacktoberfest / 英文
+- [primitives](https://github.com/radix-ui/primitives) — Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.  
+  标签：TypeScript / accessibility / colors / component-library / 英文
+- [system-design-resources](https://github.com/InterviewReady/system-design-resources) — These are the best resources for System Design on the Internet  
+  标签：cache / fault-tolerance / scalability / 精选书籍 / 英文
 - [talent-plan](https://github.com/pingcap/talent-plan) — open source training courses about distributed database and distributed systems  
   标签：Rust / distributed-database / distributed-systems / golang / 英文
+- [cheat](https://github.com/cheat/cheat) — cheat allows you to create and view interactive cheatsheets on the command-line. It was designed to help remind *nix system administrators of options for comman  
+  标签：Go / bash / cheat / cheatsheet / 英文
+- [Claude-Red](https://github.com/SnailSploit/Claude-Red) — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude  
+  标签：Python / claude-ai / claude-pt / claude-skills / 英文
+- [css](https://github.com/primer/css) — Primer is GitHub's design system. This is the CSS implementation  
+  标签：SCSS / css / design-system / design-systems / 英文
 - [expert_readed_books](https://github.com/0voice/expert_readed_books) — 2021年最新总结，推荐工程师合适读本，计算机科学，软件技术，创业，思想类，数学类，人物传记书籍  
   标签：books / nginx / pdf / GitHub精选 / 中文
+- [Halfrost-Field](https://github.com/halfrost/Halfrost-Field) — 🏻 Source Code Deep Dives, System Design & Engineering Blogs | Halfrost-Field 冰霜之地：源码解析、系统设计与工程实践笔记  
+  标签：Go / algorithms / blog / cryptography / 中文
+- [loop-engineering](https://github.com/cobusgreyling/loop-engineering) — Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani  
+  标签：TypeScript / agentic-ai / ai-agents / ai-coding / 英文
+- [98.css](https://github.com/jdan/98.css) — A design system for building faithful recreations of old UIs  
+  标签：CSS / css / design-system / guy-fieri / 英文
+- [A-Curated-List-of-ML-System-Design-Case-Studies](https://github.com/Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies) — This repository contains a curated collection of 300+ case studies from over 80 companies, detailing practical applications and insights into machine learning (  
+  标签：精选书籍 / 英文 / 进阶 / Engineer1999
+- [awesome-front-end-system-design](https://github.com/greatfrontend/awesome-front-end-system-design) — Curated front end system design resources for interviews and learning  
+  标签：front-end / front-end-system-design / javascript / 精选书籍 / 英文
+- [base-ui](https://github.com/mui/base-ui) — Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.  
+  标签：TypeScript / accessibility / base-ui / components / 英文
+- [bottlerocket](https://github.com/bottlerocket-os/bottlerocket) — An operating system designed for hosting containers  
+  标签：Rust / containers / linux / operating-system / 英文
+- [carbon](https://github.com/carbon-design-system/carbon) — A design system built by IBM  
+  标签：TypeScript / design-system / hacktoberfest / javascript / 英文
+- [fastdfs](https://github.com/happyfish100/fastdfs) — FastDFS is a high performance distributed file system (DFS). It's major functions include: file storing, file syncing and file accessing, and design for high ca  
+  标签：C / distributed-file-storage / distributed-file-system / storage-servers / 英文
+- [react-native-ui-kitten](https://github.com/akveo/react-native-ui-kitten) — React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android and web. TypeScript, React 19 / RN 0.81, Eva and M  
+  标签：TypeScript / design-system / eva-design-system / react / 英文
+- [semi-design](https://github.com/DouyinFE/semi-design) — A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.Provide 3000+ Design Tokens, easy to build your design system. Make S  
+  标签：TypeScript / ai-friendly / code2design / dark-mode / 英文
 - [software-architecture-books](https://github.com/mhadidg/software-architecture-books) — A comprehensive list of books on Software Architecture.  
   标签：architecture / awesome / awesome-list / GitHub精选 / 英文
+- [system_design](https://github.com/shashank88/system_design) — Preparation links and resources for system design questions  
+  标签：architecture / concurrency / engineering / 精选书籍 / 英文
+- [ui](https://github.com/cosscom/ui) — coss.com/ui is the official design system of Cal.com  
+  标签：TypeScript / base-ui / nextjs / radix-ui / 英文
+- [ant-design-landing](https://github.com/ant-design/ant-design-landing) — :mountain_bicyclist: Landing Pages of Ant Design System  
+  标签：JavaScript / design / editor / home-page / 英文
+- [Grokking-System-Design](https://github.com/Jeevan-kumar-Raj/Grokking-System-Design) — Systems design is the process of defining the architecture, modules, interfaces, and data for a system to satisfy specified requirements. Systems design could b  
+  标签：Shell / 精选书籍 / 英文 / 高级 / Jeevan-kumar-Raj
+- [Lona](https://github.com/Lona/Lona) — A tool for defining design systems and using them to generate cross-platform UI code, Sketch files, and other artifacts.  
+  标签：Swift / 精选书籍 / 英文 / 进阶 / Lona
+- [low-level-design-primer](https://github.com/prasadgujar/low-level-design-primer) — Dedicated Resources for the Low-Level System Design. Learn how to design and implement large-scale systems. Prep for the system design interview.  
+  标签：design / design-patterns / development / 精选书籍 / 英文
+- [nebular](https://github.com/akveo/nebular) — :boom: Customizable Angular UI Library based on Eva Design System :new_moon_with_face::sparkles:Dark Mode  
+  标签：TypeScript / akveo / angular / angular-cli / 英文
+- [panda](https://github.com/chakra-ui/panda) — Universal, Type-Safe, CSS-in-JS Framework for Design Systems  
+  标签：Rust / atomic-css / compiler / css / 英文
+- [reka-ui](https://github.com/unovue/reka-ui) — An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue  
+  标签：TypeScript / accessibility / accessible / component-library / 英文
+- [uswds](https://github.com/uswds/uswds) — The U.S. Web Design System helps the federal government build fast, accessible, mobile-friendly websites.  
+  标签：JavaScript / design / design-systems / government / 英文
+- [venom](https://github.com/venomapi/venom) — Venom is a high-performance system developed with JavaScript to create a bot for WhatsApp, support for creating any interaction, such as customer service, media  
+  标签：TypeScript / ai / ai-bot / bot / 英文
 - [Paul Graham Essays](https://www.paulgraham.com/articles.html) — YC 创始人的全部文集免费公开：《Beating the Averages》《Do Things That Don't Scale》等创业与技术思想名篇的原始出处。  
   标签：YC 创始人 / 思想名篇 / 全部免费 / 英文 / 进阶
 - [Refactoring.Guru 设计模式与重构](https://refactoringguru.cn) — 全网最直观的设计模式学习站：22 个设计模式与重构手法全部用漫画式图解呈现，官方中文版免费开放，Java/PHP/C++ 示例齐全。  
@@ -824,42 +1344,130 @@
 
 <a id="cat-科学通识" name="cat-科学通识"></a>
 
-### 科学通识（26）
+### 科学通识（70）
 
+- [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) — 所有小初高、大学PDF教材。  
+  标签：精选书籍 / 中文 / 进阶 / TapXWorld
 - [费曼物理学讲义 (The Feynman Lectures on Physics)](https://www.feynmanlectures.caltech.edu) — 物理学史上最著名的大众-大学讲义：Caltech 官方将全书三卷免费上线，费曼用无与伦比的直觉讲力学、电磁学与量子力学。  
   标签：物理圣经 / 官方免费 / 费曼 / 英文 / 高级
 - [typescript-book](https://github.com/basarat/typescript-book) — :books: The definitive guide to TypeScript and possibly the best TypeScript book :book:. Free and Open Source  
   标签：TypeScript / free / open-source / typescript / 英文
 - [LeetCUDA](https://github.com/xlite-dev/LeetCUDA) — An Open-source book with Modern CUDA learning Notes for Beginners - BF16/FP8/FP4, HGEMM, CuTe, Flash-Attention, etc.  
   标签：TeX / cuda / cuda-12 / cuda-cpp / 英文
+- [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) — Python sample codes and textbook for robotics algorithms.  
+  标签：Python / algorithm / animation / autonomous-driving / 英文
+- [nndl](https://github.com/nndl/nndl) — 邱锡鹏《神经网络与深度学习》第二版与通识版：电子书、章节目录、学习资源与勘误。  
+  标签：attention-mechanism / chinese / deep-learning / 精选书籍 / 中文
+- [numerical-linear-algebra](https://github.com/fastai/numerical-linear-algebra) — Free online textbook of Jupyter notebooks for fast.ai Computational Linear Algebra course  
+  标签：Jupyter Notebook / algorithms / data-science / deep-learning / 英文
+- [sioyek](https://github.com/ahrm/sioyek) — Sioyek is a PDF viewer with a focus on textbooks and research papers  
+  标签：C / pdf / pdf-viewer / research-paper / 英文
+- [algs4](https://github.com/kevin-wayne/algs4) — Algorithms, 4th edition textbook code and libraries  
+  标签：Java / 精选书籍 / 英文 / 进阶 / kevin-wayne
+- [intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) — Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.  
+  标签：Cuda / ai-textbook / algorithms / artificial-intelligence / 英文
+- [magic-of-css](https://github.com/adamschwartz/magic-of-css) — A CSS course to turn you into a magician.  
+  标签：CSS / css / design / examples / 英文
+- [paip-lisp](https://github.com/norvig/paip-lisp) — Lisp code for the textbook "Paradigms of Artificial Intelligence Programming"  
+  标签：Common Lisp / 精选书籍 / 英文 / 进阶 / norvig
 - [PhiCookBook](https://github.com/microsoft/PhiCookBook) — This is a Phi Family of SLMs book for getting started with Phi Models. Phi a family of open sourced AI models developed by Microsoft. Phi models are the most ca  
   标签：Jupyter Notebook / cookbook / language-model / phi-4 / 英文
 - [the-sourdough-framework](https://github.com/hendricius/the-sourdough-framework) — Open source book dedicated to helping you to make the best possible sourdough bread at home.  
   标签：TeX / baking / bread / cooking / 英文
 - [物种起源 (On the Origin of Species)](https://www.gutenberg.org/ebooks/1228) — 改变人类世界观的科学元典：1859 年初版全文公版免费，自然选择学说的原初论述，每个受过教育的人都该读一遍原典。  
   标签：科学元典 / 公版免费 / 进化论 / 英文 / 进阶
+- [all-agentic-architectures](https://github.com/FareedKhan-dev/all-agentic-architectures) — 35 production-grade agentic AI architectures (Reflexion, LATS, GraphRAG, MemGPT, Voyager, BrowserAgent, ...) — a Python library and runnable textbook with multi  
+  标签：Jupyter Notebook / agentic-ai / ai-agents / langchain / 英文
 - [awesome-opensource-documents](https://github.com/44bits/awesome-opensource-documents) — :blue_book: A curated list of awesome open source or open source licensed documents, guides, books.  
   标签：顶流开源 / 英文 / 入门 / 44bits
+- [openmlsys](https://github.com/openmlsys/openmlsys) — 《Machine Learning Systems: Design and Implementation》 (V2 is launching soon）  
+  标签：TeX / computer-systems / machine-learning / software-architecture / 英文
 - [python-coding-interview](https://github.com/liyin2015/python-coding-interview) — A middle-to-high level open source algorithm book designed with coding interview at heart!  
   标签：TeX / algorithm / algorithms / algorithms-and-data-structures / 英文
+- [ThinkDSP](https://github.com/AllenDowney/ThinkDSP) — Think DSP: Digital Signal Processing in Python, by Allen B. Downey. First-edition book (free PDF and EPUB), chapter notebooks, and the think-dsp package.  
+  标签：Jupyter Notebook / dsp / python / signal-processing / 英文
+- [book](https://github.com/SystemsApproach/book) — Computer Networks: A Systems Approach -- Textbook  
+  标签：Python / 精选书籍 / 英文 / 进阶 / SystemsApproach
 - [bookracy](https://github.com/BookracyFOS/bookracy) — Free, open-source book search, reader and library.  
   标签：TypeScript / 顶流开源 / 英文 / 进阶 / BookracyFOS
+- [coursebook](https://github.com/cs341-illinois/coursebook) — Open Source Introductory Systems Programming Textbook for the University of Illinois  
+  标签：TeX / awesome / c / latex / 英文
 - [geocompr](https://github.com/geocompx/geocompr) — Geocomputation with R: an open source book  
   标签：R / book / course / education / 英文
 - [state-of-open-source-ai](https://github.com/premAI-io/state-of-open-source-ai) — :closed_book: Clarity in the current fast-paced mess of Open Source innovation  
   标签：TeX / ai / book / hacktoberfest / 英文
+- [ThinkStats2](https://github.com/AllenDowney/ThinkStats2) — Text and supporting code for Think Stats, 2nd Edition  
+  标签：Jupyter Notebook / data-science / python / statistics / 英文
+- [web-dev-golang-anti-textbook](https://github.com/thewhitetulip/web-dev-golang-anti-textbook) — Learn how to write webapps without a framework in Go.  
+  标签：Go / book / go / golang / 英文
 - [bfe-book](https://github.com/baidu/bfe-book) — In-depth Understanding of BFE《深入理解BFE》（Book for BFE, a CNCF open source project. both in English and in Chinese）  
   标签：顶流开源 / 中文 / 高级 / baidu
 - [book-story](https://github.com/Acclorite/book-story) — Book's Story — Material You eBook reader built with Jetpack Compose. Free & Open source & Ad-free, with extensive customization options and support for multiple  
   标签：Kotlin / android / app / application / 英文
 - [gotgithub](https://github.com/gotgit/gotgithub) — GotGitHub: an open source E-book about GitHub in Chinese  
   标签：CSS / 顶流开源 / 英文 / 进阶 / gotgit
+- [py4e](https://github.com/csev/py4e) — Web site for www.py4e.com and source to the Python 3.0 textbook  
+  标签：JavaScript / course-materials / lti / mooc / 英文
+- [rlhf-book](https://github.com/natolambert/rlhf-book) — Textbook on reinforcement learning from human feedback  
+  标签：Python / ai / alignment / rlhf / 英文
+- [sicp-py-zh](https://github.com/wizardforcel/sicp-py-zh) — :book:【译】UCB CS61a SICP Python  
+  标签：CSS / cs61a / python / sicp / 中文
+- [ThinkPython](https://github.com/AllenDowney/ThinkPython) — Jupyter notebooks and other resources for Think Python by Allen Downey, published by O'Reilly Media.  
+  标签：Jupyter Notebook / jupyter-book / programming / python / 英文
+- [AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) — Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows chapter by chapter.  
+  标签：Python / algorithm / autonomous-driving / autonomous-navigation / 英文
+- [book](https://github.com/HoTT/book) — A textbook on informal homotopy type theory  
+  标签：TeX / 精选书籍 / 英文 / 进阶 / HoTT
+- [lit](https://github.com/camoverride/lit) — Literature for the self-taught AI practitioner!  
+  标签：artificial-intelligence / books / bookshelf / 精选书籍 / 英文
+- [napkin](https://github.com/vEnhance/napkin) — An Infinitely Large Napkin  
+  标签：TeX / latex / math / textbook / 英文
+- [ThinkBayes2](https://github.com/AllenDowney/ThinkBayes2) — Text and code for the second edition of Think Bayes, by Allen Downey.  
+  标签：Jupyter Notebook / bayes / bayesian-statistics / jupyter / 英文
 - [相对论：狭义与广义理论](https://www.gutenberg.org/ebooks/5001) — 爱因斯坦亲自为大众写的相对论科普：1916 年德文原版公版免费，大师亲手把时空弯曲讲给普通人，科普写作的典范。  
   标签：爱因斯坦原著 / 公版免费 / 科普典范 / 英文 / 进阶
+- [dlbook_exercises](https://github.com/goodfeli/dlbook_exercises) — Exercises for the Deep Learning textbook at www.deeplearningbook.org  
+  标签：TeX / 精选书籍 / 英文 / 进阶 / goodfeli
+- [ods](https://github.com/patmorin/ods) — Mission: To provide a high-quality open content data structures textbook that is both mathematically rigorous and provides complete implementations.  
+  标签：TeX / data-structures / textbook / 精选书籍 / 英文
+- [OpenLogic](https://github.com/OpenLogicProject/OpenLogic) — An open-source, customizable teaching resource for intermediate and advanced logic, including several open textbooks.  
+  标签：TeX / 精选书籍 / 英文 / 高级 / OpenLogicProject
+- [pi-textbook](https://github.com/hahhforest/pi-textbook) — 《动手学 Pi》：沿 15 个真实 checkpoint 从零构建 Pi-style Agent  
+  标签：TypeScript / agent-engineering / ai-agent / chinese / 中文
+- [scaling-book](https://github.com/jax-ml/scaling-book) — Home for "How To Scale Your Model", a short blog-style textbook about scaling LLMs on TPUs  
+  标签：SCSS / jax / llm-inference / llms / 英文
+- [ThinkStats](https://github.com/AllenDowney/ThinkStats) — Notebooks for the third edition of Think Stats  
+  标签：Jupyter Notebook / data-science / jupyter-book / pandas / 英文
+- [AI-Xue](https://github.com/aporiafox/AI-Xue) — Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1  
+  标签：Typst / ai / chinese / education / 中文
+- [anthology-of-modern-ml](https://github.com/dmarx/anthology-of-modern-ml) — Collection of important articles to be treated as a textbook  
+  标签：Jupyter Notebook / 精选书籍 / 英文 / 进阶 / dmarx
+- [fiziko](https://github.com/jemmybutton/fiziko) — MetaPost library initially written to automate some elements of black and white illustrations for a physics textbook  
+  标签：MetaPost / illustration / metapost / tex / 英文
 - [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu/hbase/index.html) — 全球物理学习者都在用的概念地图：以可点击的概念关系网络覆盖全部物理分支，查物理概念的最快路径。  
   标签：概念地图 / 物理查询 / 经典站点 / 英文 / 进阶
+- [ims](https://github.com/OpenIntroStat/ims) — Introduction to Modern Statistics - A college-level open-source textbook with a modern approach highlighting multivariable relationships and simulation-based in  
+  标签：JavaScript / bootstrap-confidence-intervals / inference / modern-statistics / 英文
+- [mavsim_public](https://github.com/byu-magicc/mavsim_public) — Repository for the textbook: Small Unmanned Aircraft: Theory and Practice, by Randy Beard and Tim McLain  
+  标签：Python / 精选书籍 / 英文 / 进阶 / byu-magicc
+- [ModSimPy](https://github.com/AllenDowney/ModSimPy) — Text and supporting code for Modeling and Simulation in Python  
+  标签：Jupyter Notebook / jupyter-book / modeling / python / 英文
+- [quantumcomputingbook](https://github.com/JackHidary/quantumcomputingbook) — Companion site for the textbook Quantum Computing: An Applied Approach  
+  标签：Jupyter Notebook / cirq / google-quantum / qiskit / 英文
+- [reasoning-kingdom](https://github.com/datawhalechina/reasoning-kingdom) — 推理王国：关于 AI 推理机制的思想实验手册。从信息论、符号逻辑与表示学习出发，系统剖析大模型“智能”的本质。  
+  标签：TypeScript / ai / algorithm / deep-learning / 中文
+- [sicp](https://github.com/source-academy/sicp) — XML sources of SICP and SICP JS, and support for generating Interactive SICP JS, PDF, e-book and comparison editions  
+  标签：JavaScript / hacktoberfest / javascript / javascript-adaptation / 英文
+- [textbook](https://github.com/cs3110/textbook) — The CS 3110 Textbook, "OCaml Programming: Correct + Efficient + Beautiful"  
+  标签：OCaml / 精选书籍 / 英文 / 进阶 / cs3110
+- [textbook](https://github.com/data-8/textbook) — The textbook Computational and Inferential Thinking: The Foundations of Data Science  
+  标签：Jupyter Notebook / 精选书籍 / 英文 / 进阶 / data-8
+- [MSS](https://github.com/cybergalactic/MSS) — The Marine Systems Simulator (MSS) is software that supplements the textbook "Handbook of Marine Craft Hydrodynamics and Motion Control," 3rd Edition, by T. I.  
+  标签：MATLAB / control-systems / gnc / guidance / 英文
 - [Open Textbook Library](https://open.umn.edu/opentextbooks) — 明尼苏达大学运营的开放教材总库：数千本经同行评审的大学教材全部免费，覆盖文理工商各学科，找免费正版教材的第一站。  
   标签：同行评审 / 数千本 / 总库 / 英文 / 入门
+- [ThinkComplexity2](https://github.com/AllenDowney/ThinkComplexity2) — Book and code for Think Complexity, 2nd edition  
+  标签：Jupyter Notebook / complex-systems / complexity-science / python / 英文
 - [University Physics](https://openstax.org/details/books/university-physics-volume-1-2e) — 赖斯大学 OpenStax 出品的大学物理教材：力学、热学、电磁学、光学到近代物理三卷全免费，全球数千所高校正式采用。  
   标签：OpenStax / 高校采用 / 全免费 / 英文 / 进阶
 - [Biology 2e](https://openstax.org/details/books/biology-2e) — OpenStax 生物教材第二版：从细胞、遗传到进化与生态全覆盖，配大量插图与习题，北美大学生物入门课的免费主流教材。  
@@ -957,7 +1565,7 @@
 
 <a id="cat-文学与人文" name="cat-文学与人文"></a>
 
-### 文学与人文（77）
+### 文学与人文（81）
 
 - [古腾堡计划 (Project Gutenberg)](https://www.gutenberg.org) — 人类历史上第一个数字图书馆：7 万+ 公版电子书全部免费下载，涵盖世界文学、历史、哲学经典，互联网最古老也最伟大的公益项目。  
   标签：7 万+ 公版书 / 数字图书馆鼻祖 / 完全免费 / 英文 / 入门
@@ -1093,6 +1701,8 @@
   标签：成年人的小说 / 社会解剖 / 公版免费 / 英文 / 高级
 - [秘密花园](https://www.gutenberg.org/ebooks/17396) — 儿童文学的不朽经典：一座花园治愈两个孩子的生命寓言，「内向者名著书单」常客，公版免费。  
   标签：儿童文学 / 治愈寓言 / 公版免费 / 英文 / 入门
+- [CSL](https://github.com/ydli-ai/CSL) — [COLING 2022] CSL: A Large-scale Chinese Scientific Literature Dataset 中文科学文献数据集  
+  标签：Python / chinese-nlp / dataset / machine-learning / 中文
 - [黄色墙纸](https://www.gutenberg.org/ebooks/1952) — 女性主义文学的开路之作：六千字的心理恐怖直击禁锢女性的「治疗」，短小而震撼，公版免费。  
   标签：女性主义 / 心理恐怖 / 公版免费 / 英文 / 进阶
 - [老实人](https://www.gutenberg.org/ebooks/19942) — 启蒙运动的讽刺利剑：「一切都是最好的安排」被伏尔泰用九十章荒诞旅行砸得粉碎，公版免费。  
@@ -1109,19 +1719,53 @@
   标签：美国传奇起点 / 无头骑士 / 公版免费 / 英文 / 入门
 - [天路历程](https://www.gutenberg.org/ebooks/131) — 除圣经外三百年间最畅销的英语书：基督徒奔走天路的寓意之旅，英语文学的想象力丰碑，公版免费。  
   标签：寓意之旅 / 三百年畅销 / 公版免费 / 英文 / 进阶
+- [Chinese-Literature-NER-RE-Dataset](https://github.com/lancopku/Chinese-Literature-NER-RE-Dataset) — A Discourse-Level Named Entity Recognition and Relation Extraction Dataset for Chinese Literature Text  
+  标签：精选书籍 / 英文 / 进阶 / lancopku
+- [nature-academic-search](https://github.com/wp-a/nature-academic-search) — Agent Skill and MCP for multi-source literature search, field-level citation verification, and Zotero/EndNote export.  
+  标签：Python / academic-search / agent-skills / arxiv / 英文
 - [莫洛博士岛](https://www.gutenberg.org/ebooks/159) — 生物改造科幻的始祖：活体改造兽人的恐怖岛，追问「造物的边界」，比基因编辑早了一百年，公版免费。  
   标签：生物科幻始祖 / 造物边界 / 公版免费 / 英文 / 入门
+- [literature-downloader-skill](https://github.com/Lucaswangzcx/literature-downloader-skill) — A Chinese Codex skill for academic literature search, lawful full-text downloading, readable reports, and student-friendly paper lists.  
+  标签：Python / 精选书籍 / 英文 / 高级 / Lucaswangzcx
 - [原来如此的故事](https://www.gutenberg.org/ebooks/2781) — 大象的鼻子为什么长：充满父爱与想象力的起源故事集，英语儿童文学的经典，公版免费。  
   标签：起源故事 / 父爱之作 / 公版免费 / 英文 / 入门
 
 <a id="cat-经济与商业" name="cat-经济与商业"></a>
 
-### 经济与商业（16）
+### 经济与商业（30）
 
 - [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) — A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)  
   标签：Python / algorithmic-trading-engine / algorithmic-trading-library / algotrading / 英文
+- [data-engineering-zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) — Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 🏼  
+  标签：Jupyter Notebook / course / data-engineering / dbt / 英文
+- [hyperswitch](https://github.com/juspay/hyperswitch) — Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and toke  
+  标签：Rust / adyen / beginner-friendly / featured / 英文
+- [project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) — Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware y  
+  标签：TypeScript / 精选书籍 / 英文 / 进阶 / Crosstalk-Solutions
+- [qlib](https://github.com/microsoft/qlib) — Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supp  
+  标签：Python / algorithmic-trading / auto-quant / deep-learning / 英文
+- [vnpy](https://github.com/vnpy/vnpy) — 基于Python的开源量化交易平台开发框架  
+  标签：Python / algotrading / finance / fintech / 中文
+- [500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) — The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to op  
+  标签：Python / ai-agents / genai / 精选书籍 / 英文
+- [agents-course](https://github.com/huggingface/agents-course) — This repository contains the Hugging Face Agents Course.  
+  标签：MDX / agentic-ai / agents / course / 英文
+- [comprehensive-rust](https://github.com/google/comprehensive-rust) — This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.  
+  标签：Rust / android / classroom / course / 英文
+- [Coursera-ML-AndrewNg-Notes](https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes) — 吴恩达老师的机器学习课程个人笔记  
+  标签：HTML / coursera / machine-learning / 精选书籍 / 中文
+- [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) — FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive explo  
+  标签：C++ / agent / agents / ai-agents / 英文
 - [国富论 (The Wealth of Nations)](https://www.gutenberg.org/ebooks/3300) — 现代经济学的诞生之作：1776 年问世，「看不见的手」与分工理论改变了整个世界，所有经济学人的必读元典，公版免费。  
   标签：经济学元典 / 公版免费 / 亚当·斯密 / 英文 / 高级
+- [actual](https://github.com/actualbudget/actual) — A local-first personal finance app  
+  标签：TypeScript / budgeting / finance / money / 英文
+- [claude-skills](https://github.com/alirezarezvani/claude-skills) — 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI,  
+  标签：Python / agent-plugins / agent-skills / agentic-ai / 英文
+- [Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp) — Course Files for Complete Python 3 Bootcamp Course on Udemy  
+  标签：Jupyter Notebook / 精选书籍 / 英文 / 进阶 / Pierian-Data
+- [yfinance](https://github.com/ranaroussi/yfinance) — Download market data from Yahoo! Finance's API  
+  标签：Python / financial-data / fix-yahoo-finance / market-data / 英文
 - [quant-trading](https://github.com/je-suis-tm/quant-trading) — Python quantitative trading strategies including VIX Calculator, Pattern Recognition, Commodity Trading Advisor, Monte Carlo, Options Straddle, Shooting Star, L  
   标签：Python / algorithmic-trading / bollinger-bands / commodity-trading / 英文
 - [巴菲特致股东信](https://www.berkshirehathaway.com/letters/letters.html) — 被巴菲特本人认可的唯一「著作」：六十余年致股东信免费公开，价值投资与商业智慧的活教材，全球投资者的圣经。  

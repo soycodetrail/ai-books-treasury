@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:47:20.636Z",
+  "updatedAt": "2026-12-12T14:54:10.085Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -9563,6 +9563,5983 @@
       "bg": "",
       "tool": "英文",
       "hot": 82
+    },
+    {
+      "name": "skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "category": "agent",
+      "tags": [
+        "Shell",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "mattpocock"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "category": "agent",
+      "tags": [
+        "Shell",
+        "ai",
+        "brainstorming",
+        "coding",
+        "英文",
+        "进阶",
+        "obra"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "ECC",
+      "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor",
+      "url": "https://github.com/affaan-m/ECC",
+      "category": "agent",
+      "tags": [
+        "JavaScript",
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "英文",
+        "进阶",
+        "affaan-m"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "hermes-agent",
+      "desc": "The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "英文",
+        "进阶",
+        "NousResearch"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "opencode",
+      "desc": "The open source coding agent.",
+      "url": "https://github.com/anomalyco/opencode",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "anomalyco"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "firecrawl",
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "英文",
+        "进阶",
+        "firecrawl"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "category": "agent",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "英文",
+        "进阶",
+        "DietrichGebert"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "skills",
+      "desc": "Public repository for Agent Skills",
+      "url": "https://github.com/anthropics/skills",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "anthropics"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "claw-code",
+      "desc": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "category": "agent",
+      "tags": [
+        "Rust",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "ultraworkers"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "agency-agents",
+      "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specializ",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "category": "agent",
+      "tags": [
+        "Shell",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "msitarzewski"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "dify",
+      "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move",
+      "url": "https://github.com/langgenius/dify",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "英文",
+        "进阶",
+        "langgenius"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "claude-code",
+      "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining c",
+      "url": "https://github.com/anthropics/claude-code",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "anthropics"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "langflow",
+      "desc": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "url": "https://github.com/langflow-ai/langflow",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agents",
+        "chatgpt",
+        "generative-ai",
+        "英文",
+        "进阶",
+        "langflow-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "langchain",
+      "desc": "The agent engineering platform.",
+      "url": "https://github.com/langchain-ai/langchain",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agents",
+        "ai",
+        "ai-agents",
+        "英文",
+        "进阶",
+        "langchain-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "system-prompts-and-models-of-ai-tools",
+      "desc": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qode",
+      "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+      "category": "agent",
+      "tags": [
+        "ai",
+        "bolt",
+        "cluely",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "x1xhlol"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "gstack",
+      "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "url": "https://github.com/garrytan/gstack",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "英文",
+        "进阶",
+        "garrytan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "awesome-design-md",
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "category": "agent",
+      "tags": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "VoltAgent"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "codex",
+      "desc": "Lightweight coding agent that runs in your terminal",
+      "url": "https://github.com/openai/codex",
+      "category": "agent",
+      "tags": [
+        "Rust",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "openai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "taste-skill",
+      "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "category": "agent",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "英文",
+        "进阶",
+        "Leonxlnx"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "pi",
+      "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "url": "https://github.com/earendil-works/pi",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "earendil-works"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "caveman",
+      "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "category": "agent",
+      "tags": [
+        "Go",
+        "ai",
+        "anthropic",
+        "caveman",
+        "英文",
+        "进阶",
+        "JuliusBrussee"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "TradingAgents",
+      "desc": "TradingAgents: Towards Agentic Finance Research",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "finance",
+        "investment",
+        "英文",
+        "进阶",
+        "TauricResearch"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "impeccable",
+      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "url": "https://github.com/pbakaus/impeccable",
+      "category": "agent",
+      "tags": [
+        "Rust",
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "英文",
+        "进阶",
+        "pbakaus"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "agent-skills",
+      "desc": "Production-grade engineering skills for AI coding agents.",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "category": "agent",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "英文",
+        "进阶",
+        "addyosmani"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "browser-use",
+      "desc": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "url": "https://github.com/browser-use/browser-use",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "ai-agents",
+        "ai-tools",
+        "browser-agent",
+        "英文",
+        "进阶",
+        "browser-use"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "claude-mem",
+      "desc": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context ba",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "英文",
+        "进阶",
+        "thedotmack"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "paperclip",
+      "desc": "The open-source app everyone uses to manage agents at work",
+      "url": "https://github.com/paperclipai/paperclip",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "英文",
+        "高级",
+        "paperclipai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "Agent-Reach",
+      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "英文",
+        "进阶",
+        "Panniantong"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "open-design",
+      "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and",
+      "url": "https://github.com/nexu-io/open-design",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "ai-design",
+        "byok",
+        "英文",
+        "进阶",
+        "nexu-io"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "gemini-cli",
+      "desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-agents",
+        "cli",
+        "英文",
+        "进阶",
+        "google-gemini"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "archify",
+      "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An A",
+      "url": "https://github.com/tt-a1i/archify",
+      "category": "agent",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "英文",
+        "高级",
+        "tt-a1i"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "autoresearch",
+      "desc": "AI agents running research on single-GPU nanochat training automatically",
+      "url": "https://github.com/karpathy/autoresearch",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "karpathy"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "ragflow",
+      "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "url": "https://github.com/infiniflow/ragflow",
+      "category": "agent",
+      "tags": [
+        "Go",
+        "agent-harness",
+        "agent-native-database",
+        "agentic-ai",
+        "英文",
+        "进阶",
+        "infiniflow"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "OpenHands",
+      "desc": "OpenHands: AI-Driven Development",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "artificial-intelligence",
+        "chatgpt",
+        "英文",
+        "进阶",
+        "OpenHands"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "url": "https://github.com/koala73/worldmonitor",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "ai",
+        "dashboard",
+        "英文",
+        "进阶",
+        "koala73"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "hello-agents",
+      "desc": "《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "url": "https://github.com/datawhalechina/hello-agents",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent",
+        "llm",
+        "rag",
+        "中文",
+        "进阶",
+        "datawhalechina"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 97
+    },
+    {
+      "name": "crawl4ai",
+      "desc": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "ai",
+        "ai-agents",
+        "crawl4ai-cloud",
+        "英文",
+        "进阶",
+        "unclecode"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "career-ops",
+      "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover le",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "category": "agent",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "英文",
+        "进阶",
+        "career-ops-hq"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "OpenMontage",
+      "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI c",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent",
+        "agentic-ai",
+        "ai",
+        "英文",
+        "进阶",
+        "OpenMontageInc"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "lobehub",
+      "desc": "LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+      "url": "https://github.com/lobehub/lobehub",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "agent-collaboration",
+        "agent-harness",
+        "英文",
+        "进阶",
+        "lobehub"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "deer-flow",
+      "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message ga",
+      "url": "https://github.com/bytedance/deer-flow",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "英文",
+        "进阶",
+        "bytedance"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "security-audit-skill",
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "category": "agent",
+      "tags": [
+        "JavaScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "cloudflare"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "MinerU",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "url": "https://github.com/opendatalab/MinerU",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "ai4science",
+        "document-analysis",
+        "docx",
+        "英文",
+        "进阶",
+        "opendatalab"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "ruflo",
+      "desc": "The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "category": "agent",
+      "tags": [
+        "TypeScript",
+        "agent-memory",
+        "agent-orchestration",
+        "agentic-ai",
+        "英文",
+        "进阶",
+        "ruvnet"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "url": "https://github.com/unslothai/unsloth",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent",
+        "ai",
+        "chatgpt",
+        "英文",
+        "进阶",
+        "unslothai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "headroom",
+      "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Li",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "category": "agent",
+      "tags": [
+        "Python",
+        "agent",
+        "ai",
+        "anthropic",
+        "英文",
+        "进阶",
+        "headroomlabs-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "andrej-karpathy-skills",
+      "desc": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "category": "llm",
+      "tags": [
+        "精选书籍",
+        "英文",
+        "进阶",
+        "multica-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "AutoGPT",
+      "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and mode",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "英文",
+        "进阶",
+        "Significant-Gravitas"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "transformers",
+      "desc": "Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and",
+      "url": "https://github.com/huggingface/transformers",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "audio",
+        "deep-learning",
+        "deepseek",
+        "英文",
+        "进阶",
+        "huggingface"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "open-webui",
+      "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "url": "https://github.com/open-webui/open-webui",
+      "category": "llm",
+      "tags": [
+        "Svelte",
+        "ai",
+        "llm",
+        "llm-ui",
+        "英文",
+        "进阶",
+        "open-webui"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "graphify",
+      "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "英文",
+        "进阶",
+        "Graphify-Labs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "MoneyPrinterTurbo",
+      "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "ai-video-generator",
+        "content-creation",
+        "ffmpeg",
+        "中文",
+        "进阶",
+        "harry0703"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 98
+    },
+    {
+      "name": "llama.cpp",
+      "desc": "LLM inference in C/C++",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "category": "llm",
+      "tags": [
+        "C++",
+        "ggml",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "ggml-org"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "vllm",
+      "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "url": "https://github.com/vllm-project/vllm",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "amd",
+        "blackwell",
+        "cuda",
+        "英文",
+        "进阶",
+        "vllm-project"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "dsh-our-free-model",
+      "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "category": "llm",
+      "tags": [
+        "JavaScript",
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "中文",
+        "进阶",
+        "Ebony-Vinyl"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 97
+    },
+    {
+      "name": "PaddleOCR",
+      "desc": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "ai4science",
+        "chineseocr",
+        "document-parsing",
+        "英文",
+        "进阶",
+        "PaddlePaddle"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "rtk",
+      "desc": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+      "url": "https://github.com/rtk-ai/rtk",
+      "category": "llm",
+      "tags": [
+        "Rust",
+        "agentic-coding",
+        "ai-coding",
+        "anthropic",
+        "英文",
+        "进阶",
+        "rtk-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "humanizer",
+      "desc": "Agent skill that removes signs of AI-generated writing from text",
+      "url": "https://github.com/blader/humanizer",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "英文",
+        "进阶",
+        "blader"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "gpt4all",
+      "desc": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
+      "url": "https://github.com/nomic-ai/gpt4all",
+      "category": "llm",
+      "tags": [
+        "C++",
+        "ai-chat",
+        "llm-inference",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "nomic-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "daily_stock_analysis",
+      "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboa",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "中文",
+        "进阶",
+        "ZhuLinsen"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 96
+    },
+    {
+      "name": "minimind",
+      "desc": "两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "url": "https://github.com/jingyaogong/minimind",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "artificial-intelligence",
+        "large-language-model",
+        "精选书籍",
+        "中文",
+        "进阶",
+        "jingyaogong"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 96
+    },
+    {
+      "name": "LlamaFactory",
+      "desc": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+      "url": "https://github.com/hiyouga/LlamaFactory",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "agent",
+        "ai",
+        "deepseek",
+        "英文",
+        "进阶",
+        "hiyouga"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "system_prompts_leaks",
+      "desc": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthro",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "ai",
+        "ai-agents",
+        "ai-prompts",
+        "英文",
+        "进阶",
+        "asgeirtj"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "gpt_academic",
+      "desc": "为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接入通义千问, deepseekcoder,",
+      "url": "https://github.com/binary-husky/gpt_academic",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "academic",
+        "chatglm-6b",
+        "chatgpt",
+        "中文",
+        "进阶",
+        "binary-husky"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 96
+    },
+    {
+      "name": "MetaGPT",
+      "desc": "The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+      "url": "https://github.com/FoundationAgents/MetaGPT",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "agent",
+        "gpt",
+        "llm",
+        "英文",
+        "进阶",
+        "FoundationAgents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "mem0",
+      "desc": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+      "url": "https://github.com/mem0ai/mem0",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "agentic-memory",
+        "agentic-memory-system",
+        "agents",
+        "英文",
+        "进阶",
+        "mem0ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "anything-llm",
+      "desc": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "category": "llm",
+      "tags": [
+        "JavaScript",
+        "agent-computer",
+        "agent-harness",
+        "agent-orchestration",
+        "英文",
+        "进阶",
+        "Mintplex-Labs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "context7",
+      "desc": "Context7 Platform -- Up-to-date docs for AI agents",
+      "url": "https://github.com/upstash/context7",
+      "category": "llm",
+      "tags": [
+        "TypeScript",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "英文",
+        "进阶",
+        "upstash"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "litellm",
+      "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l",
+      "url": "https://github.com/BerriAI/litellm",
+      "category": "llm",
+      "tags": [
+        "Python",
+        "ai-gateway",
+        "anthropic",
+        "azure-openai",
+        "英文",
+        "进阶",
+        "BerriAI"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "freellmapi",
+      "desc": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
+      "category": "llm",
+      "tags": [
+        "TypeScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "tashfeenahmed"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "annotated_deep_learning_paper_implementations",
+      "desc": "60+ Implementations/tutorials of deep learning papers with side-by-side notes ; including transformers (original, xl, switch, feedback, vit, ...), optimizers (a",
+      "url": "https://github.com/labmlai/annotated_deep_learning_paper_implementations",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "attention",
+        "deep-learning",
+        "deep-learning-tutorial",
+        "英文",
+        "入门",
+        "labmlai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "keras",
+      "desc": "Deep Learning for humans",
+      "url": "https://github.com/keras-team/keras",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "data-science",
+        "deep-learning",
+        "jax",
+        "英文",
+        "进阶",
+        "keras-team"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "DeepLearning-500-questions",
+      "desc": "深度学习500问，以问答形式对常用的概率知识、线性代数、机器学习、深度学习、计算机视觉等热点问题进行阐述，以帮助自己及有需要的读者。 全书分为18个章节，50余万字。由于水平有限，书中不妥之处恳请广大读者批评指正。 未完待续............ 如有意合作，联系scutjy2015@163.com 版权所有，违权必",
+      "url": "https://github.com/scutan90/DeepLearning-500-questions",
+      "category": "dlml",
+      "tags": [
+        "JavaScript",
+        "精选书籍",
+        "中文",
+        "进阶",
+        "scutan90"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 95
+    },
+    {
+      "name": "TTS",
+      "desc": "- a deep learning toolkit for Text-to-Speech, battle-tested in research and production",
+      "url": "https://github.com/coqui-ai/TTS",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "deep-learning",
+        "glow-tts",
+        "hifigan",
+        "英文",
+        "进阶",
+        "coqui-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "DeepSpeed",
+      "desc": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
+      "url": "https://github.com/deepspeedai/DeepSpeed",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "billion-parameters",
+        "compression",
+        "data-parallelism",
+        "英文",
+        "高级",
+        "deepspeedai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "Deep-Learning-Papers-Reading-Roadmap",
+      "desc": "Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech!",
+      "url": "https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "deep-learning",
+        "精选书籍",
+        "英文",
+        "高级",
+        "floodsung"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "caffe",
+      "desc": "Caffe: a fast open framework for deep learning.",
+      "url": "https://github.com/BVLC/caffe",
+      "category": "dlml",
+      "tags": [
+        "C++",
+        "deep-learning",
+        "machine-learning",
+        "vision",
+        "英文",
+        "进阶",
+        "BVLC"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "netron",
+      "desc": "Visualizer for neural network, deep learning and machine learning models",
+      "url": "https://github.com/lutzroeder/netron",
+      "category": "dlml",
+      "tags": [
+        "JavaScript",
+        "ai",
+        "coreml",
+        "deep-learning",
+        "英文",
+        "进阶",
+        "lutzroeder"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "ML-From-Scratch",
+      "desc": "Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everythin",
+      "url": "https://github.com/eriklindernoren/ML-From-Scratch",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "data-mining",
+        "data-science",
+        "deep-learning",
+        "英文",
+        "进阶",
+        "eriklindernoren"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "pytorch-tutorial",
+      "desc": "PyTorch Tutorial for Deep Learning Researchers",
+      "url": "https://github.com/yunjey/pytorch-tutorial",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "deep-learning",
+        "neural-networks",
+        "pytorch",
+        "英文",
+        "入门",
+        "yunjey"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "data-science-ipython-notebooks",
+      "desc": "Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras), scikit-learn, Kaggle, big data (Spark, Hadoop MapReduce, HDFS), matplotlib, pan",
+      "url": "https://github.com/donnemartin/data-science-ipython-notebooks",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "aws",
+        "big-data",
+        "caffe",
+        "英文",
+        "进阶",
+        "donnemartin"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "awesome-deep-learning",
+      "desc": "A curated list of awesome Deep Learning tutorials, projects and communities.",
+      "url": "https://github.com/ChristosChristofidis/awesome-deep-learning",
+      "category": "dlml",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "deep-learning",
+        "精选书籍",
+        "英文",
+        "入门",
+        "ChristosChristofidis"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "fastai",
+      "desc": "The fastai deep learning library",
+      "url": "https://github.com/fastai/fastai",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "colab",
+        "deep-learning",
+        "fastai",
+        "英文",
+        "进阶",
+        "fastai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "deep-learning-for-image-processing",
+      "desc": "deep learning for image processing including classification and object-detection etc.",
+      "url": "https://github.com/WZMIAOMIAO/deep-learning-for-image-processing",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "bilibili",
+        "classification",
+        "deep-learning",
+        "英文",
+        "进阶",
+        "WZMIAOMIAO"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "awesome-deep-learning-papers",
+      "desc": "The most cited deep learning papers",
+      "url": "https://github.com/terryum/awesome-deep-learning-papers",
+      "category": "dlml",
+      "tags": [
+        "TeX",
+        "deep-learning",
+        "deep-neural-networks",
+        "machine-learning",
+        "英文",
+        "高级",
+        "terryum"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "Paddle",
+      "desc": "PArallel Distributed Deep LEarning: Machine Learning Framework from Industrial Practice （『飞桨』核心框架，深度学习&机器学习高性能单机、分布式训练和跨平台部署）",
+      "url": "https://github.com/PaddlePaddle/Paddle",
+      "category": "dlml",
+      "tags": [
+        "C++",
+        "deep-learning",
+        "distributed-training",
+        "efficiency",
+        "中文",
+        "高级",
+        "PaddlePaddle"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 93
+    },
+    {
+      "name": "audiocraft",
+      "desc": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along wit",
+      "url": "https://github.com/facebookresearch/audiocraft",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "facebookresearch"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "ml-agents",
+      "desc": "The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to serve as environments for training intelli",
+      "url": "https://github.com/Unity-Technologies/ml-agents",
+      "category": "dlml",
+      "tags": [
+        "C#",
+        "deep-learning",
+        "deep-reinforcement-learning",
+        "machine-learning",
+        "英文",
+        "进阶",
+        "Unity-Technologies"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "pytorch-deep-learning",
+      "desc": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
+      "url": "https://github.com/mrdbourke/pytorch-deep-learning",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "deep-learning",
+        "machine-learning",
+        "pytorch",
+        "英文",
+        "进阶",
+        "mrdbourke"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "Dive-into-DL-PyTorch",
+      "desc": "本项目将《动手学深度学习》(Dive into Deep Learning)原书中的MXNet实现改为PyTorch实现。",
+      "url": "https://github.com/ShusenTang/Dive-into-DL-PyTorch",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "computer-vision",
+        "d2l",
+        "deep-learning",
+        "中文",
+        "进阶",
+        "ShusenTang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 92
+    },
+    {
+      "name": "DeepLearning",
+      "desc": "深度学习入门教程, 优秀文章, Deep Learning Tutorial",
+      "url": "https://github.com/Mikoto10032/DeepLearning",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "cnn",
+        "deep-learning",
+        "deeplearning",
+        "中文",
+        "入门",
+        "Mikoto10032"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 92
+    },
+    {
+      "name": "ML-NLP",
+      "desc": "此项目是机器学习(Machine Learning)、深度学习(Deep Learning)、NLP面试中常考到的知识点和代码实现，也是作为一个算法工程师必会的理论基础知识。",
+      "url": "https://github.com/NLP-LOVE/ML-NLP",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "deep-learning",
+        "machine-learning",
+        "nlp",
+        "中文",
+        "进阶",
+        "NLP-LOVE"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 92
+    },
+    {
+      "name": "deeplearning-models",
+      "desc": "A collection of various deep learning architectures, models, and tips",
+      "url": "https://github.com/rasbt/deeplearning-models",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "精选书籍",
+        "英文",
+        "高级",
+        "rasbt"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "burn",
+      "desc": "Burn is a next generation tensor library and Deep Learning Framework that doesn't compromise on flexibility, efficiency and portability.",
+      "url": "https://github.com/tracel-ai/burn",
+      "category": "dlml",
+      "tags": [
+        "Rust",
+        "autodiff",
+        "cross-platform",
+        "cuda",
+        "英文",
+        "进阶",
+        "tracel-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "cheatsheets-ai",
+      "desc": "Essential Cheat Sheets for deep learning and machine learning researchers https://medium.com/@kailashahirwar/essential-cheat-sheets-for-machine-learning-and-dee",
+      "url": "https://github.com/kailashahirwar/cheatsheets-ai",
+      "category": "dlml",
+      "tags": [
+        "artificial-intelligence",
+        "deep-learning",
+        "keras",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "kailashahirwar"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "nlp-tutorial",
+      "desc": "Natural Language Processing Tutorial for Deep Learning Researchers",
+      "url": "https://github.com/graykode/nlp-tutorial",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "attention",
+        "bert",
+        "natural-language-processing",
+        "英文",
+        "入门",
+        "graykode"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "DeepLearningExamples",
+      "desc": "State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastruct",
+      "url": "https://github.com/NVIDIA/DeepLearningExamples",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "computer-vision",
+        "deep-learning",
+        "drug-discovery",
+        "英文",
+        "进阶",
+        "NVIDIA"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "dgl",
+      "desc": "Python package built to ease deep learning on graph, on top of existing DL frameworks.",
+      "url": "https://github.com/dmlc/dgl",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "deep-learning",
+        "graph-neural-networks",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "dmlc"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "deeplearning4j",
+      "desc": "Suite of tools for deploying and training deep learning models using the JVM. Highlights include model import for keras, tensorflow, and onnx/pytorch, a modular",
+      "url": "https://github.com/deeplearning4j/deeplearning4j",
+      "category": "dlml",
+      "tags": [
+        "Java",
+        "artificial-intelligence",
+        "clojure",
+        "deeplearning",
+        "英文",
+        "进阶",
+        "deeplearning4j"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "TensorRT",
+      "desc": "NVIDIA TensorRT is an SDK for high-performance deep learning inference on NVIDIA GPUs. This repository contains the open source components of TensorRT.",
+      "url": "https://github.com/NVIDIA/TensorRT",
+      "category": "dlml",
+      "tags": [
+        "C++",
+        "deep-learning",
+        "gpu-acceleration",
+        "inference",
+        "英文",
+        "进阶",
+        "NVIDIA"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "Ai-Learn",
+      "desc": "人工智能学习路线图，整理近200个实战案例与项目，免费提供配套教材，零基础入门，就业实战！包括：Python，数学，机器学习，数据分析，深度学习，计算机视觉，自然语言处理，PyTorch tensorflow machine-learning,deep-learning data-analysis data-minin",
+      "url": "https://github.com/tangyudi/Ai-Learn",
+      "category": "dlml",
+      "tags": [
+        "algorithm",
+        "artificial-intelligence",
+        "caffe",
+        "精选书籍",
+        "中文",
+        "入门",
+        "tangyudi"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 91
+    },
+    {
+      "name": "deep-learning-drizzle",
+      "desc": "Drench yourself in Deep Learning, Reinforcement Learning, Machine Learning, Computer Vision, and NLP by learning from these exciting lectures!!",
+      "url": "https://github.com/kmario23/deep-learning-drizzle",
+      "category": "dlml",
+      "tags": [
+        "HTML",
+        "artificial-intelligence-algorithms",
+        "artificial-neural-networks",
+        "bayesian-statistics",
+        "英文",
+        "进阶",
+        "kmario23"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "spinningup",
+      "desc": "An educational resource to help anyone learn deep reinforcement learning.",
+      "url": "https://github.com/openai/spinningup",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "openai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "tensorflow",
+      "desc": "An Open Source Machine Learning Framework for Everyone",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "category": "dlml",
+      "tags": [
+        "C++",
+        "deep-learning",
+        "deep-neural-networks",
+        "distributed",
+        "英文",
+        "进阶",
+        "tensorflow"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "scikit-learn",
+      "desc": "scikit-learn: machine learning in Python",
+      "url": "https://github.com/scikit-learn/scikit-learn",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "data-analysis",
+        "data-science",
+        "machine-learning",
+        "英文",
+        "进阶",
+        "scikit-learn"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "gradio",
+      "desc": "Build and share delightful machine learning apps, all in Python. Star to support our work!",
+      "url": "https://github.com/gradio-app/gradio",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "英文",
+        "进阶",
+        "gradio-app"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "C-Plus-Plus",
+      "desc": "Collection of various algorithms in mathematics, machine learning, computer science and physics implemented in C++ for educational purposes.",
+      "url": "https://github.com/TheAlgorithms/C-Plus-Plus",
+      "category": "dlml",
+      "tags": [
+        "C++",
+        "algorithm",
+        "algorithm-competitions",
+        "algorithms-implemented",
+        "英文",
+        "进阶",
+        "TheAlgorithms"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "applied-ml",
+      "desc": "Papers & tech blogs by companies sharing their work on data science & machine learning in production.",
+      "url": "https://github.com/eugeneyan/applied-ml",
+      "category": "dlml",
+      "tags": [
+        "applied-data-science",
+        "applied-machine-learning",
+        "computer-vision",
+        "精选书籍",
+        "英文",
+        "高级",
+        "eugeneyan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "machine-learning-for-software-engineers",
+      "desc": "A complete daily plan for studying to become a machine learning engineer.",
+      "url": "https://github.com/ZuzooVn/machine-learning-for-software-engineers",
+      "category": "dlml",
+      "tags": [
+        "artificial-intelligence",
+        "deep-learning",
+        "machine-learning",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "ZuzooVn"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "linkedin-skill-assessments-quizzes",
+      "desc": "Full reference of LinkedIn answers 2024 for skill assessments (aws-lambda, rest-api, javascript, react, git, html, jquery, mongodb, java, Go, python, machine-le",
+      "url": "https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "answers",
+        "assessment",
+        "english",
+        "英文",
+        "进阶",
+        "Ebazhanov"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "shap",
+      "desc": "A game theoretic approach to explain the output of any machine learning model.",
+      "url": "https://github.com/shap/shap",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "deep-learning",
+        "explainability",
+        "gradient-boosting",
+        "英文",
+        "进阶",
+        "shap"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "homemade-machine-learning",
+      "desc": "Python examples of popular machine learning algorithms with interactive Jupyter demos and math being explained",
+      "url": "https://github.com/trekhleb/homemade-machine-learning",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "algorithm",
+        "jupyter",
+        "jupyter-notebook",
+        "英文",
+        "进阶",
+        "trekhleb"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "video2x",
+      "desc": "A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.",
+      "url": "https://github.com/k4yt3x/video2x",
+      "category": "dlml",
+      "tags": [
+        "C++",
+        "anime4k",
+        "frame-interpolation",
+        "machine-learning",
+        "英文",
+        "进阶",
+        "k4yt3x"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "C",
+      "desc": "Collection of various algorithms in mathematics, machine learning, computer science, physics, etc implemented in C for educational purposes.",
+      "url": "https://github.com/TheAlgorithms/C",
+      "category": "dlml",
+      "tags": [
+        "C",
+        "algorithm-challenges",
+        "algorithm-competitions",
+        "algorithms",
+        "英文",
+        "进阶",
+        "TheAlgorithms"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "machine-learning-for-trading",
+      "desc": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "algorithmic-trading",
+        "artificial-intelligence",
+        "backtesting",
+        "英文",
+        "进阶",
+        "stefan-jansen"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "onnx",
+      "desc": "Open standard for machine learning interoperability",
+      "url": "https://github.com/onnx/onnx",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "ai",
+        "artificial-intelligence",
+        "deep-learning",
+        "英文",
+        "进阶",
+        "onnx"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "rasa",
+      "desc": "Open source machine learning framework to automate text- and voice-based conversations: NLU, dialogue management, connect to Slack, Facebook, and more - Create",
+      "url": "https://github.com/RasaHQ/rasa",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "bot",
+        "bot-framework",
+        "botkit",
+        "英文",
+        "进阶",
+        "RasaHQ"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "stanford-cs-229-machine-learning",
+      "desc": "VIP cheatsheets for Stanford's CS 229 Machine Learning",
+      "url": "https://github.com/afshinea/stanford-cs-229-machine-learning",
+      "category": "dlml",
+      "tags": [
+        "cheatsheet",
+        "cs229",
+        "data-science",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "afshinea"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "LightGBM",
+      "desc": "A fast, distributed, high performance gradient boosting (GBT, GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for ranking, classifica",
+      "url": "https://github.com/lightgbm-org/LightGBM",
+      "category": "dlml",
+      "tags": [
+        "C++",
+        "data-mining",
+        "decision-trees",
+        "distributed",
+        "英文",
+        "高级",
+        "lightgbm-org"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "brpc",
+      "desc": "brpc is an Industrial-grade RPC framework using C++ Language, which is often used in high performance system such as Search, Storage, Machine learning, Advertis",
+      "url": "https://github.com/apache/brpc",
+      "category": "dlml",
+      "tags": [
+        "C++",
+        "rpc",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "apache"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "ML-YouTube-Courses",
+      "desc": "Discover the latest machine learning / AI courses on YouTube.",
+      "url": "https://github.com/dair-ai/ML-YouTube-Courses",
+      "category": "dlml",
+      "tags": [
+        "ai",
+        "data-science",
+        "deep-learning",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "dair-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "transformers.js",
+      "desc": "State-of-the-art Machine Learning for the web. Run Transformers directly in your browser, with no need for a server!",
+      "url": "https://github.com/huggingface/transformers.js",
+      "category": "dlml",
+      "tags": [
+        "JavaScript",
+        "browser",
+        "javascript",
+        "transformers",
+        "英文",
+        "进阶",
+        "huggingface"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "ggml",
+      "desc": "Tensor library for machine learning",
+      "url": "https://github.com/ggml-org/ggml",
+      "category": "dlml",
+      "tags": [
+        "C++",
+        "machine-learning",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "ggml-org"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "numpy-ml",
+      "desc": "Machine learning, in numpy",
+      "url": "https://github.com/ddbourgin/numpy-ml",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "attention",
+        "bayesian-inference",
+        "gaussian-mixture-models",
+        "英文",
+        "进阶",
+        "ddbourgin"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "machine-learning-zoomcamp",
+      "desc": "Learn ML engineering for free in 4 months! Register here 🏼",
+      "url": "https://github.com/DataTalksClub/machine-learning-zoomcamp",
+      "category": "dlml",
+      "tags": [
+        "Jupyter Notebook",
+        "course",
+        "deployment",
+        "docker",
+        "英文",
+        "进阶",
+        "DataTalksClub"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "bullet3",
+      "desc": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.",
+      "url": "https://github.com/bulletphysics/bullet3",
+      "category": "dlml",
+      "tags": [
+        "C++",
+        "computer-animation",
+        "game-development",
+        "kinematics",
+        "英文",
+        "进阶",
+        "bulletphysics"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "imgaug",
+      "desc": "Image augmentation for machine learning experiments.",
+      "url": "https://github.com/aleju/imgaug",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "affine-transformation",
+        "augment-images",
+        "augmentation",
+        "英文",
+        "进阶",
+        "aleju"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "ChatterBot",
+      "desc": "ChatterBot is a machine learning, conversational dialog engine for creating chat bots",
+      "url": "https://github.com/gunthercox/ChatterBot",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "bot",
+        "chatbot",
+        "chatterbot",
+        "英文",
+        "进阶",
+        "gunthercox"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "dlib",
+      "desc": "A toolkit for making real world machine learning and data analysis applications in C++",
+      "url": "https://github.com/davisking/dlib",
+      "category": "dlml",
+      "tags": [
+        "C++",
+        "c-plus-plus",
+        "computer-vision",
+        "deep-learning",
+        "英文",
+        "进阶",
+        "davisking"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "ivy",
+      "desc": "Convert Machine Learning Code Between Frameworks",
+      "url": "https://github.com/djl11/ivy",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "jax",
+        "numpy",
+        "python",
+        "英文",
+        "进阶",
+        "djl11"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "tvm",
+      "desc": "Open Machine Learning Compiler Framework",
+      "url": "https://github.com/apache/tvm",
+      "category": "dlml",
+      "tags": [
+        "Python",
+        "compiler",
+        "deep-learning",
+        "gpu",
+        "英文",
+        "进阶",
+        "apache"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "sofp",
+      "desc": "A free book: \"The Science of Functional Programming\"",
+      "url": "https://github.com/winitzki/sofp",
+      "category": "code",
+      "tags": [
+        "TeX",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "winitzki"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "react-book",
+      "desc": "Free book on React. Beginner to intermediate.",
+      "url": "https://github.com/softchris/react-book",
+      "category": "code",
+      "tags": [
+        "JavaScript",
+        "book",
+        "free",
+        "javascript",
+        "英文",
+        "入门",
+        "softchris"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "free-programming-books-zh_CN",
+      "desc": "https://github.com/justjavac/free-programming-books-zh_CN.git",
+      "url": "https://github.com/yinhonggen/free-programming-books-zh_CN",
+      "category": "code",
+      "tags": [
+        "JavaScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "yinhonggen"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
+    },
+    {
+      "name": "Free-Courses",
+      "desc": "A collection of free courses about programming :book:",
+      "url": "https://github.com/Leocardoso94/Free-Courses",
+      "category": "code",
+      "tags": [
+        "TypeScript",
+        "course",
+        "courses",
+        "education",
+        "英文",
+        "进阶",
+        "Leocardoso94"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 81
+    },
+    {
+      "name": "free-programming-books",
+      "desc": "免费的计算机书籍资源，欢迎投稿添加",
+      "url": "https://github.com/CasterWx/free-programming-books",
+      "category": "code",
+      "tags": [
+        "精选书籍",
+        "中文",
+        "进阶",
+        "CasterWx"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 81
+    },
+    {
+      "name": "rea",
+      "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea",
+      "category": "code",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "ai",
+        "android",
+        "英文",
+        "进阶",
+        "morluto"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "awesome-python",
+      "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "url": "https://github.com/vinta/awesome-python",
+      "category": "code",
+      "tags": [
+        "Python",
+        "awesome",
+        "awesome-list",
+        "python",
+        "英文",
+        "进阶",
+        "vinta"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "Python",
+      "desc": "All Algorithms implemented in Python",
+      "url": "https://github.com/TheAlgorithms/Python",
+      "category": "code",
+      "tags": [
+        "Python",
+        "algorithm",
+        "algorithm-competitions",
+        "algorithms-implemented",
+        "英文",
+        "进阶",
+        "TheAlgorithms"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "yt-dlp",
+      "desc": "A feature-rich command-line audio/video downloader",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "category": "code",
+      "tags": [
+        "Python",
+        "cli",
+        "downloader",
+        "python",
+        "英文",
+        "进阶",
+        "yt-dlp"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "markitdown",
+      "desc": "Python tool for converting files and office documents to Markdown.",
+      "url": "https://github.com/microsoft/markitdown",
+      "category": "code",
+      "tags": [
+        "Python",
+        "autogen",
+        "autogen-extension",
+        "langchain",
+        "英文",
+        "进阶",
+        "microsoft"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "HelloGitHub",
+      "desc": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+      "url": "https://github.com/521xueweihan/HelloGitHub",
+      "category": "code",
+      "tags": [
+        "Python",
+        "awesome",
+        "github",
+        "hellogithub",
+        "中文",
+        "入门",
+        "521xueweihan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 99
+    },
+    {
+      "name": "ohmyzsh",
+      "desc": "A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node,",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "category": "code",
+      "tags": [
+        "Shell",
+        "cli",
+        "cli-app",
+        "oh-my-zsh",
+        "英文",
+        "进阶",
+        "ohmyzsh"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "ComfyUI",
+      "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "category": "code",
+      "tags": [
+        "Python",
+        "ai",
+        "comfy",
+        "comfyui",
+        "英文",
+        "进阶",
+        "Comfy-Org"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "sherlock",
+      "desc": "Hunt down social media accounts by username across social networks",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "category": "code",
+      "tags": [
+        "Python",
+        "cli",
+        "cti",
+        "cybersecurity",
+        "英文",
+        "进阶",
+        "sherlock-project"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 98
+    },
+    {
+      "name": "Scrapling",
+      "desc": "The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "category": "code",
+      "tags": [
+        "Python",
+        "ai",
+        "ai-scraping",
+        "automation",
+        "英文",
+        "进阶",
+        "D4Vinci"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "pytorch",
+      "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "url": "https://github.com/pytorch/pytorch",
+      "category": "code",
+      "tags": [
+        "Python",
+        "autograd",
+        "deep-learning",
+        "gpu",
+        "英文",
+        "进阶",
+        "pytorch"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "fastapi",
+      "desc": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+      "url": "https://github.com/fastapi/fastapi",
+      "category": "code",
+      "tags": [
+        "Python",
+        "api",
+        "async",
+        "fastapi",
+        "英文",
+        "进阶",
+        "fastapi"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "thefuck",
+      "desc": "Magnificent app which corrects your previous console command.",
+      "url": "https://github.com/nvbn/thefuck",
+      "category": "code",
+      "tags": [
+        "Python",
+        "python",
+        "shell",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "nvbn"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "manim",
+      "desc": "Animation engine for explanatory math videos",
+      "url": "https://github.com/3b1b/manim",
+      "category": "code",
+      "tags": [
+        "Python",
+        "3b1b-videos",
+        "animation",
+        "explanatory-math-videos",
+        "英文",
+        "进阶",
+        "3b1b"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "uv",
+      "desc": "An extremely fast Python package and project manager, written in Rust.",
+      "url": "https://github.com/astral-sh/uv",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "packaging",
+        "python",
+        "resolver",
+        "英文",
+        "进阶",
+        "astral-sh"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "core",
+      "desc": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+      "url": "https://github.com/home-assistant/core",
+      "category": "code",
+      "tags": [
+        "Python",
+        "asyncio",
+        "hacktoberfest",
+        "home-automation",
+        "英文",
+        "进阶",
+        "home-assistant"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "django",
+      "desc": "The Web framework for perfectionists with deadlines.",
+      "url": "https://github.com/django/django",
+      "category": "code",
+      "tags": [
+        "Python",
+        "apps",
+        "django",
+        "framework",
+        "英文",
+        "进阶",
+        "django"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "devops-exercises",
+      "desc": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualizat",
+      "url": "https://github.com/bregman-arie/devops-exercises",
+      "category": "code",
+      "tags": [
+        "Python",
+        "ansible",
+        "aws",
+        "azure",
+        "英文",
+        "进阶",
+        "bregman-arie"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "30-Days-Of-Python",
+      "desc": "The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 100 d",
+      "url": "https://github.com/Asabeneh/30-Days-Of-Python",
+      "category": "code",
+      "tags": [
+        "Python",
+        "30-days-of-python",
+        "data",
+        "data-science",
+        "英文",
+        "进阶",
+        "Asabeneh"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "cpython",
+      "desc": "The Python programming language",
+      "url": "https://github.com/python/cpython",
+      "category": "code",
+      "tags": [
+        "Python",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "python"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "OpenBB",
+      "desc": "Open Data Platform for analysts, quants and AI agents.",
+      "url": "https://github.com/openbq-org/OpenBB",
+      "category": "code",
+      "tags": [
+        "Python",
+        "ai",
+        "crypto",
+        "derivatives",
+        "英文",
+        "进阶",
+        "openbq-org"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "superset",
+      "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "url": "https://github.com/apache/superset",
+      "category": "code",
+      "tags": [
+        "Python",
+        "analytics",
+        "apache",
+        "apache-superset",
+        "英文",
+        "进阶",
+        "apache"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "flask",
+      "desc": "The Python micro framework for building web applications.",
+      "url": "https://github.com/pallets/flask",
+      "category": "code",
+      "tags": [
+        "Python",
+        "flask",
+        "jinja",
+        "pallets",
+        "英文",
+        "进阶",
+        "pallets"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "the-book-of-secret-knowledge",
+      "desc": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+      "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
+      "category": "code",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "bsd",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "trimstray"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "frontend-dev-bookmarks",
+      "desc": "Manually curated collection of resources for frontend web developers.",
+      "url": "https://github.com/dypsilon/frontend-dev-bookmarks",
+      "category": "code",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "frontend",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "dypsilon"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "legado",
+      "desc": "Legado 3.0 Book Reader with powerful controls & full functions阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。",
+      "url": "https://github.com/gedoor/legado",
+      "category": "code",
+      "tags": [
+        "Kotlin",
+        "精选书籍",
+        "中文",
+        "进阶",
+        "gedoor"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 95
+    },
+    {
+      "name": "the-way-to-go_ZH_CN",
+      "desc": "《The Way to Go》中文译本，中文正式名《Go 入门指南》",
+      "url": "https://github.com/unknwon/the-way-to-go_ZH_CN",
+      "category": "code",
+      "tags": [
+        "Go",
+        "book",
+        "go",
+        "translation",
+        "中文",
+        "入门",
+        "unknwon"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 94
+    },
+    {
+      "name": "linux-insides",
+      "desc": "A book-in-progress about the Linux kernel and its insides.",
+      "url": "https://github.com/0xAX/linux-insides",
+      "category": "code",
+      "tags": [
+        "Python",
+        "linux",
+        "linux-insides",
+        "linux-kernel",
+        "英文",
+        "进阶",
+        "0xAX"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "Hands-On-Large-Language-Models",
+      "desc": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
+      "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
+      "category": "code",
+      "tags": [
+        "Jupyter Notebook",
+        "artificial-intelligence",
+        "book",
+        "large-language-models",
+        "英文",
+        "进阶",
+        "HandsOnLLM"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "python-guide",
+      "desc": "Python best practices guidebook, written for humans.",
+      "url": "https://github.com/realpython/python-guide",
+      "category": "code",
+      "tags": [
+        "Batchfile",
+        "book",
+        "guide",
+        "python",
+        "英文",
+        "进阶",
+        "realpython"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "koodo-reader",
+      "desc": "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web",
+      "url": "https://github.com/koodo-reader/koodo-reader",
+      "category": "code",
+      "tags": [
+        "JavaScript",
+        "book",
+        "cb7",
+        "cbr",
+        "英文",
+        "进阶",
+        "koodo-reader"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "docker_practice",
+      "desc": "容器领域开山之作，从入门到实战，全网破亿次阅读。| Docker Practice, the first book to introduce container techniques, with real devops practices. Over 100 Million's reads!",
+      "url": "https://github.com/yeasy/docker_practice",
+      "category": "code",
+      "tags": [
+        "Go",
+        "book",
+        "cloud-computing",
+        "container",
+        "中文",
+        "入门",
+        "yeasy"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 93
+    },
+    {
+      "name": "pydata-book",
+      "desc": "Materials and IPython notebooks for \"Python for Data Analysis\" by Wes McKinney, published by O'Reilly Media",
+      "url": "https://github.com/wesm/pydata-book",
+      "category": "code",
+      "tags": [
+        "Jupyter Notebook",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "wesm"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "Anime-Girls-Holding-Programming-Books",
+      "desc": "Anime Girls Holding Programming Books",
+      "url": "https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books",
+      "category": "code",
+      "tags": [
+        "anime",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "cat-milk"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "ethereumbook",
+      "desc": "Mastering Ethereum: 2nd Edition, by Andreas M. Antonopoulos, Gavin Wood, Carlo Parisi, Alessandro Mazza, Niccolò Pozzolini",
+      "url": "https://github.com/ethereumbook/ethereumbook",
+      "category": "code",
+      "tags": [
+        "blockchain",
+        "book",
+        "dapp",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "ethereumbook"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "deeplearning_ai_books",
+      "desc": "deeplearning.ai（吴恩达老师的深度学习课程笔记及资源）",
+      "url": "https://github.com/fengdu78/deeplearning_ai_books",
+      "category": "code",
+      "tags": [
+        "HTML",
+        "deeplearning-ai",
+        "精选书籍",
+        "中文",
+        "进阶",
+        "fengdu78"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 92
+    },
+    {
+      "name": "books",
+      "desc": "【编程随想】收藏的电子书清单（多个学科，含下载链接）",
+      "url": "https://github.com/programthink/books",
+      "category": "code",
+      "tags": [
+        "精选书籍",
+        "中文",
+        "进阶",
+        "programthink"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 92
+    },
+    {
+      "name": "advanced-go-programming-book",
+      "desc": ":books: 《Go语言高级编程》开源图书，涵盖CGO、Go汇编语言、RPC实现、Protobuf插件实现、Web框架实现、分布式系统等高阶主题(完稿)",
+      "url": "https://github.com/chai2010/advanced-go-programming-book",
+      "category": "code",
+      "tags": [
+        "Go",
+        "asm",
+        "book",
+        "cgo",
+        "中文",
+        "高级",
+        "chai2010"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 92
+    },
+    {
+      "name": "GoBooks",
+      "desc": "List of Golang books",
+      "url": "https://github.com/dariubs/GoBooks",
+      "category": "code",
+      "tags": [
+        "Go",
+        "awesome",
+        "awesome-go",
+        "awesome-golang",
+        "英文",
+        "进阶",
+        "dariubs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "Kalman-and-Bayesian-Filters-in-Python",
+      "desc": "Kalman Filter book using Jupyter Notebook. Focuses on building intuition and experience, not formal proofs. Includes Kalman filters,extended Kalman filters, uns",
+      "url": "https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python",
+      "category": "code",
+      "tags": [
+        "Jupyter Notebook",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "rlabbe"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "BookStack",
+      "desc": "NOW MANAGED ON CODEBERG",
+      "url": "https://github.com/BookStackApp/BookStack",
+      "category": "code",
+      "tags": [
+        "PHP",
+        "bookstack",
+        "documentation",
+        "laravel",
+        "英文",
+        "进阶",
+        "BookStackApp"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "Foundations-of-LLMs",
+      "desc": "A book for Learning the Foundations of LLMs",
+      "url": "https://github.com/ZJU-LLMs/Foundations-of-LLMs",
+      "category": "code",
+      "tags": [
+        "精选书籍",
+        "英文",
+        "进阶",
+        "ZJU-LLMs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "Book-Mathematical-Foundation-of-Reinforcement-Learning",
+      "desc": "This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\"",
+      "url": "https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
+      "category": "code",
+      "tags": [
+        "MATLAB",
+        "artificial-intelligence",
+        "book",
+        "courses",
+        "英文",
+        "进阶",
+        "MathFoundationRL"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "coding-interview-university",
+      "desc": "A complete computer science study plan to become a software engineer.",
+      "url": "https://github.com/jwasham/coding-interview-university",
+      "category": "cs",
+      "tags": [
+        "algorithm",
+        "algorithms",
+        "coding-interview",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "jwasham"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "cs-video-courses",
+      "desc": "List of Computer Science courses with video lectures.",
+      "url": "https://github.com/Developer-Y/cs-video-courses",
+      "category": "cs",
+      "tags": [
+        "algorithms",
+        "bioinformatics",
+        "computational-biology",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "Developer-Y"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "REKCARC-TSC-UHT",
+      "desc": "清华大学计算机系课程攻略 Guidance for courses in Department of Computer Science and Technology, Tsinghua University",
+      "url": "https://github.com/PKUanonym/REKCARC-TSC-UHT",
+      "category": "cs",
+      "tags": [
+        "HTML",
+        "computer-science",
+        "course",
+        "course-assignment",
+        "中文",
+        "进阶",
+        "PKUanonym"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 94
+    },
+    {
+      "name": "Crash-Course-Computer-Science-Chinese",
+      "desc": "计算机速成课（播放量 509 万） （共40集，每一集 10 分钟）2018 年完成翻译。评论区有大量好评",
+      "url": "https://github.com/1c7/Crash-Course-Computer-Science-Chinese",
+      "category": "cs",
+      "tags": [
+        "JavaScript",
+        "computer-science",
+        "crash-course",
+        "cs",
+        "中文",
+        "进阶",
+        "1c7"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 90
+    },
+    {
+      "name": "computer-science-flash-cards",
+      "desc": "Mini website for testing both general CS knowledge and enforce coding practice and common algorithm/data structure memorization.",
+      "url": "https://github.com/jwasham/computer-science-flash-cards",
+      "category": "cs",
+      "tags": [
+        "HTML",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "jwasham"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "computer-science-in-javascript",
+      "desc": "Collection of classic computer science paradigms, algorithms, and approaches written in JavaScript.",
+      "url": "https://github.com/humanwhocodes/computer-science-in-javascript",
+      "category": "cs",
+      "tags": [
+        "JavaScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "humanwhocodes"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "javascript-algorithms",
+      "desc": "JavaScript implementations of computer science algorithms",
+      "url": "https://github.com/mgechev/javascript-algorithms",
+      "category": "cs",
+      "tags": [
+        "JavaScript",
+        "algorithm",
+        "computer-science-algorithms",
+        "hacktoberfest",
+        "英文",
+        "进阶",
+        "mgechev"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "algorithmica",
+      "desc": "A computer science textbook",
+      "url": "https://github.com/algorithmica-org/algorithmica",
+      "category": "cs",
+      "tags": [
+        "Jupyter Notebook",
+        "computer-science",
+        "education",
+        "markdown",
+        "英文",
+        "进阶",
+        "algorithmica-org"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "Deedy-Resume",
+      "desc": "A one page , two asymmetric column resume template in XeTeX that caters to an undergraduate Computer Science student",
+      "url": "https://github.com/deedy/Deedy-Resume",
+      "category": "cs",
+      "tags": [
+        "TeX",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "deedy"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "Self-learning-Computer-Science",
+      "desc": "the resources I use to learn computer science in my spare time",
+      "url": "https://github.com/PKUFlyingPig/Self-learning-Computer-Science",
+      "category": "cs",
+      "tags": [
+        "精选书籍",
+        "英文",
+        "进阶",
+        "PKUFlyingPig"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "ML-foundations",
+      "desc": "Machine Learning Foundations: Linear Algebra, Calculus, Statistics & Computer Science",
+      "url": "https://github.com/jonkrohn/ML-foundations",
+      "category": "cs",
+      "tags": [
+        "Jupyter Notebook",
+        "calculus",
+        "computer-science",
+        "data-science",
+        "英文",
+        "进阶",
+        "jonkrohn"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "AlgoWiki",
+      "desc": "Repository which contains links and resources on different topics of Computer Science.",
+      "url": "https://github.com/vicky002/AlgoWiki",
+      "category": "cs",
+      "tags": [
+        "CSS",
+        "algorithm",
+        "artificial-intelligence",
+        "competitive-programming",
+        "英文",
+        "进阶",
+        "vicky002"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "awesome-computer-science-opportunities",
+      "desc": "An awesome list of events and fellowship opportunities for Computer Science students",
+      "url": "https://github.com/anu0012/awesome-computer-science-opportunities",
+      "category": "cs",
+      "tags": [
+        "android",
+        "awesome",
+        "awesome-list",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "anu0012"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "ultimate-coding-resources",
+      "desc": "A collection of the best resources for programming, web development, computer science and more.",
+      "url": "https://github.com/Dylan-Israel/ultimate-coding-resources",
+      "category": "cs",
+      "tags": [
+        "javascript",
+        "learntocode",
+        "programming",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "Dylan-Israel"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "reading",
+      "desc": "A list of computer-science readings I recommend",
+      "url": "https://github.com/amilajack/reading",
+      "category": "cs",
+      "tags": [
+        "academia",
+        "compiler",
+        "computer-science",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "amilajack"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "open-source-cs-degree",
+      "desc": "The Open Source Computer Science Degree",
+      "url": "https://github.com/mvillaloboz/open-source-cs-degree",
+      "category": "cs",
+      "tags": [
+        "精选书籍",
+        "英文",
+        "进阶",
+        "mvillaloboz"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "awesome-pcaptools",
+      "desc": "A collection of tools developed by other researchers in the Computer Science area to process network traces. All the right reserved for the original authors.",
+      "url": "https://github.com/caesar0301/awesome-pcaptools",
+      "category": "cs",
+      "tags": [
+        "精选书籍",
+        "英文",
+        "进阶",
+        "caesar0301"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "CSrankings",
+      "desc": "A web app for ranking computer science departments according to their research output in selective venues, and for finding active faculty across a wide range of",
+      "url": "https://github.com/emeryberger/CSrankings",
+      "category": "cs",
+      "tags": [
+        "Python",
+        "computer-science",
+        "computer-science-rankings",
+        "conference",
+        "英文",
+        "进阶",
+        "emeryberger"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "booknotes",
+      "desc": "A collection of my book notes on various subjects, mainly computer science",
+      "url": "https://github.com/presmihaylov/booknotes",
+      "category": "cs",
+      "tags": [
+        "Java",
+        "booknotes",
+        "books",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "presmihaylov"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "whatthefuck.is",
+      "desc": "An opinionated glossary of computer science terms for front-end developers. Written by Dan Abramov.",
+      "url": "https://github.com/gaearon/whatthefuck.is",
+      "category": "cs",
+      "tags": [
+        "CSS",
+        "glossary",
+        "javascript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "gaearon"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "912_project",
+      "desc": "清华大学计算机系考研攻略 Guidance for postgraduate entrance examination in Department of Computer Science and Technology, Tsinghua University",
+      "url": "https://github.com/stellarkey/912_project",
+      "category": "cs",
+      "tags": [
+        "HTML",
+        "精选书籍",
+        "中文",
+        "进阶",
+        "stellarkey"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 86
+    },
+    {
+      "name": "Computer-Science-Resources",
+      "desc": "Collection of resources spanning key areas of Computer Science",
+      "url": "https://github.com/the-akira/Computer-Science-Resources",
+      "category": "cs",
+      "tags": [
+        "artificial-intelligence",
+        "assembly",
+        "awesome-list",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "the-akira"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "computer-science-in-javascript",
+      "desc": "Computer science reimplemented in JavaScript",
+      "url": "https://github.com/benoitvallon/computer-science-in-javascript",
+      "category": "cs",
+      "tags": [
+        "JavaScript",
+        "computer-science",
+        "data-structures",
+        "javascript",
+        "英文",
+        "进阶",
+        "benoitvallon"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "MLE-Flashcards",
+      "desc": "200+ detailed flashcards useful for reviewing topics in machine learning, computer vision, and computer science.",
+      "url": "https://github.com/b7leung/MLE-Flashcards",
+      "category": "cs",
+      "tags": [
+        "ai",
+        "artificial-intelligence",
+        "computer-science",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "b7leung"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "notes",
+      "desc": "detailed notes on computer science topics, in one page",
+      "url": "https://github.com/darshanime/notes",
+      "category": "cs",
+      "tags": [
+        "computer-science",
+        "interview",
+        "interview-preparation",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "darshanime"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "ebook",
+      "desc": "classic books of computer science!",
+      "url": "https://github.com/weaiken/ebook",
+      "category": "cs",
+      "tags": [
+        "ebook",
+        "learning",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "weaiken"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "HITSZ-OpenCS",
+      "desc": "哈尔滨工业大学（深圳）计算机专业课程攻略 | Guidance for courses in Department of Computer Science, Harbin Institute of Technology (Shenzhen)",
+      "url": "https://github.com/HITSZ-OpenCS/HITSZ-OpenCS",
+      "category": "cs",
+      "tags": [
+        "C",
+        "精选书籍",
+        "中文",
+        "进阶",
+        "HITSZ-OpenCS"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 85
+    },
+    {
+      "name": "programming-math-science",
+      "desc": "This is a list of links to different freely available learning resources about computer programming, math, and science.",
+      "url": "https://github.com/bobeff/programming-math-science",
+      "category": "cs",
+      "tags": [
+        "awesome-list",
+        "math",
+        "programming",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "bobeff"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "Learn_Computer_Science_in_5_Months",
+      "desc": "This is the Curriculum for \"Learn Computer Science in 5 Months\" By Siraj Raval on Youtube",
+      "url": "https://github.com/llSourcell/Learn_Computer_Science_in_5_Months",
+      "category": "cs",
+      "tags": [
+        "精选书籍",
+        "英文",
+        "进阶",
+        "llSourcell"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "ebook",
+      "desc": "classic books of computer science",
+      "url": "https://github.com/jyfc/ebook",
+      "category": "cs",
+      "tags": [
+        "精选书籍",
+        "英文",
+        "进阶",
+        "jyfc"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "yt-channels-DS-AI-ML-CS",
+      "desc": "A comprehensive list of 180+ YouTube Channels for Data Science, Data Engineering, Machine Learning, Deep learning, Computer Science, programming, software engin",
+      "url": "https://github.com/benthecoder/yt-channels-DS-AI-ML-CS",
+      "category": "cs",
+      "tags": [
+        "ai",
+        "artificial-intelligence",
+        "awesome",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "benthecoder"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "bigoposter",
+      "desc": "Big-O Complexities / Poster of common algorithms used in Computer Science",
+      "url": "https://github.com/ro31337/bigoposter",
+      "category": "cs",
+      "tags": [
+        "JavaScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "ro31337"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "my_notes",
+      "desc": "My small cheatsheets for data science, ML, computer science and more.",
+      "url": "https://github.com/merveenoyan/my_notes",
+      "category": "cs",
+      "tags": [
+        "精选书籍",
+        "英文",
+        "进阶",
+        "merveenoyan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "computer-science-cn",
+      "desc": "计算机技术与科学自学之旅",
+      "url": "https://github.com/ossu/computer-science-cn",
+      "category": "cs",
+      "tags": [
+        "chinese",
+        "computer-science",
+        "courses",
+        "精选书籍",
+        "中文",
+        "进阶",
+        "ossu"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 85
+    },
+    {
+      "name": "succinct-cybernetics",
+      "desc": "Computer Science Cheatsheets.",
+      "url": "https://github.com/espadrine/succinct-cybernetics",
+      "category": "cs",
+      "tags": [
+        "JavaScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "espadrine"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "bottomupcs",
+      "desc": "Bottom Up Computer Science",
+      "url": "https://github.com/ianw/bottomupcs",
+      "category": "cs",
+      "tags": [
+        "CSS",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "ianw"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "formal-papers",
+      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "category": "cs",
+      "tags": [
+        "Lean",
+        "autoformalization",
+        "formal-verification",
+        "lean4",
+        "英文",
+        "高级",
+        "google-deepmind"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "Java-Notes",
+      "desc": ":books: 计算机科学基础知识、Java开发、后端/服务端、面试相关 :books: computer-science/Java-development/backend/interview",
+      "url": "https://github.com/PansonPanson/Java-Notes",
+      "category": "cs",
+      "tags": [
+        "backend",
+        "computer-network",
+        "computer-science",
+        "精选书籍",
+        "中文",
+        "进阶",
+        "PansonPanson"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 84
+    },
+    {
+      "name": "ComputerScienceBooks",
+      "desc": "Some Useful books for Computer Science",
+      "url": "https://github.com/AatmikJain/ComputerScienceBooks",
+      "category": "cs",
+      "tags": [
+        "books",
+        "computer-science",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "AatmikJain"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "NotANumber",
+      "desc": "An interactive blog on computer science and web dev",
+      "url": "https://github.com/nandanmen/NotANumber",
+      "category": "cs",
+      "tags": [
+        "TypeScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "nandanmen"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "Canadian-Tech-Internships-2027",
+      "desc": "A curated, regularly updated list of Canadian tech internships for Summer, Fall, and Winter 2027. Includes computer science, software engineering, software deve",
+      "url": "https://github.com/negarprh/Canadian-Tech-Internships-2027",
+      "category": "cs",
+      "tags": [
+        "2026",
+        "2027",
+        "canada",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "negarprh"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "notes-to-cs-freshmen-from-the-future",
+      "desc": "Notes to (NUS) Computer Science Freshmen, From The Future (Original by @ejamesc)",
+      "url": "https://github.com/nushackers/notes-to-cs-freshmen-from-the-future",
+      "category": "cs",
+      "tags": [
+        "advice",
+        "college",
+        "computer-science",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "nushackers"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "system-design-101",
+      "desc": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
+      "url": "https://github.com/ByteByteGoHq/system-design-101",
+      "category": "eng",
+      "tags": [
+        "aws",
+        "cloud-computing",
+        "coding-interviews",
+        "精选书籍",
+        "英文",
+        "入门",
+        "ByteByteGoHq"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 97
+    },
+    {
+      "name": "system-design",
+      "desc": "Learn how to design systems at scale and prepare for system design interviews",
+      "url": "https://github.com/karanpratapsingh/system-design",
+      "category": "eng",
+      "tags": [
+        "architecture",
+        "distributed-systems",
+        "engineering",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "karanpratapsingh"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "awesome-system-design-resources",
+      "desc": "Learn System Design concepts and prepare for interviews using free resources.",
+      "url": "https://github.com/ashishps1/awesome-system-design-resources",
+      "category": "eng",
+      "tags": [
+        "Java",
+        "awesome",
+        "backend",
+        "computer-science",
+        "英文",
+        "进阶",
+        "ashishps1"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "astryx",
+      "desc": "An open source design system that's fully customizable and agent ready",
+      "url": "https://github.com/meta/astryx",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "meta"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "system-design-academy",
+      "desc": "If you want to become good at AI engineering & system design, join this newsletter",
+      "url": "https://github.com/systemdesign42/system-design-academy",
+      "category": "eng",
+      "tags": [
+        "computer-science",
+        "development",
+        "distributed-systems",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "systemdesign42"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "design.md",
+      "desc": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
+      "url": "https://github.com/google-labs-code/design.md",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "google-labs-code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "haystack",
+      "desc": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with exp",
+      "url": "https://github.com/deepset-ai/haystack",
+      "category": "eng",
+      "tags": [
+        "Python",
+        "agent-framework",
+        "agentic-ai",
+        "agentic-rag",
+        "英文",
+        "进阶",
+        "deepset-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "awesome-design-systems",
+      "desc": "🏻 A collection of awesome design systems",
+      "url": "https://github.com/alexpate/awesome-design-systems",
+      "category": "eng",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "design-systems",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "alexpate"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "system-design-interview",
+      "desc": "System design interview for IT companies",
+      "url": "https://github.com/checkcheckzz/system-design-interview",
+      "category": "eng",
+      "tags": [
+        "design-systems",
+        "interview",
+        "interview-preparation",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "checkcheckzz"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "blueprint",
+      "desc": "A React-based UI toolkit for the web",
+      "url": "https://github.com/palantir/blueprint",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "blueprint",
+        "components",
+        "design",
+        "英文",
+        "进阶",
+        "palantir"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "primitives",
+      "desc": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
+      "url": "https://github.com/radix-ui/primitives",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "accessibility",
+        "colors",
+        "component-library",
+        "英文",
+        "进阶",
+        "radix-ui"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "community-skeleton",
+      "desc": "UVdesk Open Source Community Helpdesk is a comprehensive ticketing support system designed for everyone, offering robust features to streamline customer support",
+      "url": "https://github.com/uvdesk/community-skeleton",
+      "category": "eng",
+      "tags": [
+        "CSS",
+        "agent-privilege",
+        "backbonejs",
+        "customer-support",
+        "英文",
+        "进阶",
+        "uvdesk"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "system-design-resources",
+      "desc": "These are the best resources for System Design on the Internet",
+      "url": "https://github.com/InterviewReady/system-design-resources",
+      "category": "eng",
+      "tags": [
+        "cache",
+        "fault-tolerance",
+        "scalability",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "InterviewReady"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "Nim",
+      "desc": "Nim is a statically typed compiled systems programming language. It combines successful concepts from mature languages like Python, Ada and Modula. Its design f",
+      "url": "https://github.com/nim-lang/Nim",
+      "category": "eng",
+      "tags": [
+        "Nim",
+        "compiler",
+        "efficient",
+        "hacktoberfest",
+        "英文",
+        "进阶",
+        "nim-lang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "cheat",
+      "desc": "cheat allows you to create and view interactive cheatsheets on the command-line. It was designed to help remind *nix system administrators of options for comman",
+      "url": "https://github.com/cheat/cheat",
+      "category": "eng",
+      "tags": [
+        "Go",
+        "bash",
+        "cheat",
+        "cheatsheet",
+        "英文",
+        "进阶",
+        "cheat"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "Halfrost-Field",
+      "desc": "🏻 Source Code Deep Dives, System Design & Engineering Blogs | Halfrost-Field 冰霜之地：源码解析、系统设计与工程实践笔记",
+      "url": "https://github.com/halfrost/Halfrost-Field",
+      "category": "eng",
+      "tags": [
+        "Go",
+        "algorithms",
+        "blog",
+        "cryptography",
+        "中文",
+        "进阶",
+        "halfrost"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 91
+    },
+    {
+      "name": "css",
+      "desc": "Primer is GitHub's design system. This is the CSS implementation",
+      "url": "https://github.com/primer/css",
+      "category": "eng",
+      "tags": [
+        "SCSS",
+        "css",
+        "design-system",
+        "design-systems",
+        "英文",
+        "入门",
+        "primer"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "Claude-Red",
+      "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "category": "eng",
+      "tags": [
+        "Python",
+        "claude-ai",
+        "claude-pt",
+        "claude-skills",
+        "英文",
+        "进阶",
+        "SnailSploit"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "loop-engineering",
+      "desc": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani",
+      "url": "https://github.com/cobusgreyling/loop-engineering",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "agentic-ai",
+        "ai-agents",
+        "ai-coding",
+        "英文",
+        "进阶",
+        "cobusgreyling"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "98.css",
+      "desc": "A design system for building faithful recreations of old UIs",
+      "url": "https://github.com/jdan/98.css",
+      "category": "eng",
+      "tags": [
+        "CSS",
+        "css",
+        "design-system",
+        "guy-fieri",
+        "英文",
+        "进阶",
+        "jdan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "base-ui",
+      "desc": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
+      "url": "https://github.com/mui/base-ui",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "accessibility",
+        "base-ui",
+        "components",
+        "英文",
+        "进阶",
+        "mui"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "ui",
+      "desc": "coss.com/ui is the official design system of Cal.com",
+      "url": "https://github.com/cosscom/ui",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "base-ui",
+        "nextjs",
+        "radix-ui",
+        "英文",
+        "进阶",
+        "cosscom"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "A-Curated-List-of-ML-System-Design-Case-Studies",
+      "desc": "This repository contains a curated collection of 300+ case studies from over 80 companies, detailing practical applications and insights into machine learning (",
+      "url": "https://github.com/Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies",
+      "category": "eng",
+      "tags": [
+        "精选书籍",
+        "英文",
+        "进阶",
+        "Engineer1999"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "semi-design",
+      "desc": "A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.Provide 3000+ Design Tokens, easy to build your design system. Make S",
+      "url": "https://github.com/DouyinFE/semi-design",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "ai-friendly",
+        "code2design",
+        "dark-mode",
+        "英文",
+        "进阶",
+        "DouyinFE"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "react-native-ui-kitten",
+      "desc": "React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android and web. TypeScript, React 19 / RN 0.81, Eva and M",
+      "url": "https://github.com/akveo/react-native-ui-kitten",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "design-system",
+        "eva-design-system",
+        "react",
+        "英文",
+        "进阶",
+        "akveo"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "bottlerocket",
+      "desc": "An operating system designed for hosting containers",
+      "url": "https://github.com/bottlerocket-os/bottlerocket",
+      "category": "eng",
+      "tags": [
+        "Rust",
+        "containers",
+        "linux",
+        "operating-system",
+        "英文",
+        "进阶",
+        "bottlerocket-os"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "carbon",
+      "desc": "A design system built by IBM",
+      "url": "https://github.com/carbon-design-system/carbon",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "design-system",
+        "hacktoberfest",
+        "javascript",
+        "英文",
+        "进阶",
+        "carbon-design-system"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "system_design",
+      "desc": "Preparation links and resources for system design questions",
+      "url": "https://github.com/shashank88/system_design",
+      "category": "eng",
+      "tags": [
+        "architecture",
+        "concurrency",
+        "engineering",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "shashank88"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "fastdfs",
+      "desc": "FastDFS is a high performance distributed file system (DFS). It's major functions include: file storing, file syncing and file accessing, and design for high ca",
+      "url": "https://github.com/happyfish100/fastdfs",
+      "category": "eng",
+      "tags": [
+        "C",
+        "distributed-file-storage",
+        "distributed-file-system",
+        "storage-servers",
+        "英文",
+        "高级",
+        "happyfish100"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "awesome-front-end-system-design",
+      "desc": "Curated front end system design resources for interviews and learning",
+      "url": "https://github.com/greatfrontend/awesome-front-end-system-design",
+      "category": "eng",
+      "tags": [
+        "front-end",
+        "front-end-system-design",
+        "javascript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "greatfrontend"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "nebular",
+      "desc": ":boom: Customizable Angular UI Library based on Eva Design System :new_moon_with_face::sparkles:Dark Mode",
+      "url": "https://github.com/akveo/nebular",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "akveo",
+        "angular",
+        "angular-cli",
+        "英文",
+        "进阶",
+        "akveo"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "low-level-design-primer",
+      "desc": "Dedicated Resources for the Low-Level System Design. Learn how to design and implement large-scale systems. Prep for the system design interview.",
+      "url": "https://github.com/prasadgujar/low-level-design-primer",
+      "category": "eng",
+      "tags": [
+        "design",
+        "design-patterns",
+        "development",
+        "精选书籍",
+        "英文",
+        "入门",
+        "prasadgujar"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "Lona",
+      "desc": "A tool for defining design systems and using them to generate cross-platform UI code, Sketch files, and other artifacts.",
+      "url": "https://github.com/Lona/Lona",
+      "category": "eng",
+      "tags": [
+        "Swift",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "Lona"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "uswds",
+      "desc": "The U.S. Web Design System helps the federal government build fast, accessible, mobile-friendly websites.",
+      "url": "https://github.com/uswds/uswds",
+      "category": "eng",
+      "tags": [
+        "JavaScript",
+        "design",
+        "design-systems",
+        "government",
+        "英文",
+        "进阶",
+        "uswds"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "reka-ui",
+      "desc": "An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue",
+      "url": "https://github.com/unovue/reka-ui",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "accessibility",
+        "accessible",
+        "component-library",
+        "英文",
+        "进阶",
+        "unovue"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "Grokking-System-Design",
+      "desc": "Systems design is the process of defining the architecture, modules, interfaces, and data for a system to satisfy specified requirements. Systems design could b",
+      "url": "https://github.com/Jeevan-kumar-Raj/Grokking-System-Design",
+      "category": "eng",
+      "tags": [
+        "Shell",
+        "精选书籍",
+        "英文",
+        "高级",
+        "Jeevan-kumar-Raj"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "venom",
+      "desc": "Venom is a high-performance system developed with JavaScript to create a bot for WhatsApp, support for creating any interaction, such as customer service, media",
+      "url": "https://github.com/venomapi/venom",
+      "category": "eng",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-bot",
+        "bot",
+        "英文",
+        "高级",
+        "venomapi"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "ant-design-landing",
+      "desc": ":mountain_bicyclist: Landing Pages of Ant Design System",
+      "url": "https://github.com/ant-design/ant-design-landing",
+      "category": "eng",
+      "tags": [
+        "JavaScript",
+        "design",
+        "editor",
+        "home-page",
+        "英文",
+        "进阶",
+        "ant-design"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "panda",
+      "desc": "Universal, Type-Safe, CSS-in-JS Framework for Design Systems",
+      "url": "https://github.com/chakra-ui/panda",
+      "category": "eng",
+      "tags": [
+        "Rust",
+        "atomic-css",
+        "compiler",
+        "css",
+        "英文",
+        "进阶",
+        "chakra-ui"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "ChinaTextbook",
+      "desc": "所有小初高、大学PDF教材。",
+      "url": "https://github.com/TapXWorld/ChinaTextbook",
+      "category": "science",
+      "tags": [
+        "精选书籍",
+        "中文",
+        "进阶",
+        "TapXWorld"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 97
+    },
+    {
+      "name": "PythonRobotics",
+      "desc": "Python sample codes and textbook for robotics algorithms.",
+      "url": "https://github.com/AtsushiSakai/PythonRobotics",
+      "category": "science",
+      "tags": [
+        "Python",
+        "algorithm",
+        "animation",
+        "autonomous-driving",
+        "英文",
+        "进阶",
+        "AtsushiSakai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "nndl",
+      "desc": "邱锡鹏《神经网络与深度学习》第二版与通识版：电子书、章节目录、学习资源与勘误。",
+      "url": "https://github.com/nndl/nndl",
+      "category": "science",
+      "tags": [
+        "attention-mechanism",
+        "chinese",
+        "deep-learning",
+        "精选书籍",
+        "中文",
+        "进阶",
+        "nndl"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 92
+    },
+    {
+      "name": "numerical-linear-algebra",
+      "desc": "Free online textbook of Jupyter notebooks for fast.ai Computational Linear Algebra course",
+      "url": "https://github.com/fastai/numerical-linear-algebra",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "algorithms",
+        "data-science",
+        "deep-learning",
+        "英文",
+        "进阶",
+        "fastai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "sioyek",
+      "desc": "Sioyek is a PDF viewer with a focus on textbooks and research papers",
+      "url": "https://github.com/ahrm/sioyek",
+      "category": "science",
+      "tags": [
+        "C",
+        "pdf",
+        "pdf-viewer",
+        "research-paper",
+        "英文",
+        "高级",
+        "ahrm"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "intelligent-systems-compendium",
+      "desc": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
+      "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
+      "category": "science",
+      "tags": [
+        "Cuda",
+        "ai-textbook",
+        "algorithms",
+        "artificial-intelligence",
+        "英文",
+        "进阶",
+        "HenryNdubuaku"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "paip-lisp",
+      "desc": "Lisp code for the textbook \"Paradigms of Artificial Intelligence Programming\"",
+      "url": "https://github.com/norvig/paip-lisp",
+      "category": "science",
+      "tags": [
+        "Common Lisp",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "norvig"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "algs4",
+      "desc": "Algorithms, 4th edition textbook code and libraries",
+      "url": "https://github.com/kevin-wayne/algs4",
+      "category": "science",
+      "tags": [
+        "Java",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "kevin-wayne"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "magic-of-css",
+      "desc": "A CSS course to turn you into a magician.",
+      "url": "https://github.com/adamschwartz/magic-of-css",
+      "category": "science",
+      "tags": [
+        "CSS",
+        "css",
+        "design",
+        "examples",
+        "英文",
+        "进阶",
+        "adamschwartz"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "openmlsys",
+      "desc": "《Machine Learning Systems: Design and Implementation》 (V2 is launching soon）",
+      "url": "https://github.com/openmlsys/openmlsys",
+      "category": "science",
+      "tags": [
+        "TeX",
+        "computer-systems",
+        "machine-learning",
+        "software-architecture",
+        "英文",
+        "进阶",
+        "openmlsys"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "all-agentic-architectures",
+      "desc": "35 production-grade agentic AI architectures (Reflexion, LATS, GraphRAG, MemGPT, Voyager, BrowserAgent, ...) — a Python library and runnable textbook with multi",
+      "url": "https://github.com/FareedKhan-dev/all-agentic-architectures",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "agentic-ai",
+        "ai-agents",
+        "langchain",
+        "英文",
+        "高级",
+        "FareedKhan-dev"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "ThinkDSP",
+      "desc": "Think DSP: Digital Signal Processing in Python, by Allen B. Downey. First-edition book (free PDF and EPUB), chapter notebooks, and the think-dsp package.",
+      "url": "https://github.com/AllenDowney/ThinkDSP",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "dsp",
+        "python",
+        "signal-processing",
+        "英文",
+        "进阶",
+        "AllenDowney"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "ThinkStats2",
+      "desc": "Text and supporting code for Think Stats, 2nd Edition",
+      "url": "https://github.com/AllenDowney/ThinkStats2",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "data-science",
+        "python",
+        "statistics",
+        "英文",
+        "进阶",
+        "AllenDowney"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "coursebook",
+      "desc": "Open Source Introductory Systems Programming Textbook for the University of Illinois",
+      "url": "https://github.com/cs341-illinois/coursebook",
+      "category": "science",
+      "tags": [
+        "TeX",
+        "awesome",
+        "c",
+        "latex",
+        "英文",
+        "入门",
+        "cs341-illinois"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "book",
+      "desc": "Computer Networks: A Systems Approach -- Textbook",
+      "url": "https://github.com/SystemsApproach/book",
+      "category": "science",
+      "tags": [
+        "Python",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "SystemsApproach"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "web-dev-golang-anti-textbook",
+      "desc": "Learn how to write webapps without a framework in Go.",
+      "url": "https://github.com/thewhitetulip/web-dev-golang-anti-textbook",
+      "category": "science",
+      "tags": [
+        "Go",
+        "book",
+        "go",
+        "golang",
+        "英文",
+        "进阶",
+        "thewhitetulip"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "py4e",
+      "desc": "Web site for www.py4e.com and source to the Python 3.0 textbook",
+      "url": "https://github.com/csev/py4e",
+      "category": "science",
+      "tags": [
+        "JavaScript",
+        "course-materials",
+        "lti",
+        "mooc",
+        "英文",
+        "进阶",
+        "csev"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "ThinkPython",
+      "desc": "Jupyter notebooks and other resources for Think Python by Allen Downey, published by O'Reilly Media.",
+      "url": "https://github.com/AllenDowney/ThinkPython",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "jupyter-book",
+        "programming",
+        "python",
+        "英文",
+        "进阶",
+        "AllenDowney"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "rlhf-book",
+      "desc": "Textbook on reinforcement learning from human feedback",
+      "url": "https://github.com/natolambert/rlhf-book",
+      "category": "science",
+      "tags": [
+        "Python",
+        "ai",
+        "alignment",
+        "rlhf",
+        "英文",
+        "进阶",
+        "natolambert"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "sicp-py-zh",
+      "desc": ":book:【译】UCB CS61a SICP Python",
+      "url": "https://github.com/wizardforcel/sicp-py-zh",
+      "category": "science",
+      "tags": [
+        "CSS",
+        "cs61a",
+        "python",
+        "sicp",
+        "中文",
+        "进阶",
+        "wizardforcel"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 86
+    },
+    {
+      "name": "book",
+      "desc": "A textbook on informal homotopy type theory",
+      "url": "https://github.com/HoTT/book",
+      "category": "science",
+      "tags": [
+        "TeX",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "HoTT"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "ThinkBayes2",
+      "desc": "Text and code for the second edition of Think Bayes, by Allen Downey.",
+      "url": "https://github.com/AllenDowney/ThinkBayes2",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "bayes",
+        "bayesian-statistics",
+        "jupyter",
+        "英文",
+        "进阶",
+        "AllenDowney"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "napkin",
+      "desc": "An Infinitely Large Napkin",
+      "url": "https://github.com/vEnhance/napkin",
+      "category": "science",
+      "tags": [
+        "TeX",
+        "latex",
+        "math",
+        "textbook",
+        "英文",
+        "进阶",
+        "vEnhance"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "AutonomousVehicleControlBeginnersGuide",
+      "desc": "Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows chapter by chapter.",
+      "url": "https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide",
+      "category": "science",
+      "tags": [
+        "Python",
+        "algorithm",
+        "autonomous-driving",
+        "autonomous-navigation",
+        "英文",
+        "入门",
+        "ShisatoYano"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "lit",
+      "desc": "Literature for the self-taught AI practitioner!",
+      "url": "https://github.com/camoverride/lit",
+      "category": "science",
+      "tags": [
+        "artificial-intelligence",
+        "books",
+        "bookshelf",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "camoverride"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "scaling-book",
+      "desc": "Home for \"How To Scale Your Model\", a short blog-style textbook about scaling LLMs on TPUs",
+      "url": "https://github.com/jax-ml/scaling-book",
+      "category": "science",
+      "tags": [
+        "SCSS",
+        "jax",
+        "llm-inference",
+        "llms",
+        "英文",
+        "进阶",
+        "jax-ml"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "pi-textbook",
+      "desc": "《动手学 Pi》：沿 15 个真实 checkpoint 从零构建 Pi-style Agent",
+      "url": "https://github.com/hahhforest/pi-textbook",
+      "category": "science",
+      "tags": [
+        "TypeScript",
+        "agent-engineering",
+        "ai-agent",
+        "chinese",
+        "中文",
+        "进阶",
+        "hahhforest"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 84
+    },
+    {
+      "name": "dlbook_exercises",
+      "desc": "Exercises for the Deep Learning textbook at www.deeplearningbook.org",
+      "url": "https://github.com/goodfeli/dlbook_exercises",
+      "category": "science",
+      "tags": [
+        "TeX",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "goodfeli"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "OpenLogic",
+      "desc": "An open-source, customizable teaching resource for intermediate and advanced logic, including several open textbooks.",
+      "url": "https://github.com/OpenLogicProject/OpenLogic",
+      "category": "science",
+      "tags": [
+        "TeX",
+        "精选书籍",
+        "英文",
+        "高级",
+        "OpenLogicProject"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "ThinkStats",
+      "desc": "Notebooks for the third edition of Think Stats",
+      "url": "https://github.com/AllenDowney/ThinkStats",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "data-science",
+        "jupyter-book",
+        "pandas",
+        "英文",
+        "进阶",
+        "AllenDowney"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "ods",
+      "desc": "Mission: To provide a high-quality open content data structures textbook that is both mathematically rigorous and provides complete implementations.",
+      "url": "https://github.com/patmorin/ods",
+      "category": "science",
+      "tags": [
+        "TeX",
+        "data-structures",
+        "textbook",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "patmorin"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "mavsim_public",
+      "desc": "Repository for the textbook: Small Unmanned Aircraft: Theory and Practice, by Randy Beard and Tim McLain",
+      "url": "https://github.com/byu-magicc/mavsim_public",
+      "category": "science",
+      "tags": [
+        "Python",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "byu-magicc"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "sicp",
+      "desc": "XML sources of SICP and SICP JS, and support for generating Interactive SICP JS, PDF, e-book and comparison editions",
+      "url": "https://github.com/source-academy/sicp",
+      "category": "science",
+      "tags": [
+        "JavaScript",
+        "hacktoberfest",
+        "javascript",
+        "javascript-adaptation",
+        "英文",
+        "进阶",
+        "source-academy"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "ims",
+      "desc": "Introduction to Modern Statistics - A college-level open-source textbook with a modern approach highlighting multivariable relationships and simulation-based in",
+      "url": "https://github.com/OpenIntroStat/ims",
+      "category": "science",
+      "tags": [
+        "JavaScript",
+        "bootstrap-confidence-intervals",
+        "inference",
+        "modern-statistics",
+        "英文",
+        "入门",
+        "OpenIntroStat"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "textbook",
+      "desc": "The CS 3110 Textbook, \"OCaml Programming: Correct + Efficient + Beautiful\"",
+      "url": "https://github.com/cs3110/textbook",
+      "category": "science",
+      "tags": [
+        "OCaml",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "cs3110"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "quantumcomputingbook",
+      "desc": "Companion site for the textbook Quantum Computing: An Applied Approach",
+      "url": "https://github.com/JackHidary/quantumcomputingbook",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "cirq",
+        "google-quantum",
+        "qiskit",
+        "英文",
+        "进阶",
+        "JackHidary"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "ModSimPy",
+      "desc": "Text and supporting code for Modeling and Simulation in Python",
+      "url": "https://github.com/AllenDowney/ModSimPy",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "jupyter-book",
+        "modeling",
+        "python",
+        "英文",
+        "进阶",
+        "AllenDowney"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "textbook",
+      "desc": "The textbook Computational and Inferential Thinking: The Foundations of Data Science",
+      "url": "https://github.com/data-8/textbook",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "data-8"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "fiziko",
+      "desc": "MetaPost library initially written to automate some elements of black and white illustrations for a physics textbook",
+      "url": "https://github.com/jemmybutton/fiziko",
+      "category": "science",
+      "tags": [
+        "MetaPost",
+        "illustration",
+        "metapost",
+        "tex",
+        "英文",
+        "进阶",
+        "jemmybutton"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "anthology-of-modern-ml",
+      "desc": "Collection of important articles to be treated as a textbook",
+      "url": "https://github.com/dmarx/anthology-of-modern-ml",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "dmarx"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "reasoning-kingdom",
+      "desc": "推理王国：关于 AI 推理机制的思想实验手册。从信息论、符号逻辑与表示学习出发，系统剖析大模型“智能”的本质。",
+      "url": "https://github.com/datawhalechina/reasoning-kingdom",
+      "category": "science",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "algorithm",
+        "deep-learning",
+        "中文",
+        "进阶",
+        "datawhalechina"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 83
+    },
+    {
+      "name": "AI-Xue",
+      "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "category": "science",
+      "tags": [
+        "Typst",
+        "ai",
+        "chinese",
+        "education",
+        "中文",
+        "进阶",
+        "aporiafox"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 83
+    },
+    {
+      "name": "ThinkComplexity2",
+      "desc": "Book and code for Think Complexity, 2nd edition",
+      "url": "https://github.com/AllenDowney/ThinkComplexity2",
+      "category": "science",
+      "tags": [
+        "Jupyter Notebook",
+        "complex-systems",
+        "complexity-science",
+        "python",
+        "英文",
+        "进阶",
+        "AllenDowney"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
+    },
+    {
+      "name": "MSS",
+      "desc": "The Marine Systems Simulator (MSS) is software that supplements the textbook \"Handbook of Marine Craft Hydrodynamics and Motion Control,\" 3rd Edition, by T. I.",
+      "url": "https://github.com/cybergalactic/MSS",
+      "category": "science",
+      "tags": [
+        "MATLAB",
+        "control-systems",
+        "gnc",
+        "guidance",
+        "英文",
+        "入门",
+        "cybergalactic"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
+    },
+    {
+      "name": "qlib",
+      "desc": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supp",
+      "url": "https://github.com/microsoft/qlib",
+      "category": "econ",
+      "tags": [
+        "Python",
+        "algorithmic-trading",
+        "auto-quant",
+        "deep-learning",
+        "英文",
+        "进阶",
+        "microsoft"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "data-engineering-zoomcamp",
+      "desc": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 🏼",
+      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "category": "econ",
+      "tags": [
+        "Jupyter Notebook",
+        "course",
+        "data-engineering",
+        "dbt",
+        "英文",
+        "进阶",
+        "DataTalksClub"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "vnpy",
+      "desc": "基于Python的开源量化交易平台开发框架",
+      "url": "https://github.com/vnpy/vnpy",
+      "category": "econ",
+      "tags": [
+        "Python",
+        "algotrading",
+        "finance",
+        "fintech",
+        "中文",
+        "进阶",
+        "vnpy"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 95
+    },
+    {
+      "name": "hyperswitch",
+      "desc": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and toke",
+      "url": "https://github.com/juspay/hyperswitch",
+      "category": "econ",
+      "tags": [
+        "Rust",
+        "adyen",
+        "beginner-friendly",
+        "featured",
+        "英文",
+        "进阶",
+        "juspay"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "project-nomad",
+      "desc": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware y",
+      "url": "https://github.com/Crosstalk-Solutions/project-nomad",
+      "category": "econ",
+      "tags": [
+        "TypeScript",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "Crosstalk-Solutions"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "500-AI-Agents-Projects",
+      "desc": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to op",
+      "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+      "category": "econ",
+      "tags": [
+        "Python",
+        "ai-agents",
+        "genai",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "ashishpatel26"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "Coursera-ML-AndrewNg-Notes",
+      "desc": "吴恩达老师的机器学习课程个人笔记",
+      "url": "https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes",
+      "category": "econ",
+      "tags": [
+        "HTML",
+        "coursera",
+        "machine-learning",
+        "精选书籍",
+        "中文",
+        "进阶",
+        "fengdu78"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 94
+    },
+    {
+      "name": "agents-course",
+      "desc": "This repository contains the Hugging Face Agents Course.",
+      "url": "https://github.com/huggingface/agents-course",
+      "category": "econ",
+      "tags": [
+        "MDX",
+        "agentic-ai",
+        "agents",
+        "course",
+        "英文",
+        "进阶",
+        "huggingface"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "FinceptTerminal",
+      "desc": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive explo",
+      "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "category": "econ",
+      "tags": [
+        "C++",
+        "agent",
+        "agents",
+        "ai-agents",
+        "英文",
+        "高级",
+        "Fincept-Corporation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "comprehensive-rust",
+      "desc": "This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.",
+      "url": "https://github.com/google/comprehensive-rust",
+      "category": "econ",
+      "tags": [
+        "Rust",
+        "android",
+        "classroom",
+        "course",
+        "英文",
+        "进阶",
+        "google"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "claude-skills",
+      "desc": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI,",
+      "url": "https://github.com/alirezarezvani/claude-skills",
+      "category": "econ",
+      "tags": [
+        "Python",
+        "agent-plugins",
+        "agent-skills",
+        "agentic-ai",
+        "英文",
+        "进阶",
+        "alirezarezvani"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "actual",
+      "desc": "A local-first personal finance app",
+      "url": "https://github.com/actualbudget/actual",
+      "category": "econ",
+      "tags": [
+        "TypeScript",
+        "budgeting",
+        "finance",
+        "money",
+        "英文",
+        "进阶",
+        "actualbudget"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "Complete-Python-3-Bootcamp",
+      "desc": "Course Files for Complete Python 3 Bootcamp Course on Udemy",
+      "url": "https://github.com/Pierian-Data/Complete-Python-3-Bootcamp",
+      "category": "econ",
+      "tags": [
+        "Jupyter Notebook",
+        "精选书籍",
+        "英文",
+        "进阶",
+        "Pierian-Data"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "yfinance",
+      "desc": "Download market data from Yahoo! Finance's API",
+      "url": "https://github.com/ranaroussi/yfinance",
+      "category": "econ",
+      "tags": [
+        "Python",
+        "financial-data",
+        "fix-yahoo-finance",
+        "market-data",
+        "英文",
+        "进阶",
+        "ranaroussi"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "CSL",
+      "desc": "[COLING 2022] CSL: A Large-scale Chinese Scientific Literature Dataset 中文科学文献数据集",
+      "url": "https://github.com/ydli-ai/CSL",
+      "category": "lit",
+      "tags": [
+        "Python",
+        "chinese-nlp",
+        "dataset",
+        "machine-learning",
+        "中文",
+        "进阶",
+        "ydli-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 82
+    },
+    {
+      "name": "nature-academic-search",
+      "desc": "Agent Skill and MCP for multi-source literature search, field-level citation verification, and Zotero/EndNote export.",
+      "url": "https://github.com/wp-a/nature-academic-search",
+      "category": "lit",
+      "tags": [
+        "Python",
+        "academic-search",
+        "agent-skills",
+        "arxiv",
+        "英文",
+        "进阶",
+        "wp-a"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 80
+    },
+    {
+      "name": "Chinese-Literature-NER-RE-Dataset",
+      "desc": "A Discourse-Level Named Entity Recognition and Relation Extraction Dataset for Chinese Literature Text",
+      "url": "https://github.com/lancopku/Chinese-Literature-NER-RE-Dataset",
+      "category": "lit",
+      "tags": [
+        "精选书籍",
+        "英文",
+        "进阶",
+        "lancopku"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 80
+    },
+    {
+      "name": "literature-downloader-skill",
+      "desc": "A Chinese Codex skill for academic literature search, lawful full-text downloading, readable reports, and student-friendly paper lists.",
+      "url": "https://github.com/Lucaswangzcx/literature-downloader-skill",
+      "category": "lit",
+      "tags": [
+        "Python",
+        "精选书籍",
+        "英文",
+        "高级",
+        "Lucaswangzcx"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 79
     }
   ],
   "categories": [
