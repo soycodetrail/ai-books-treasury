@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:39:27.094Z",
+  "updatedAt": "2026-12-13T16:01:14.072Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -15521,6 +15521,367 @@
       "bg": "",
       "tool": "英文",
       "hot": 79
+    },
+    {
+      "name": "李宏毅深度学习教程（苹果书）",
+      "desc": "李宏毅老师推荐的深度学习中文教程，从机器学习基础到 Transformer、GAN、自监督学习，配完整 PDF 与代码，社区公认入门首选。",
+      "url": "https://github.com/datawhalechina/leedl-tutorial",
+      "category": "dlml",
+      "tags": [
+        "深度学习",
+        "李宏毅",
+        "中文教程",
+        "免费PDF",
+        "中文",
+        "入门",
+        "Datawhale × 李宏毅"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 94
+    },
+    {
+      "name": "fast.ai Practical Deep Learning Course",
+      "desc": "fast.ai 官方《Deep Learning for Coders》配套课程 Notebook，自上而下从图像分类到 NLP、表格与协同过滤，边写边学的经典实战课。",
+      "url": "https://github.com/fastai/course22",
+      "category": "dlml",
+      "tags": [
+        "fastai",
+        "实战课程",
+        "Jupyter",
+        "PyTorch",
+        "英文",
+        "进阶",
+        "fast.ai (Jeremy Howard)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "基于 Transformer 的 NLP 中文实战",
+      "desc": "Datawhale 开源中文教程，用 Hugging Face Transformers 从零完成文本分类、序列标注、生成等任务，理论加可运行代码。",
+      "url": "https://github.com/datawhalechina/learn-nlp-with-transformers",
+      "category": "llm",
+      "tags": [
+        "NLP",
+        "Transformer",
+        "Hugging Face",
+        "中文实战",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 86
+    },
+    {
+      "name": "深入理解 AI Infra：量化分析与系统设计",
+      "desc": "《深入理解 AI Agent》同作者新作，从硬件约束与模型架构出发量化推导 LLM 推理与训练系统设计，含全书正文、PDF 与配套计算实验。",
+      "url": "https://github.com/bojieli/ai-infra-book",
+      "category": "llm",
+      "tags": [
+        "AI Infra",
+        "系统设计",
+        "量化分析",
+        "开源书稿",
+        "中文",
+        "高级",
+        "李博杰"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 88
+    },
+    {
+      "name": "Scientific Visualization: Python + Matplotlib",
+      "desc": "开放获取的科学可视化专著，系统讲解 Matplotlib 底层原理与高质量图表绘制，配套大量可运行示例，科研绘图必备。",
+      "url": "https://github.com/rougier/scientific-visualization-book",
+      "category": "science",
+      "tags": [
+        "科学可视化",
+        "Matplotlib",
+        "Python",
+        "开放获取",
+        "英文",
+        "进阶",
+        "Nicolas P. Rougier"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "30 Days of JavaScript",
+      "desc": "GitHub 高星 JavaScript 系统性挑战课程，30 天从变量、函数到 DOM、异步与项目实战，含练习与解答，适合零基础到进阶。",
+      "url": "https://github.com/Asabeneh/30-Days-Of-JavaScript",
+      "category": "code",
+      "tags": [
+        "JavaScript",
+        "30天挑战",
+        "入门",
+        "含练习",
+        "英文",
+        "入门",
+        "Asabeneh Yetayeh"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "labuladong 的算法笔记",
+      "desc": "以 LeetCode 题目为线索总结可复用的算法解题框架，60+ 篇原创文章讲透「为什么」，中文算法学习社区公认的经典笔记。",
+      "url": "https://github.com/labuladong/fucking-algorithm",
+      "category": "code",
+      "tags": [
+        "算法",
+        "LeetCode",
+        "中文笔记",
+        "刷题框架",
+        "中文",
+        "进阶",
+        "labuladong"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 97
+    },
+    {
+      "name": "TheAlgorithms/Java",
+      "desc": "TheAlgorithms 社区的 Java 算法与数据结构实现合集，覆盖排序、图论、动态规划、机器学习等，代码规范并附讲解链接。",
+      "url": "https://github.com/TheAlgorithms/Java",
+      "category": "code",
+      "tags": [
+        "Java",
+        "数据结构",
+        "算法",
+        "教育用途",
+        "英文",
+        "进阶",
+        "TheAlgorithms"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "Pure Bash Bible",
+      "desc": "纯 Bash 替代外部进程的经典小册子，用内建特性重写 sed/awk/cut 等常见操作，显著提升脚本性能，MIT 协议开源。",
+      "url": "https://github.com/dylanaraps/pure-bash-bible",
+      "category": "code",
+      "tags": [
+        "Bash",
+        "Shell",
+        "性能优化",
+        "MIT",
+        "英文",
+        "高级",
+        "Dylan Araps"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "Learn Vim and Vimscript the Hard Way",
+      "desc": "系统学习 Vim 与 Vimscript 的免费指南，从基础操作到自定义配置与插件开发，帮助真正掌握编辑器而非死记命令。",
+      "url": "https://github.com/iggredible/Learn-Vim",
+      "category": "code",
+      "tags": [
+        "Vim",
+        "Vimscript",
+        "编辑器",
+        "效率工具",
+        "英文",
+        "进阶",
+        "Steve Losh 等整理 (iggredible)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "Build Your Own X",
+      "desc": "GitHub 超高热「从零重写一切」教程索引，手把手用数据库、编译器、Git、操作系统、神经网络等等项目掌握编程本质。",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "category": "code",
+      "tags": [
+        "从零构建",
+        "项目实战",
+        "编译器",
+        "数据库",
+        "英文",
+        "高级",
+        "Codecrafters"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "Every Programmer Should Know",
+      "desc": "精心筛选的程序员必知技术资源合集，涵盖数据结构、安全、架构、算法与职业发展，CC-BY 开源，工程师知识地图。",
+      "url": "https://github.com/mtdvio/every-programmer-should-know",
+      "category": "cs",
+      "tags": [
+        "程序员必读",
+        "知识地图",
+        "CC-BY",
+        "精选资源",
+        "英文",
+        "进阶",
+        "David Ventimiglia 等"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 93
+    },
+    {
+      "name": "Developer Roadmap",
+      "desc": "交互式开发者学习路线图，覆盖后端、前端、DevOps、全栈、Android 等方向的学习路径与资源，全球开发者广泛使用。",
+      "url": "https://github.com/kamranahmedse/developer-roadmap",
+      "category": "cs",
+      "tags": [
+        "学习路线图",
+        "职业发展",
+        "交互式",
+        "多方向",
+        "中英",
+        "入门",
+        "Kamran Ahmed"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中英",
+      "hot": 98
+    },
+    {
+      "name": "游戏程序员读书笔记合辑",
+      "desc": "资深游戏程序员的读书笔记合辑，涵盖图形学、实时渲染、GPU 编程、设计模式与软件工程，被视为加强版技术博客。",
+      "url": "https://github.com/QianMo/Game-Programmer-Study-Notes",
+      "category": "cs",
+      "tags": [
+        "游戏开发",
+        "图形学",
+        "实时渲染",
+        "中文笔记",
+        "中文",
+        "高级",
+        "钱晓波 (QianMo)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 84
+    },
+    {
+      "name": "Kubernetes 指南",
+      "desc": "中文 Kubernetes 权威开源手册，从基础概念到集群部署、网络、存储、运维与生态工具，伴读文档在 kubernetes.feisky.xyz。",
+      "url": "https://github.com/feiskyer/kubernetes-handbook",
+      "category": "eng",
+      "tags": [
+        "Kubernetes",
+        "云原生",
+        "中文手册",
+        "运维",
+        "中文",
+        "进阶",
+        "feiskyer"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 83
+    },
+    {
+      "name": "Ansible for DevOps",
+      "desc": "《Ansible for DevOps》一书配套开源示例仓库，循序渐进演示配置管理、应用部署与基础设施自动化，运维实践经典。",
+      "url": "https://github.com/geerlingguy/ansible-for-devops",
+      "category": "eng",
+      "tags": [
+        "Ansible",
+        "DevOps",
+        "自动化运维",
+        "配套示例",
+        "英文",
+        "进阶",
+        "Jeff Geerling"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
+    },
+    {
+      "name": "NixOS 与 Flakes 从入门到实践",
+      "desc": "中文 NixOS 与 Flakes 系统教程，从声明式系统配置到可复现开发环境，CC-BY-SA 开源，中文圈少见的深度指南。",
+      "url": "https://github.com/ryan4yin/nixos-and-flakes-book",
+      "category": "eng",
+      "tags": [
+        "NixOS",
+        "Flakes",
+        "声明式配置",
+        "中文教程",
+        "中文",
+        "高级",
+        "ryan4yin"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 80
+    },
+    {
+      "name": "Open Source Society University: Mathematics",
+      "desc": "OSSU 开源数学自学路径，用全球顶尖高校免费课程串联从微积分、线性代数到抽象代数、分析的系统学习路线，MIT 协议。",
+      "url": "https://github.com/ossu/math",
+      "category": "math",
+      "tags": [
+        "数学",
+        "自学路径",
+        "公开课",
+        "MIT协议",
+        "英文",
+        "入门",
+        "OSSU"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "Awesome Systematic Trading",
+      "desc": "系统化量化交易优质资源精选，涵盖回测框架、策略、书籍、博客与教程，量化研究与程序化交易的实用导航。",
+      "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
+      "category": "econ",
+      "tags": [
+        "量化交易",
+        "回测",
+        "策略",
+        "精选资源",
+        "英文",
+        "进阶",
+        "paperswithbacktest"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
     }
   ],
   "categories": [
