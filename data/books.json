@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:01:14.072Z",
+  "updatedAt": "2026-12-14T16:01:35.158Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -15882,6 +15882,595 @@
       "bg": "",
       "tool": "英文",
       "hot": 86
+    },
+    {
+      "name": "Algorithms for Decision Making（不确定性决策算法）",
+      "desc": "斯坦福智能系统实验室出品的决策算法教材，从概率推理、马尔可夫决策过程讲到强化学习与多智能体决策，全书 PDF 由作者官网永久免费开放，Julia 实现代码开源。",
+      "url": "https://algorithmsbook.kochenderfer.com/decisionmaking",
+      "category": "agent",
+      "tags": [
+        "决策算法",
+        "不确定性",
+        "强化学习",
+        "官方免费PDF",
+        "英文",
+        "高级",
+        "Mykel J. Kochenderfer 等 (Stanford)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "Natural Language Processing with Python",
+      "desc": "NLTK 官方免费在线教材，用 Python 从分词、词性标注讲到文本分类、信息抽取与句法分析，是自然语言处理入门的经典实战书。",
+      "url": "https://www.nltk.org/book/",
+      "category": "llm",
+      "tags": [
+        "NLP",
+        "NLTK",
+        "官方教材",
+        "Python",
+        "英文",
+        "进阶",
+        "Steven Bird, Ewan Klein, Edward Loper"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "CS50's Introduction to Artificial Intelligence with Python",
+      "desc": "哈佛官方免费 AI 公开课，系统覆盖搜索、知识表示、贝叶斯网络、优化、机器学习与语言模型，配套完整讲义、视频与编程项目。",
+      "url": "https://cs50.harvard.edu/ai/",
+      "category": "llm",
+      "tags": [
+        "哈佛CS50",
+        "AI通识",
+        "免费公开课",
+        "Python",
+        "英文",
+        "入门",
+        "Harvard CS50"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "Open Machine Learning Course",
+      "desc": "girafe.ai 团队维护的开源机器学习系统课程，从线性回归、梯度下降到神经网络与工程部署，讲义与作业全部公开，MIT 协议。",
+      "url": "https://github.com/girafe-ai/ml-course",
+      "category": "dlml",
+      "tags": [
+        "机器学习",
+        "开源课程",
+        "MIT协议",
+        "工程实践",
+        "英文",
+        "进阶",
+        "girafe.ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "Machine Learning Visualized",
+      "desc": "用 Jupyter 与 NumPy 从第一性原理推导并实现经典机器学习算法，配套可视化网站，帮助补齐公式背后的数学直觉。",
+      "url": "https://github.com/gavinkhung/machine-learning-visualized",
+      "category": "dlml",
+      "tags": [
+        "可视化",
+        "NumPy",
+        "算法推导",
+        "MIT",
+        "英文",
+        "进阶",
+        "Gavin Khung"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "Start Machine Learning",
+      "desc": "持续更新的机器学习自学指南，串起数学基础、经典算法、深度学习与项目实践，路线清晰且以 MIT 协议开放。",
+      "url": "https://github.com/louisfb01/start-machine-learning",
+      "category": "dlml",
+      "tags": [
+        "学习路线",
+        "机器学习",
+        "入门",
+        "MIT",
+        "英文",
+        "入门",
+        "Louis Bouchard"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "统计学习方法（第二版）开源笔记",
+      "desc": "李航《统计学习方法》第二版的开源学习笔记与代码，逐章推导公式并附 notebook、勘误与参考文献，中文机器学习理论学习热门参考。",
+      "url": "https://github.com/SmirkCao/Lihang",
+      "category": "dlml",
+      "tags": [
+        "统计学习",
+        "读书笔记",
+        "公式推导",
+        "中文",
+        "中文",
+        "高级",
+        "SmirkCao 等社区贡献者"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 87
+    },
+    {
+      "name": "The Little Book of ML Metrics",
+      "desc": "NannyML 官方出品的免费小册子，讲清分类、回归等场景的评估指标选择、陷阱与业务解读，数据科学家的案头参考。",
+      "url": "https://github.com/NannyML/The-Little-Book-of-ML-Metrics",
+      "category": "dlml",
+      "tags": [
+        "模型评估",
+        "指标",
+        "官方免费",
+        "数据科学",
+        "英文",
+        "进阶",
+        "NannyML"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 78
+    },
+    {
+      "name": "Learn Go by Example",
+      "desc": "1000+ 精工 Go 示例、练习与测验，通过「修好一个小程序」掌握语法、并发与工程习惯，配套材料以 CC BY-NC-SA 4.0 免费开放。",
+      "url": "https://github.com/inancgumus/learngo",
+      "category": "code",
+      "tags": [
+        "Go",
+        "练习驱动",
+        "CC-BY-NC-SA",
+        "免费",
+        "英文",
+        "入门",
+        "Inanc Gumus"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 95
+    },
+    {
+      "name": "Modern C++ Programming Course",
+      "desc": "覆盖 C++03 到 C++26 的系统性开放课程，按语言特性分章讲解并配可编译示例，适合循序渐进掌握现代 C++ 全貌。",
+      "url": "https://github.com/federico-busato/Modern-CPP-Programming",
+      "category": "code",
+      "tags": [
+        "C++",
+        "现代C++",
+        "开放课程",
+        "CC-BY-SA",
+        "英文",
+        "进阶",
+        "Federico Busato"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "一起学 Node.js",
+      "desc": "从零搭建博客项目串讲 Express、MongoDB、模板引擎与工程化实践，中文 Node.js 入门教程中的长期高星经典。",
+      "url": "https://github.com/nswbmw/N-blog",
+      "category": "code",
+      "tags": [
+        "Node.js",
+        "项目实战",
+        "中文教程",
+        "免费在线",
+        "中文",
+        "进阶",
+        "nswbmw"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 89
+    },
+    {
+      "name": "The Zig Programming Language Book",
+      "desc": "Zig 语言开放技术入门书，系统讲解语法、内存管理与 comptime 元编程，网页版可免费阅读并以 CC BY 4.0 授权。",
+      "url": "https://github.com/pedropark99/zig-book",
+      "category": "code",
+      "tags": [
+        "Zig",
+        "系统编程",
+        "CC-BY",
+        "开放书",
+        "英文",
+        "进阶",
+        "Pedro Duarte Faria"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "Advanced R（第二版）",
+      "desc": "Hadley Wickham 经典著作的官方免费在线版，深入讲解 R 的数据结构、函数式编程、面向对象、环境与性能优化。",
+      "url": "https://github.com/hadley/adv-r",
+      "category": "code",
+      "tags": [
+        "R语言",
+        "高级编程",
+        "免费在线",
+        "Hadley",
+        "英文",
+        "高级",
+        "Hadley Wickham"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 87
+    },
+    {
+      "name": "Learn Python the Hard Way",
+      "desc": "以「写代码、改代码、找错误」为核心的经典 Python 入门教程，作者在官网公开完整在线版本，强调动手与调试能力。",
+      "url": "https://learnpythonthehardway.org/book/",
+      "category": "code",
+      "tags": [
+        "Python",
+        "动手实践",
+        "入门",
+        "免费在线",
+        "英文",
+        "入门",
+        "Zed A. Shaw"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "The Algorithm Archive",
+      "desc": "社区协作编写的开源算法书，用可视化与多语言实现讲清算法原理，网站全文与源码均以 MIT 协议开放。",
+      "url": "https://github.com/algorithm-archivists/algorithm-archive",
+      "category": "code",
+      "tags": [
+        "算法",
+        "可视化",
+        "多语言",
+        "MIT",
+        "英文",
+        "进阶",
+        "Algorithm Archivists"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "CS50's Introduction to Computer Science",
+      "desc": "哈佛大学招牌计算机科学导论公开课，从 C 语言、数据结构与算法讲到 Web、数据库与 AI，讲义、视频与作业全部免费。",
+      "url": "https://cs50.harvard.edu/x/",
+      "category": "cs",
+      "tags": [
+        "哈佛CS50",
+        "计算机导论",
+        "公开课",
+        "免费",
+        "英文",
+        "入门",
+        "Harvard CS50"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 99
+    },
+    {
+      "name": "CS50's Introduction to Databases with SQL",
+      "desc": "哈佛官方免费数据库与 SQL 课程，从关系模型、查询语言讲到索引、事务与性能优化，配套完整实验环境。",
+      "url": "https://cs50.harvard.edu/sql/",
+      "category": "cs",
+      "tags": [
+        "SQL",
+        "数据库",
+        "哈佛CS50",
+        "免费课程",
+        "英文",
+        "进阶",
+        "Harvard CS50"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "CS61C: Great Ideas in Computer Architecture",
+      "desc": "伯克利 CS61C 官方课程站，讲透计算机组成、C 与汇编、流水线、存储层次与并行编程，讲义和实验材料公开。",
+      "url": "https://cs61c.org/",
+      "category": "cs",
+      "tags": [
+        "计算机组成",
+        "伯克利",
+        "体系结构",
+        "公开课",
+        "英文",
+        "进阶",
+        "UC Berkeley"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "Physically Based Rendering: From Theory to Implementation",
+      "desc": "图形学经典《PBRT》官方在线全书，系统讲解光线传输、材质与渲染算法，配套完全开源的 pbrt 渲染器源码。",
+      "url": "https://pbrt.org/",
+      "category": "cs",
+      "tags": [
+        "计算机图形学",
+        "光线追踪",
+        "官方免费",
+        "开源实现",
+        "英文",
+        "高级",
+        "Matt Pharr, Greg Humphreys, Patrick Shirley"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "中国科学技术大学课程资源",
+      "desc": "中科大课程资源合集，覆盖数学、计算机、物理与工程基础课，无特别声明的资料按 CC BY-NC-SA 4.0 共享。",
+      "url": "https://github.com/USTC-Resource/USTC-Course",
+      "category": "cs",
+      "tags": [
+        "中科大",
+        "高校课程",
+        "中文",
+        "CC-BY-NC-SA",
+        "中文",
+        "入门",
+        "USTC-Resource 社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 91
+    },
+    {
+      "name": "电子科技大学课程资料",
+      "desc": "电子科技大学课程资料整理站，覆盖计算机、数学与电子信息类核心课程的讲义、习题与复习资料。",
+      "url": "https://github.com/Xovee/uestc-course",
+      "category": "cs",
+      "tags": [
+        "电子科大",
+        "课程资料",
+        "中文",
+        "名校",
+        "中文",
+        "入门",
+        "Xovee 等同学整理"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 82
+    },
+    {
+      "name": "高性能并行编程与优化",
+      "desc": "系统讲解 SIMD、多核并行、缓存友好代码与性能剖析的公开课课件，配套视频与可运行示例代码。",
+      "url": "https://github.com/parallel101/course",
+      "category": "cs",
+      "tags": [
+        "并行编程",
+        "性能优化",
+        "中文课件",
+        "公开课",
+        "中文",
+        "高级",
+        "parallel101"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 84
+    },
+    {
+      "name": "Waking-Up 计算机基础面试精讲",
+      "desc": "按「问题 + 追问 + 答案」梳理网络、操作系统、数据库与 Git 等计算机基础知识，GPL-3.0 开源且长期维护。",
+      "url": "https://github.com/wolverinn/Waking-Up",
+      "category": "cs",
+      "tags": [
+        "计算机基础",
+        "面试",
+        "问答式",
+        "GPL-3.0",
+        "中文",
+        "进阶",
+        "wolverinn"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 88
+    },
+    {
+      "name": "Low-Level Programming University",
+      "desc": "从 C 与汇编到操作系统、虚拟化与文件系统的底层编程自学路线图，附大量开源教材与项目实践入口，GPL-3.0 授权。",
+      "url": "https://github.com/gurugio/lowlevelprogramming-university",
+      "category": "cs",
+      "tags": [
+        "底层编程",
+        "学习路线",
+        "操作系统",
+        "GPL-3.0",
+        "英文",
+        "高级",
+        "gurugio"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "Writing an OS in Rust",
+      "desc": "从零构建 x86_64 操作系统的免费系列教程，逐步处理内存管理、中断、显卡输出与多任务，配套代码 Apache-2.0 开源。",
+      "url": "https://github.com/phil-opp/blog_os",
+      "category": "eng",
+      "tags": [
+        "操作系统",
+        "Rust",
+        "从零构建",
+        "Apache-2.0",
+        "英文",
+        "高级",
+        "Philipp Oppermann"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "Raspberry Pi OS Tutorials in Rust",
+      "desc": "用 Rust 为树莓派编写嵌入式操作系统的完整教程系列，从裸机启动到驱动、内存管理与多核调度，代码全部开源。",
+      "url": "https://github.com/rust-embedded/rust-raspberrypi-os-tutorials",
+      "category": "eng",
+      "tags": [
+        "嵌入式",
+        "Rust",
+        "操作系统",
+        "Apache-2.0",
+        "英文",
+        "高级",
+        "rust-embedded"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "Raspberry Pi OS 内核开发教程",
+      "desc": "以树莓派为平台学习 Linux 内核开发的开源教程，从引导启动、异常等级到进程调度逐章剖析，MIT 协议。",
+      "url": "https://github.com/s-matyukevich/raspberry-pi-os",
+      "category": "eng",
+      "tags": [
+        "Linux内核",
+        "树莓派",
+        "系统编程",
+        "MIT",
+        "英文",
+        "高级",
+        "Sergey Matyukevich"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "Flink 中文社区公开课",
+      "desc": "Flink 中文社区公开课，覆盖流批一体、状态管理、窗口、CEP 与实时数仓实战，视频课件开放学习。",
+      "url": "https://github.com/flink-china/flink-training-course",
+      "category": "eng",
+      "tags": [
+        "Flink",
+        "实时计算",
+        "中文课程",
+        "社区公开课",
+        "中文",
+        "进阶",
+        "Flink 中文社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 83
+    },
+    {
+      "name": "C/C++ 技术面试基础知识总结",
+      "desc": "长期维护的 C/C++ 面试知识精讲合集，覆盖语言、数据结构、算法、系统、网络与链接装载，官网可免费在线阅读。",
+      "url": "https://github.com/huihut/interview",
+      "category": "eng",
+      "tags": [
+        "C++",
+        "面试",
+        "系统基础",
+        "免费在线",
+        "中文",
+        "进阶",
+        "huihut"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 93
+    },
+    {
+      "name": "Computer Age Statistical Inference",
+      "desc": "统计学家 Efron 与 Hastie 合著的现代统计学巨著，作者官网永久免费提供全书 PDF，贯通经典统计推断与当代数据科学。",
+      "url": "https://hastie.su.domains/CASI/",
+      "category": "math",
+      "tags": [
+        "统计学",
+        "数据科学",
+        "官方免费PDF",
+        "斯坦福",
+        "英文",
+        "高级",
+        "Bradley Efron, Trevor Hastie (Stanford)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 91
+    },
+    {
+      "name": "High-Dimensional Probability",
+      "desc": "高维概率权威教材，覆盖集中不等式、随机矩阵、经验过程与统计学习理论，作者明确承诺 PDF 永久免费下载。",
+      "url": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf",
+      "category": "math",
+      "tags": [
+        "高维概率",
+        "随机矩阵",
+        "数据科学",
+        "作者免费",
+        "英文",
+        "高级",
+        "Roman Vershynin (UC Irvine)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
     }
   ],
   "categories": [
