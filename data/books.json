@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:01:35.158Z",
+  "updatedAt": "2026-12-18T04:02:37.809Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -16471,6 +16471,1127 @@
       "bg": "",
       "tool": "英文",
       "hot": 90
+    },
+    {
+      "name": "LLM Cookbook（吴恩达大模型课程中文版）",
+      "desc": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版，覆盖提示工程、RAG、Agent 与微调，Datawhale 开源免费。",
+      "url": "https://github.com/datawhalechina/llm-cookbook",
+      "category": "llm",
+      "tags": [
+        "LLM",
+        "吴恩达",
+        "中文教程",
+        "免费开源",
+        "中文",
+        "入门",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 95
+    },
+    {
+      "name": "All in RAG：RAG 技术全栈指南",
+      "desc": "大模型应用开发实战系列，系统讲解 RAG 检索增强生成的向量库、召回、重排与评估全流程，官网免费在线阅读。",
+      "url": "https://github.com/datawhalechina/all-in-rag",
+      "category": "llm",
+      "tags": [
+        "RAG",
+        "大模型应用",
+        "检索增强",
+        "中文教程",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 92
+    },
+    {
+      "name": "大模型基础：一文了解大模型基础知识",
+      "desc": "Datawhale 大模型基础科普教程，从 Transformer 到预训练、微调与应用生态，适合零基础系统入门，免费在线阅读。",
+      "url": "https://github.com/datawhalechina/so-large-lm",
+      "category": "llm",
+      "tags": [
+        "大模型",
+        "基础入门",
+        "中文教程",
+        "免费开源",
+        "中文",
+        "入门",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 88
+    },
+    {
+      "name": "从零构建大语言模型（中文版）",
+      "desc": "仅需 Python 基础，从零实现 GLM4、Llama3、RWKV6 等大模型，深入理解 LLM 架构与训练原理，中文开源免费。",
+      "url": "https://github.com/datawhalechina/llms-from-scratch-cn",
+      "category": "llm",
+      "tags": [
+        "大模型",
+        "从零实现",
+        "中文教程",
+        "实战",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 90
+    },
+    {
+      "name": "DIY LLM：从零动手构建大模型",
+      "desc": "覆盖预训练数据、Tokenizer、Transformer、MoE、分布式训练与 Scaling Laws 的进阶实战教程，Datawhale 开源。",
+      "url": "https://github.com/datawhalechina/diy-llm",
+      "category": "llm",
+      "tags": [
+        "大模型",
+        "预训练",
+        "MoE",
+        "分布式训练",
+        "中文",
+        "高级",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 85
+    },
+    {
+      "name": "AI Agent 学习路线与资料库",
+      "desc": "Datawhale 整理的 AI Agent 学习路线与权威资料库，涵盖概念、框架、实战与前沿论文，MIT 协议开放。",
+      "url": "https://github.com/datawhalechina/Agent-Learning-Hub",
+      "category": "agent",
+      "tags": [
+        "AI Agent",
+        "学习路线",
+        "中文教程",
+        "MIT",
+        "中文",
+        "入门",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 89
+    },
+    {
+      "name": "从零开始设计智能体",
+      "desc": "Datawhale 智能体设计入门到实战教程，讲解 Agent 的规划、记忆、工具调用与多智能体协作，免费在线阅读。",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "category": "agent",
+      "tags": [
+        "AI Agent",
+        "智能体设计",
+        "中文教程",
+        "实战",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 82
+    },
+    {
+      "name": "基于 MetaGPT 的多智能体入门教程",
+      "desc": "基于 MetaGPT 快速理解 Agent 与多智能体协作机制的手把手教程，Datawhale 社区开源免费。",
+      "url": "https://github.com/datawhalechina/hugging-multi-agent",
+      "category": "agent",
+      "tags": [
+        "多智能体",
+        "MetaGPT",
+        "中文教程",
+        "免费开源",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 80
+    },
+    {
+      "name": "Agentic AI 课程中文整理",
+      "desc": "围绕 DeepLearning.AI 的 Agentic AI 系列课程打造的中文翻译与知识整理教程，含知识点梳理与代码解读，Apache-2.0。",
+      "url": "https://github.com/datawhalechina/agentic-ai",
+      "category": "agent",
+      "tags": [
+        "Agentic AI",
+        "吴恩达",
+        "中文教程",
+        "Apache-2.0",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 84
+    },
+    {
+      "name": "Anthropic Agent Skills 课程中文版",
+      "desc": "围绕吴恩达与 Anthropic 合作的 agent-skills 系列课程，提供中文翻译、知识整理与示例代码解读，免费学习。",
+      "url": "https://github.com/datawhalechina/agent-skills-with-anthropic",
+      "category": "agent",
+      "tags": [
+        "Agent Skills",
+        "Anthropic",
+        "中文教程",
+        "免费开源",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 84
+    },
+    {
+      "name": "从零领养你的第一只龙虾",
+      "desc": "从零开始构建自己的 AI 龙虾助手的趣味实战教程，循序渐进掌握 Agent 搭建全流程，Datawhale 开源免费。",
+      "url": "https://github.com/datawhalechina/hello-claw",
+      "category": "agent",
+      "tags": [
+        "AI Agent",
+        "实战入门",
+        "中文教程",
+        "开源",
+        "中文",
+        "入门",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 80
+    },
+    {
+      "name": "从零构建具身智能机器人",
+      "desc": "仅需 Python 基础，从零构建 VLA、OpenVLA、SmolVLA、Pi0 等具身智能系统，Datawhale 开源课程体系。",
+      "url": "https://github.com/datawhalechina/every-embodied",
+      "category": "agent",
+      "tags": [
+        "具身智能",
+        "机器人",
+        "VLA",
+        "中文教程",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 86
+    },
+    {
+      "name": "Vibe Coding 系统教程（AI for All）",
+      "desc": "首个系统化 Vibe Coding 中文教程，从零到全栈，用 AI 原生方式完成真实项目，Datawhale 开源免费。",
+      "url": "https://github.com/datawhalechina/vibe-vibe",
+      "category": "code",
+      "tags": [
+        "Vibe Coding",
+        "AI 编程",
+        "全栈",
+        "中文教程",
+        "中文",
+        "入门",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 88
+    },
+    {
+      "name": "代码随想录（LeetCode 刷题攻略）",
+      "desc": "60 万字 LeetCode 刷题攻略，200 道经典题目图解、50 余张思维导图，支持 C++/Java/Python/Go，免费公开。",
+      "url": "https://github.com/youngyangyang04/leetcode-master",
+      "category": "code",
+      "tags": [
+        "LeetCode",
+        "算法",
+        "刷题攻略",
+        "中文经典",
+        "中文",
+        "进阶",
+        "youngyangyang04"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 97
+    },
+    {
+      "name": "LeetCode 题解（我的刷题之路）",
+      "desc": "高星 LeetCode 题解合集，按专题梳理算法思路与模板代码，中文详解，社区公认刷题经典，免费阅读。",
+      "url": "https://github.com/azl397985856/leetcode",
+      "category": "code",
+      "tags": [
+        "LeetCode",
+        "算法",
+        "题解",
+        "中文经典",
+        "中文",
+        "进阶",
+        "azl397985856"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 93
+    },
+    {
+      "name": "设计模式：超简明解读",
+      "desc": "用最简洁语言与图示讲透 23 种设计模式的经典教程，包含中文等多语言版本，全站免费开放。",
+      "url": "https://github.com/nilbuild/design-patterns-for-humans",
+      "category": "code",
+      "tags": [
+        "设计模式",
+        "软件工程",
+        "多语言",
+        "免费",
+        "英文",
+        "入门",
+        "nilbuild"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "LeetCode Go 题解（100% 测试覆盖）",
+      "desc": "用 Go 语言实现全部 LeetCode 题解，100% 测试覆盖，附复杂度分析与优化思路，MIT 协议开源。",
+      "url": "https://github.com/halfrost/LeetCode-Go",
+      "category": "code",
+      "tags": [
+        "Go",
+        "LeetCode",
+        "算法",
+        "MIT",
+        "中文",
+        "进阶",
+        "halfrost"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 90
+    },
+    {
+      "name": "交互式编程挑战（120+）",
+      "desc": "120 多个基于 Jupyter Notebook 的交互式算法与数据结构编程挑战，边写边学，配套完整参考答案。",
+      "url": "https://github.com/donnemartin/interactive-coding-challenges",
+      "category": "code",
+      "tags": [
+        "Python",
+        "算法",
+        "交互练习",
+        "面试",
+        "英文",
+        "进阶",
+        "donnemartin"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 89
+    },
+    {
+      "name": "Java Core Sprout（Java 核心精讲）",
+      "desc": "Java 核心知识精讲，覆盖基础、并发、算法与 JVM，中文系统整理，MIT 协议开源免费。",
+      "url": "https://github.com/crossoverJie/JCSprout",
+      "category": "code",
+      "tags": [
+        "Java",
+        "并发编程",
+        "JVM",
+        "MIT",
+        "中文",
+        "进阶",
+        "crossoverJie"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 87
+    },
+    {
+      "name": "The Ultimate Go Study Guide",
+      "desc": "系统化的 Go 语言学习指南，从语法基础到并发、测试与工程实践，配套笔记与示例，Apache-2.0 开源。",
+      "url": "https://github.com/hoanhan101/ultimate-go",
+      "category": "code",
+      "tags": [
+        "Go",
+        "系统编程",
+        "并发",
+        "Apache-2.0",
+        "英文",
+        "进阶",
+        "hoanhan101"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "Algorithm Patterns（算法刷题模式）",
+      "desc": "中文算法刷题模式总结，把高频题型归纳为可复用解题模板，适合系统准备技术面试，MIT 协议。",
+      "url": "https://github.com/greyireland/algorithm-pattern",
+      "category": "code",
+      "tags": [
+        "算法",
+        "刷题模板",
+        "面试",
+        "MIT",
+        "中文",
+        "进阶",
+        "greyireland"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 85
+    },
+    {
+      "name": "Joyful Pandas（pandas 中文教程）",
+      "desc": "Datawhale 出品的 pandas 中文教程，从基础数据结构到数据清洗、聚合与可视化，在线免费阅读。",
+      "url": "https://github.com/datawhalechina/joyful-pandas",
+      "category": "code",
+      "tags": [
+        "pandas",
+        "数据处理",
+        "Python",
+        "中文教程",
+        "中文",
+        "入门",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 86
+    },
+    {
+      "name": "Made With ML（生产级机器学习课程）",
+      "desc": "生产级机器学习应用开发系统课程，覆盖数据、建模、部署、迭代与 MLOps 全流程，配套代码与课件全部开源。",
+      "url": "https://github.com/GokuMohandas/Made-With-ML",
+      "category": "dlml",
+      "tags": [
+        "机器学习",
+        "MLOps",
+        "实战课程",
+        "MIT",
+        "英文",
+        "进阶",
+        "Goku Mohandas"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 94
+    },
+    {
+      "name": "100 Days of ML Code",
+      "desc": "经典的 100 天机器学习实战计划，每天一个可运行项目，涵盖回归、分类、聚类与深度学习，代码全部开源。",
+      "url": "https://github.com/Avik-Jain/100-Days-Of-ML-Code",
+      "category": "dlml",
+      "tags": [
+        "机器学习",
+        "100天计划",
+        "实战",
+        "MIT",
+        "英文",
+        "入门",
+        "Avik Jain"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "TensorFlow Examples（入门到进阶示例）",
+      "desc": "TensorFlow 入门到进阶示例教程合集，覆盖神经网络、CNN、RNN、GAN 与强化学习，支持 TF1/TF2，免费开源。",
+      "url": "https://github.com/aymericdamien/TensorFlow-Examples",
+      "category": "dlml",
+      "tags": [
+        "TensorFlow",
+        "深度学习",
+        "示例代码",
+        "免费",
+        "英文",
+        "入门",
+        "aymericdamien"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "动手学 PyTorch",
+      "desc": "Datawhale PyTorch 入门教程，从张量、自动求导到模型训练与部署，在线免费阅读，适合中文学习者。",
+      "url": "https://github.com/datawhalechina/thorough-pytorch",
+      "category": "dlml",
+      "tags": [
+        "PyTorch",
+        "深度学习",
+        "中文教程",
+        "免费开源",
+        "中文",
+        "入门",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 88
+    },
+    {
+      "name": "统计学习方法习题解答",
+      "desc": "李航《统计学习方法》教材的习题解答与推导详解，Datawhale 社区维护，在线免费阅读，机器学习理论必备。",
+      "url": "https://github.com/datawhalechina/statistical-learning-method-solutions-manual",
+      "category": "dlml",
+      "tags": [
+        "统计学习",
+        "习题解答",
+        "机器学习",
+        "中文教程",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 86
+    },
+    {
+      "name": "机器学习理论导引（宝箱书）补充",
+      "desc": "《机器学习理论导引》的证明、案例、概念补充与参考文献讲解，深入机器学习理论基础，Datawhale 开源。",
+      "url": "https://github.com/datawhalechina/key-book",
+      "category": "dlml",
+      "tags": [
+        "机器学习理论",
+        "证明推导",
+        "中文教程",
+        "开源",
+        "中文",
+        "高级",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 82
+    },
+    {
+      "name": "推荐系统入门教程",
+      "desc": "Datawhale 推荐系统入门实战课程，覆盖协同过滤、矩阵分解、深度推荐模型与召回排序，免费在线阅读。",
+      "url": "https://github.com/datawhalechina/fun-rec",
+      "category": "dlml",
+      "tags": [
+        "推荐系统",
+        "协同过滤",
+        "深度学习",
+        "Apache-2.0",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 85
+    },
+    {
+      "name": "全栈增长工程师指南",
+      "desc": "Phodal 编写的《增长工程：权威指南》，覆盖全栈开发、部署、架构与工程实践，中文电子书免费阅读。",
+      "url": "https://github.com/phodal/growth-ebook",
+      "category": "eng",
+      "tags": [
+        "全栈开发",
+        "工程实践",
+        "架构",
+        "中文电子书",
+        "中文",
+        "进阶",
+        "Phodal Huang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 84
+    },
+    {
+      "name": "动手学 Ollama（本地大模型部署）",
+      "desc": "Datawhale 大模型本地部署实战教程，用 CPU 玩转 Ollama 部署与推理，在线免费阅读。",
+      "url": "https://github.com/datawhalechina/handy-ollama",
+      "category": "eng",
+      "tags": [
+        "Ollama",
+        "本地部署",
+        "大模型",
+        "中文教程",
+        "中文",
+        "入门",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 84
+    },
+    {
+      "name": "Open Source CS Curriculum（开源计算机课程）",
+      "desc": "配套视频讲解的开源计算机科学自学课程，覆盖 CS 核心知识体系，适合系统性入门，课程资源免费。",
+      "url": "https://github.com/ForrestKnight/open-source-cs",
+      "category": "cs",
+      "tags": [
+        "计算机科学",
+        "公开课",
+        "视频课程",
+        "MIT",
+        "英文",
+        "入门",
+        "Forrest Knight"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "数学建模教程与竞赛资料合集",
+      "desc": "系统整理研究生与本科数学建模教程、竞赛优秀论文、算法讲解与 MATLAB 代码，中文开源免费。",
+      "url": "https://github.com/zhanwen/MathModel",
+      "category": "math",
+      "tags": [
+        "数学建模",
+        "竞赛",
+        "MATLAB",
+        "中文资料",
+        "中文",
+        "进阶",
+        "zhanwen"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 84
+    },
+    {
+      "name": "Whale Quant（量化开源课程）",
+      "desc": "Datawhale 量化金融开源课程，从量化基础到 Python 量化开发实战，帮助快速掌握量化投资知识。",
+      "url": "https://github.com/datawhalechina/whale-quant",
+      "category": "econ",
+      "tags": [
+        "量化金融",
+        "Python",
+        "投资",
+        "中文课程",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 82
+    },
+    {
+      "name": "JavaScript 算法与数据结构",
+      "desc": "GitHub 高星 JavaScript 算法与数据结构实现教程，配有原理讲解与延伸阅读链接，适合系统学习算法。",
+      "url": "https://github.com/trekhleb/javascript-algorithms",
+      "category": "code",
+      "tags": [
+        "算法",
+        "数据结构",
+        "JavaScript",
+        "开源教程",
+        "英文",
+        "进阶",
+        "Trevor Khlebnikov"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 96
+    },
+    {
+      "name": "The Algorithms - JavaScript",
+      "desc": "TheAlgorithms 组织的 JavaScript 算法与数据结构实现合集，遵循最佳实践，适合初学者参考学习。",
+      "url": "https://github.com/TheAlgorithms/JavaScript",
+      "category": "code",
+      "tags": [
+        "算法",
+        "数据结构",
+        "JavaScript",
+        "开源",
+        "英文",
+        "入门",
+        "TheAlgorithms 社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "Swift Algorithm Club",
+      "desc": "用 Swift 讲解算法与数据结构的开源教程，配有原理说明与示例代码，是 iOS 开发者学习算法的经典读物。",
+      "url": "https://github.com/kodecocodes/swift-algorithm-club",
+      "category": "code",
+      "tags": [
+        "算法",
+        "数据结构",
+        "Swift",
+        "教程",
+        "英文",
+        "进阶",
+        "Kodeco"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "Algorithms（Python 简明实现）",
+      "desc": "Python 实现的极简算法与数据结构示例集，涵盖排序、图、动态规划等主题，便于快速查阅与动手实践。",
+      "url": "https://github.com/keon/algorithms",
+      "category": "code",
+      "tags": [
+        "算法",
+        "Python",
+        "数据结构",
+        "代码示例",
+        "英文",
+        "入门",
+        "Keon Kim"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 85
+    },
+    {
+      "name": "DSA Bootcamp（Java）",
+      "desc": "配套免费 YouTube 课程的 Java 数据结构与算法训练营笔记与作业，适合系统准备技术面试。",
+      "url": "https://github.com/kunal-kushwaha/DSA-Bootcamp-Java",
+      "category": "code",
+      "tags": [
+        "数据结构",
+        "算法",
+        "Java",
+        "面试",
+        "英文",
+        "进阶",
+        "Kunal Kushwaha"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "技术面试指南（初学者）",
+      "desc": "面向初学者的技术面试指南，涵盖编程、网络、操作系统等常见考点，是社区高星的面试复习资料。",
+      "url": "https://github.com/jbee37142/Interview_Question_for_Beginner",
+      "category": "code",
+      "tags": [
+        "面试",
+        "编程",
+        "CS 基础",
+        "开源",
+        "英文",
+        "入门",
+        "jbee37142"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "Algorithms and Data Structures",
+      "desc": "算法与数据结构实现合集，覆盖图论、动态规划、计算几何等主题，配有清晰讲解与多语言代码。",
+      "url": "https://github.com/williamfiset/algorithms",
+      "category": "code",
+      "tags": [
+        "算法",
+        "数据结构",
+        "图论",
+        "开源",
+        "英文",
+        "进阶",
+        "William Fiset"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 83
+    },
+    {
+      "name": "The Algorithms - Go",
+      "desc": "TheAlgorithms 组织的 Go 语言算法与数据结构实现合集，遵循最佳实践，适合 Go 开发者学习参考。",
+      "url": "https://github.com/TheAlgorithms/Go",
+      "category": "code",
+      "tags": [
+        "算法",
+        "Go",
+        "数据结构",
+        "开源",
+        "英文",
+        "入门",
+        "TheAlgorithms 社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
+    },
+    {
+      "name": "前端面试知识图谱",
+      "desc": "中文开源面试知识图谱，覆盖 JavaScript、网络、浏览器、算法与工程实践，是前端求职的经典复习资料。",
+      "url": "https://github.com/InterviewMap/CS-Interview-Knowledge-Map",
+      "category": "cs",
+      "tags": [
+        "面试",
+        "前端",
+        "CS 基础",
+        "中文资料",
+        "中文",
+        "进阶",
+        "InterviewMap"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 82
+    },
+    {
+      "name": "cp-algorithms 算法百科",
+      "desc": "知名算法百科的开源版本，系统讲解算法与数据结构原理并提供 C++ 实现，是竞赛编程与算法学习的经典参考。",
+      "url": "https://github.com/cp-algorithms/cp-algorithms",
+      "category": "cs",
+      "tags": [
+        "算法",
+        "竞赛编程",
+        "C++",
+        "开源教材",
+        "英文",
+        "高级",
+        "cp-algorithms 社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 80
+    },
+    {
+      "name": "Train LLM From Scratch",
+      "desc": "从下载数据到生成文本，完整演示从零训练大语言模型的开源教程，覆盖数据准备到文本生成全流程。",
+      "url": "https://github.com/FareedKhan-dev/train-llm-from-scratch",
+      "category": "llm",
+      "tags": [
+        "大模型",
+        "LLM 训练",
+        "PyTorch",
+        "开源教程",
+        "英文",
+        "高级",
+        "Fareed Khan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 80
+    },
+    {
+      "name": "Transformers 实操教程合集",
+      "desc": "Hugging Face Transformers 模型的实操教程合集，涵盖 NLP、视觉与多模态任务的微调示例。",
+      "url": "https://github.com/NielsRogge/Transformers-Tutorials",
+      "category": "llm",
+      "tags": [
+        "Transformers",
+        "Hugging Face",
+        "NLP",
+        "教程",
+        "英文",
+        "进阶",
+        "Niels Rogge"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 78
+    },
+    {
+      "name": "Build a Reasoning Model From Scratch",
+      "desc": "从零一步步用 PyTorch 构建推理型大语言模型的开源教程，聚焦推理能力与训练方法。",
+      "url": "https://github.com/rasbt/reasoning-from-scratch",
+      "category": "llm",
+      "tags": [
+        "大模型",
+        "推理模型",
+        "PyTorch",
+        "开源教程",
+        "英文",
+        "高级",
+        "Sebastian Raschka"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
+    },
+    {
+      "name": "PyTorch 官方教程",
+      "desc": "PyTorch 官方入门与进阶教程仓库，覆盖张量、神经网络、部署与分布式训练等核心主题。",
+      "url": "https://github.com/pytorch/tutorials",
+      "category": "dlml",
+      "tags": [
+        "PyTorch",
+        "深度学习",
+        "官方教程",
+        "开源",
+        "英文",
+        "进阶",
+        "PyTorch 官方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 78
+    },
+    {
+      "name": "莫烦 PyTorch 教程",
+      "desc": "莫烦 Python 出品的 PyTorch 中文入门教学代码，用简洁示例快速掌握神经网络搭建与训练。",
+      "url": "https://github.com/MorvanZhou/PyTorch-Tutorial",
+      "category": "dlml",
+      "tags": [
+        "PyTorch",
+        "深度学习",
+        "中文教程",
+        "入门",
+        "中文",
+        "入门",
+        "Morvan Zhou"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 76
+    },
+    {
+      "name": "PyTorch 模型训练实用教程",
+      "desc": "开源的 PyTorch 模型训练实用教程及配套代码，涵盖网络搭建、训练技巧与推理部署。",
+      "url": "https://github.com/TingsongYu/PyTorch_Tutorial",
+      "category": "dlml",
+      "tags": [
+        "PyTorch",
+        "模型训练",
+        "中文教程",
+        "开源",
+        "中文",
+        "进阶",
+        "余霆崧"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 75
+    },
+    {
+      "name": "Practical Reinforcement Learning",
+      "desc": "Yandex 数据科学学校的实战强化学习课程，以 Unlicense 开源，涵盖策略梯度、Q 学习与深度 RL。",
+      "url": "https://github.com/yandexdataschool/Practical_RL",
+      "category": "dlml",
+      "tags": [
+        "强化学习",
+        "课程",
+        "Python",
+        "开源",
+        "英文",
+        "高级",
+        "Yandex Data School"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
+    },
+    {
+      "name": "PyTorch Seq2Seq 教程",
+      "desc": "用 PyTorch 从零实现序列到序列模型的渐进式教程，涵盖注意力机制与机器翻译实战。",
+      "url": "https://github.com/bentrevett/pytorch-seq2seq",
+      "category": "dlml",
+      "tags": [
+        "Seq2Seq",
+        "PyTorch",
+        "NLP",
+        "教程",
+        "英文",
+        "进阶",
+        "Benjamin Trevett"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 70
+    },
+    {
+      "name": "Machine Learning with PyTorch and Scikit-Learn",
+      "desc": "经典机器学习教材配套代码仓库，系统覆盖从数据预处理到深度学习与模型部署的完整流程。",
+      "url": "https://github.com/rasbt/machine-learning-book",
+      "category": "dlml",
+      "tags": [
+        "机器学习",
+        "PyTorch",
+        "Scikit-Learn",
+        "教材配套",
+        "英文",
+        "进阶",
+        "Sebastian Raschka"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 70
+    },
+    {
+      "name": "Hugging Face 深度强化学习课程",
+      "desc": "Hugging Face 官方免费深度强化学习课程代码仓库，配套在线课程，从基础到实战掌握 RL。",
+      "url": "https://github.com/huggingface/deep-rl-class",
+      "category": "dlml",
+      "tags": [
+        "强化学习",
+        "Hugging Face",
+        "官方课程",
+        "开源",
+        "英文",
+        "进阶",
+        "Hugging Face"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 68
+    },
+    {
+      "name": "Probabilistic ML 配套代码",
+      "desc": "Kevin Murphy 概率机器学习教材的 Python 配套代码，覆盖概率建模、推断与机器学习核心算法。",
+      "url": "https://github.com/probml/pyprobml",
+      "category": "math",
+      "tags": [
+        "概率机器学习",
+        "Python",
+        "教材配套",
+        "开源",
+        "英文",
+        "高级",
+        "Kevin P. Murphy"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 74
+    },
+    {
+      "name": "Probabilistic Machine Learning 教材",
+      "desc": "Kevin Murphy 概率机器学习系列教材的开源仓库，系统阐述概率建模、贝叶斯推断与机器学习理论。",
+      "url": "https://github.com/probml/pml-book",
+      "category": "math",
+      "tags": [
+        "概率论",
+        "机器学习",
+        "教材",
+        "开源",
+        "英文",
+        "高级",
+        "Kevin P. Murphy"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
+    },
+    {
+      "name": "The Little Book of Linear Algebra",
+      "desc": "线性代数的简明入门开源书，以几何直观与手把手示例讲清向量与矩阵背后的结构，提供 PDF 与 EPUB 下载。",
+      "url": "https://github.com/little-book-of/linear-algebra",
+      "category": "math",
+      "tags": [
+        "线性代数",
+        "数学",
+        "入门",
+        "开源书",
+        "英文",
+        "入门",
+        "Little Book of 社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 62
+    },
+    {
+      "name": "Designing ML Systems",
+      "desc": "Chip Huyen 机器学习系统设计著作全文开源，讲解如何构建可靠、可扩展、可维护的 ML 系统。",
+      "url": "https://github.com/chiphuyen/dmls-book",
+      "category": "eng",
+      "tags": [
+        "机器学习系统",
+        "工程实践",
+        "架构",
+        "开源书",
+        "英文",
+        "高级",
+        "Chip Huyen"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 70
+    },
+    {
+      "name": "Build Yourself a Linux",
+      "desc": "从零构建迷你 Linux 操作系统的开源实战教程，适合深入理解内核、引导与系统底层原理。",
+      "url": "https://github.com/MichielDerhaeg/build-linux",
+      "category": "eng",
+      "tags": [
+        "操作系统",
+        "Linux",
+        "系统编程",
+        "开源教程",
+        "英文",
+        "高级",
+        "Michiel Derhaeg"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 66
     }
   ],
   "categories": [
