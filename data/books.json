@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:02:37.809Z",
+  "updatedAt": "2026-12-19T04:03:04.020Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -17591,6 +17591,310 @@
       "icon": "",
       "bg": "",
       "tool": "英文",
+      "hot": 66
+    },
+    {
+      "name": "MCP for Beginners",
+      "desc": "微软官方开源课程，通过 .NET/Java/TypeScript/Python/Rust 多语言实战讲解模型上下文协议（MCP），覆盖会话搭建到服务编排。",
+      "url": "https://github.com/microsoft/mcp-for-beginners",
+      "category": "agent",
+      "tags": [
+        "MCP",
+        "AI Agent",
+        "官方课程",
+        "开源",
+        "英文",
+        "进阶",
+        "Microsoft"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 80
+    },
+    {
+      "name": "Prompt Engineering Guide",
+      "desc": "全球知名的提示工程开放指南，系统覆盖提示技巧、上下文工程、RAG 与 AI Agent，附论文、课程与配套 Notebook。",
+      "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+      "category": "llm",
+      "tags": [
+        "提示工程",
+        "RAG",
+        "AI Agent",
+        "开源指南",
+        "英文",
+        "进阶",
+        "DAIR.AI"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 90
+    },
+    {
+      "name": "Recommenders 推荐系统最佳实践",
+      "desc": "微软开源的推荐系统权威实践库，含教程、Notebook 与基准示例，覆盖召回、排序、评估与生产化全流程。",
+      "url": "https://github.com/recommenders-team/recommenders",
+      "category": "dlml",
+      "tags": [
+        "推荐系统",
+        "机器学习",
+        "微软",
+        "实战",
+        "英文",
+        "高级",
+        "Microsoft"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 74
+    },
+    {
+      "name": "Machine Learning Interviews",
+      "desc": "来自 FAANG、Snapchat、LinkedIn 的机器学习面试真题与解析，涵盖 ML 理论、编程与系统设计，附作者实战求职经验。",
+      "url": "https://github.com/khangich/machine-learning-interview",
+      "category": "dlml",
+      "tags": [
+        "机器学习",
+        "面试",
+        "系统设计",
+        "开源笔记",
+        "英文",
+        "高级",
+        "Khang Ich"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 70
+    },
+    {
+      "name": "TensorFlow Tutorials",
+      "desc": "配有视频讲解的 TensorFlow 经典教程集，从神经网络基础到卷积网络、循环网络与强化学习，以可运行 Notebook 循序渐进。",
+      "url": "https://github.com/Hvass-Labs/TensorFlow-Tutorials",
+      "category": "dlml",
+      "tags": [
+        "TensorFlow",
+        "深度学习",
+        "视频教程",
+        "Notebook",
+        "英文",
+        "进阶",
+        "Hvass Laboratories"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 68
+    },
+    {
+      "name": "Tech Interview Handbook",
+      "desc": "面向忙碌工程师的编程面试备战手册，涵盖算法、行为面试与求职全流程，是社区公认的面试冲刺经典。",
+      "url": "https://github.com/yangshun/tech-interview-handbook",
+      "category": "code",
+      "tags": [
+        "编程面试",
+        "算法",
+        "求职",
+        "开源书",
+        "英文",
+        "进阶",
+        "Yangshun Tay"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "Rust Training",
+      "desc": "微软官方 Rust 培训资料，按入门、进阶、专家分级编排，系统讲解所有权、类型系统、并发与错误处理等核心概念。",
+      "url": "https://github.com/microsoft/RustTraining",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "官方课程",
+        "系统编程",
+        "开源",
+        "英文",
+        "进阶",
+        "Microsoft"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 76
+    },
+    {
+      "name": "Python 工匠：案例与技巧",
+      "desc": "一位资深 Pythonista 的编程经验合集，围绕编码技巧、最佳实践与思维模式展开，中文 Python 进阶领域的高口碑作品。",
+      "url": "https://github.com/piglei/one-python-craftsman",
+      "category": "code",
+      "tags": [
+        "Python",
+        "编程技巧",
+        "最佳实践",
+        "中文原创",
+        "中文",
+        "进阶",
+        "piglei"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 72
+    },
+    {
+      "name": "ES6 for Humans",
+      "desc": "面向人类阅读的 ES6 速成指南，用简明示例讲透 let/const、箭头函数、解构、类与模块等现代 JavaScript 核心特性。",
+      "url": "https://github.com/metagrover/ES6-for-humans",
+      "category": "code",
+      "tags": [
+        "JavaScript",
+        "ES6",
+        "前端",
+        "入门",
+        "英文",
+        "入门",
+        "Metagrover"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 64
+    },
+    {
+      "name": "Python 进阶（Intermediate Python 中文版）",
+      "desc": "广受欢迎的 Intermediate Python 中文译本，覆盖装饰器、生成器、面向对象、并发与性能优化等进阶主题，可在线免费阅读。",
+      "url": "https://github.com/eastlakeside/interpy-zh",
+      "category": "code",
+      "tags": [
+        "Python",
+        "进阶",
+        "中文译本",
+        "开源书",
+        "中文",
+        "进阶",
+        "eastlakeside"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 66
+    },
+    {
+      "name": "Go 程序员面试笔试宝典",
+      "desc": "以问题为线索串联 Go 语言全部知识点的中文面试宝典，覆盖语法、并发、内存管理与标准库，可在线免费阅读。",
+      "url": "https://github.com/golang-design/go-questions",
+      "category": "code",
+      "tags": [
+        "Go",
+        "面试",
+        "中文",
+        "开源书",
+        "中文",
+        "进阶",
+        "golang.design"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 64
+    },
+    {
+      "name": "Algorithm Visualizer",
+      "desc": "交互式在线算法可视化平台，可用代码驱动动画演示排序、搜索、图论等经典算法，直观理解算法执行过程。",
+      "url": "https://github.com/algorithm-visualizer/algorithm-visualizer",
+      "category": "cs",
+      "tags": [
+        "算法可视化",
+        "交互学习",
+        "数据结构",
+        "开源",
+        "英文",
+        "入门",
+        "Algorithm Visualizer 社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 78
+    },
+    {
+      "name": "OI Wiki",
+      "desc": "面向信息学竞赛（OI/ICPC）的开源知识库，系统覆盖算法、数据结构、数学与计算机科学基础，是竞赛选手的权威在线手册。",
+      "url": "https://github.com/OI-wiki/OI-wiki",
+      "category": "cs",
+      "tags": [
+        "信息学竞赛",
+        "算法",
+        "数据结构",
+        "开源书",
+        "中文",
+        "进阶",
+        "OI Wiki 社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 76
+    },
+    {
+      "name": "Java 工程师进阶知识完全扫盲",
+      "desc": "面向资深 Java 后端工程师的进阶知识手册，涵盖高并发、分布式、高可用、微服务与海量数据处理等核心主题。",
+      "url": "https://github.com/doocs/advanced-java",
+      "category": "eng",
+      "tags": [
+        "Java",
+        "分布式",
+        "微服务",
+        "工程实践",
+        "中文",
+        "高级",
+        "doocs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 82
+    },
+    {
+      "name": "IoT for Beginners",
+      "desc": "微软官方 12 周 24 课物联网入门课程，从传感器、微控制器到云端部署，手把手带学习者完成完整 IoT 项目。",
+      "url": "https://github.com/microsoft/IoT-For-Beginners",
+      "category": "eng",
+      "tags": [
+        "物联网",
+        "官方课程",
+        "微软",
+        "开源",
+        "英文",
+        "入门",
+        "Microsoft"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 74
+    },
+    {
+      "name": "CTF 竞赛权威指南",
+      "desc": "系统化的 CTF 竞赛学习指南，涵盖 Web、PWN、Reverse、Crypto、Misc 等方向，配有大量例题与解题思路。",
+      "url": "https://github.com/firmianay/CTF-All-In-One",
+      "category": "eng",
+      "tags": [
+        "CTF",
+        "网络安全",
+        "竞赛",
+        "开源书",
+        "中文",
+        "高级",
+        "firmianay"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
       "hot": 66
     }
   ],
