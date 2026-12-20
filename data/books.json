@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:03:04.020Z",
+  "updatedAt": "2026-12-20T04:03:14.616Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -17895,6 +17895,443 @@
       "icon": "",
       "bg": "",
       "tool": "中文",
+      "hot": 66
+    },
+    {
+      "name": "Context Engineering：AI Agent 上下文工程",
+      "desc": "系统梳理上下文工程的原理与实践，教你如何为 AI Agent 精心填充上下文窗口，是大模型应用进阶的实战指南。",
+      "url": "https://github.com/jasontang-ai/Context-Engineering",
+      "category": "agent",
+      "tags": [
+        "Context Engineering",
+        "AI Agent",
+        "LLM",
+        "进阶",
+        "英文",
+        "高级",
+        "Jason Tang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 84
+    },
+    {
+      "name": "LinkedIn SRE 学校",
+      "desc": "LinkedIn 官方用于新人培养的站点可靠性工程（SRE）课程，覆盖监控、容量规划、事故响应与可靠性实践。",
+      "url": "https://github.com/linkedin/school-of-sre",
+      "category": "eng",
+      "tags": [
+        "SRE",
+        "运维",
+        "官方课程",
+        "工程实践",
+        "英文",
+        "进阶",
+        "LinkedIn"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 80
+    },
+    {
+      "name": "开发者安全指南",
+      "desc": "面向开发者的系统性应用安全指南，从认证、加密到常见漏洞防御，帮助工程师在编码阶段构建安全系统。",
+      "url": "https://github.com/FallibleInc/security-guide-for-developers",
+      "category": "eng",
+      "tags": [
+        "安全",
+        "应用安全",
+        "开发者",
+        "开源书",
+        "英文",
+        "进阶",
+        "Fallible Inc."
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 78
+    },
+    {
+      "name": "领域驱动设计与六边形架构",
+      "desc": "用示例代码讲透领域驱动设计（DDD）、六边形架构与设计模式，是后端架构进阶的实战手册。",
+      "url": "https://github.com/Sairyss/domain-driven-hexagon",
+      "category": "eng",
+      "tags": [
+        "DDD",
+        "架构",
+        "设计模式",
+        "后端",
+        "英文",
+        "高级",
+        "Sairyss"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 80
+    },
+    {
+      "name": "生产级深度学习系统",
+      "desc": "构建可落地深度学习系统的实践指南，覆盖数据、训练、部署、监控与 ML 工程全流程，源自微软等的工程经验。",
+      "url": "https://github.com/alirezadir/Production-Level-Deep-Learning",
+      "category": "dlml",
+      "tags": [
+        "深度学习",
+        "MLOps",
+        "工程落地",
+        "进阶",
+        "英文",
+        "高级",
+        "Ali Reza Davari"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 78
+    },
+    {
+      "name": "AI 面试完全指南",
+      "desc": "面向生成式 AI、Agentic AI、多模态与具身智能岗位的综合面试指南，体系化梳理算法与系统设计考点。",
+      "url": "https://github.com/alirezadir/AIMLInterviews",
+      "category": "llm",
+      "tags": [
+        "AI 面试",
+        "LLM",
+        "Agent",
+        "系统设计",
+        "英文",
+        "高级",
+        "Ali Reza Davari"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
+    },
+    {
+      "name": "Learning Prompt：提示工程开放课程",
+      "desc": "免费的提示工程在线课程，从基础到进阶覆盖 ChatGPT、Midjourney 等工具的提示词技巧与实战案例。",
+      "url": "https://github.com/thinkingjimmy/Learning-Prompt",
+      "category": "llm",
+      "tags": [
+        "Prompt",
+        "提示工程",
+        "免费课程",
+        "AIGC",
+        "中英",
+        "入门",
+        "Jimmy Wang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中英",
+      "hot": 76
+    },
+    {
+      "name": "Generative AI for Beginners (.NET)",
+      "desc": "微软官方五课入门教程，教你如何在 .NET 应用中真正落地生成式 AI，含可运行示例与动手实验。",
+      "url": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet",
+      "category": "llm",
+      "tags": [
+        "生成式AI",
+        "微软",
+        ".NET",
+        "官方课程",
+        "英文",
+        "入门",
+        "Microsoft"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 74
+    },
+    {
+      "name": "大模型数据工程：架构、算法及项目实战",
+      "desc": "系统讲解大模型时代的数据工程，涵盖数据架构、处理算法与真实项目实战，中文开源技术书。",
+      "url": "https://github.com/datascale-ai/data_engineering_book",
+      "category": "eng",
+      "tags": [
+        "数据工程",
+        "大模型",
+        "中文原创",
+        "开源书",
+        "中文",
+        "进阶",
+        "DataScale AI"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 70
+    },
+    {
+      "name": "MIT 线性代数公开课笔记",
+      "desc": "MIT 线性代数公开课（Gilbert Strang）的系统课堂笔记整理，覆盖矩阵、向量空间、特征值等核心概念。",
+      "url": "https://github.com/MLNLP-World/MIT-Linear-Algebra-Notes",
+      "category": "math",
+      "tags": [
+        "线性代数",
+        "MIT",
+        "公开课",
+        "数学",
+        "英文",
+        "进阶",
+        "MIT / MLNLP 整理"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 74
+    },
+    {
+      "name": "线性代数与 Python",
+      "desc": "以 Python 为载体的线性代数讲义，用代码与可视化把抽象概念讲清楚，适合边学边练。",
+      "url": "https://github.com/weijie-chen/Linear-Algebra-With-Python",
+      "category": "math",
+      "tags": [
+        "线性代数",
+        "Python",
+        "讲义",
+        "数学",
+        "英文",
+        "进阶",
+        "Weijie Chen"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 70
+    },
+    {
+      "name": "线性代数不难（可视化版）",
+      "desc": "中文可视化线性代数教程，用 66 个话题配合 Python 与图形直观讲透线性代数，降低数学入门门槛。",
+      "url": "https://github.com/Visualize-ML/Linear-Algebra-Made-Easy---Learn-with-Python-and-Visualization",
+      "category": "math",
+      "tags": [
+        "线性代数",
+        "可视化",
+        "Python",
+        "中文原创",
+        "中文",
+        "入门",
+        "Visualize-ML"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 72
+    },
+    {
+      "name": "Tiny Renderer：从零写软件渲染器",
+      "desc": "经典的计算机图形学入门课程，用几百行代码从零实现一个软件光栅化渲染器，覆盖矩阵变换、光照与着色。",
+      "url": "https://github.com/ssloy/tinyrenderer",
+      "category": "cs",
+      "tags": [
+        "计算机图形学",
+        "渲染器",
+        "课程",
+        "C++",
+        "英文",
+        "高级",
+        "Ssloy"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 78
+    },
+    {
+      "name": "数字视频技术入门",
+      "desc": "动手实践讲解图像、视频、编解码（AV1/VP9/H.265）与流媒体原理的开源技术书，配套丰富图示与代码。",
+      "url": "https://github.com/leandromoreira/digital_video_introduction",
+      "category": "cs",
+      "tags": [
+        "视频技术",
+        "编解码",
+        "多媒体",
+        "开源书",
+        "英文",
+        "进阶",
+        "Leandro Moreira"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 76
+    },
+    {
+      "name": "Learn Python by Example",
+      "desc": "以示例驱动的 Python 学习手册，用小脚本覆盖语法、数据结构与常用标准库，适合快速查阅与上手。",
+      "url": "https://github.com/trekhleb/learn-python",
+      "category": "code",
+      "tags": [
+        "Python",
+        "入门",
+        "示例",
+        "速查",
+        "英文",
+        "入门",
+        "Trekheb"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 70
+    },
+    {
+      "name": "Full Speed Python",
+      "desc": "面向自学者的 Python 进阶书，帮助你从会写语法到写出地道、高效的 Python 代码，可在线免费阅读。",
+      "url": "https://github.com/joaoventura/full-speed-python",
+      "category": "code",
+      "tags": [
+        "Python",
+        "进阶",
+        "自学",
+        "开源书",
+        "英文",
+        "进阶",
+        "João Ventura"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 66
+    },
+    {
+      "name": "Modern Java：Java 8 指南",
+      "desc": "广受欢迎的 Java 8 现代特性指南，讲透 Lambda、Stream、Optional 与函数式编程，附大量代码示例。",
+      "url": "https://github.com/winterbe/java8-tutorial",
+      "category": "code",
+      "tags": [
+        "Java",
+        "函数式编程",
+        "Java8",
+        "教程",
+        "英文",
+        "进阶",
+        "Winterbe"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
+    },
+    {
+      "name": "7 天用 Go 从零实现系列",
+      "desc": "七天从零手写 Web 框架、分布式缓存、ORM 等组件的 Go 进阶实战教程，中文社区高口碑作品。",
+      "url": "https://github.com/geektutu/7days-golang",
+      "category": "code",
+      "tags": [
+        "Go",
+        "实战",
+        "手写框架",
+        "中文原创",
+        "中文",
+        "进阶",
+        "geektutu"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 76
+    },
+    {
+      "name": "Rust 编程实践",
+      "desc": "中文 Rust 实践教程，通过大量练习掌握所有权、生命周期、并发与错误处理等核心概念。",
+      "url": "https://github.com/origin-brain/rust-by-practice",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "实践",
+        "中文原创",
+        "开源书",
+        "中文",
+        "进阶",
+        "origin-brain"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 70
+    },
+    {
+      "name": "Rust 程序设计语言（中文版）",
+      "desc": "Rust 官方经典教材《The Rust Programming Language》的中文译本，系统讲解所有权、类型系统与并发。",
+      "url": "https://github.com/rust-lang-cn/book-cn",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "官方教材",
+        "中文译本",
+        "系统编程",
+        "中文",
+        "进阶",
+        "Rust 官方 / rust-lang-cn"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 74
+    },
+    {
+      "name": "Spring 全家桶进阶教程",
+      "desc": "循序渐进讲解 Spring Boot、Spring Cloud、Spring Security 等全家桶技术的中文实战教程体系。",
+      "url": "https://github.com/wuyouzhuguli/SpringAll",
+      "category": "eng",
+      "tags": [
+        "Spring",
+        "Java",
+        "后端",
+        "中文原创",
+        "中文",
+        "进阶",
+        "wuyouzhuguli"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 78
+    },
+    {
+      "name": "如何成为一名程序员",
+      "desc": "一本经典的程序员成长指南，从职业素养、沟通到工程实践，给出成为优秀程序员的务实建议（公版开放）。",
+      "url": "https://github.com/braydie/HowToBeAProgrammer",
+      "category": "eng",
+      "tags": [
+        "职业成长",
+        "工程实践",
+        "公版",
+        "程序员",
+        "英文",
+        "入门",
+        "Robert L. Read"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
+    },
+    {
+      "name": "Coding for Economists",
+      "desc": "面向经济学研究者的开源在线书，讲授 Python 编程、数据处理与可复现研究，跨学科实用教程。",
+      "url": "https://github.com/aeturrell/coding-for-economists",
+      "category": "econ",
+      "tags": [
+        "经济学",
+        "Python",
+        "数据分析",
+        "开源书",
+        "英文",
+        "进阶",
+        "A. Turrell"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
       "hot": 66
     }
   ],
