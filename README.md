@@ -21,6 +21,7 @@
 - [Vibe Coding 作品展](https://github.com/soycodetrail/vibe-coding-gallery) · [主站模块](https://soycodetrail.top/vibe-coding) · [在线浏览](https://soycodetrail.github.io/vibe-coding-gallery/)
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块](https://soycodetrail.top/dsh-plugins) · [在线浏览](https://soycodetrail.github.io/deepseek-harness-plugins/)
 - [AI 技能工坊](https://github.com/soycodetrail/ai-skills-workshop) · [主站模块](https://soycodetrail.top/skills) · [在线浏览](https://soycodetrail.github.io/ai-skills-workshop/)
+- [AI 视频工具与 Skill](https://github.com/soycodetrail/ai-video-tools-and-skills) · [主站模块](https://soycodetrail.top/ai-video) · [在线浏览](https://soycodetrail.github.io/ai-video-tools-and-skills/)
 
 <a id="内容导航" name="内容导航"></a>
 
