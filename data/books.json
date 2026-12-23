@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:04:20.364Z",
+  "updatedAt": "2026-12-23T10:01:10.391Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -18866,6 +18866,614 @@
       "bg": "",
       "tool": "英文",
       "hot": 70
+    },
+    {
+      "name": "Rustlings：Rust 官方交互式练习教程",
+      "desc": "Rust 语言官方入门练习库，通过循序渐进的编译提示与习题掌握所有权、生命周期和错误处理等核心概念。",
+      "url": "https://github.com/rust-lang/rustlings",
+      "category": "code",
+      "tags": [
+        "Rust",
+        "官方教程",
+        "交互式练习",
+        "入门",
+        "英文",
+        "入门",
+        "Rust 官方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 92
+    },
+    {
+      "name": "33 JavaScript Concepts：JS 核心概念精讲",
+      "desc": "系统梳理 JavaScript 33 个核心概念，从执行上下文、闭包、原型链到事件循环与内存管理，前端进阶必读。",
+      "url": "https://github.com/leonardomso/33-js-concepts",
+      "category": "code",
+      "tags": [
+        "JavaScript",
+        "前端进阶",
+        "核心概念",
+        "开源指南",
+        "英文",
+        "进阶",
+        "Leonardo Maldonado"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 86
+    },
+    {
+      "name": "TypeScript + React 速查手册",
+      "desc": "社区维护的 TypeScript 与 React 实战速查手册，覆盖 Hooks、泛型、组件类型与常见迁移踩坑。",
+      "url": "https://github.com/typescript-cheatsheets/react",
+      "category": "code",
+      "tags": [
+        "TypeScript",
+        "React",
+        "速查手册",
+        "前端",
+        "英文",
+        "进阶",
+        "TypeScript Cheatsheets 社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 82
+    },
+    {
+      "name": "编程宝典：全栈学习路线图",
+      "desc": "覆盖 Java、前端、Python、C++、算法、计算机基础与 AI 应用开发的中文系统学习路线与入门教程。",
+      "url": "https://github.com/liyupi/codefather",
+      "category": "code",
+      "tags": [
+        "学习路线",
+        "编程入门",
+        "AI 应用开发",
+        "中文原创",
+        "中文",
+        "入门",
+        "程序员鱼皮"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 78
+    },
+    {
+      "name": "AI 开发学习指南与 Vibe Coding 教程",
+      "desc": "面向零基础开发者的 AI 编程与大模型应用教程，包含 Vibe Coding 实战、Prompt 范式与 AI 知识百科。",
+      "url": "https://github.com/liyupi/ai-guide",
+      "category": "agent",
+      "tags": [
+        "AI 编程",
+        "Vibe Coding",
+        "Prompt",
+        "中文原创",
+        "中文",
+        "入门",
+        "程序员鱼皮"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 80
+    },
+    {
+      "name": "90 Days of CyberSecurity：网络安全九十天学习计划",
+      "desc": "分 90 天循序渐进的网络安全自学课程，涵盖 Linux、网络协议、Web 安全、密码学与渗透测试基础。",
+      "url": "https://github.com/farhanashrafdev/90DaysOfCyberSecurity",
+      "category": "eng",
+      "tags": [
+        "网络安全",
+        "学习计划",
+        "开源课程",
+        "入门",
+        "英文",
+        "入门",
+        "Farhan Ashraf"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
+    },
+    {
+      "name": "LLM 面试笔记：大模型算法与应用",
+      "desc": "中文大模型算法与工程面试知识库，系统整理 Transformer、训练微调、RAG、推理优化与评测要点。",
+      "url": "https://github.com/wdndev/llm_interview_note",
+      "category": "llm",
+      "tags": [
+        "大语言模型",
+        "面试笔记",
+        "RAG",
+        "中文原创",
+        "中文",
+        "进阶",
+        "wdndev"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 78
+    },
+    {
+      "name": "A FREE Comprehensive Reverse Engineering Tutorial",
+      "desc": "免费逆向工程系统教程，覆盖 x86/x64、ARM、AVR 与 RISC-V 架构、汇编分析与调试实战。",
+      "url": "https://github.com/mytechnotalent/Reverse-Engineering",
+      "category": "eng",
+      "tags": [
+        "逆向工程",
+        "汇编",
+        "系统安全",
+        "免费课程",
+        "英文",
+        "高级",
+        "mytechnotalent"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 68
+    },
+    {
+      "name": "Virgilio：数据科学互动式在线课程",
+      "desc": "面向数据科学的开放式电子学习平台与教材，提供数学、Python、统计与机器学习的循序渐进练习。",
+      "url": "https://github.com/virgili0/Virgilio",
+      "category": "dlml",
+      "tags": [
+        "数据科学",
+        "在线课程",
+        "Python",
+        "互动练习",
+        "英文",
+        "入门",
+        "Virgilio"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 66
+    },
+    {
+      "name": "LangGPT：结构化提示词设计指南",
+      "desc": "结构化提示词方法论与开源模板体系，系统讲解角色设定、工作流编排与元提示词设计范式。",
+      "url": "https://github.com/langgptai/LangGPT",
+      "category": "agent",
+      "tags": [
+        "Prompt 工程",
+        "结构化提示词",
+        "AI 教育",
+        "中文原创",
+        "中文",
+        "入门",
+        "LangGPT 社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 74
+    },
+    {
+      "name": "P1xt Guides：程序员自学课程大纲",
+      "desc": "面向自学者的计算机科学、Web 开发与工程实践系统课程表，按岗位方向给出分阶段书单与项目清单。",
+      "url": "https://github.com/P1xt/p1xt-guides",
+      "category": "code",
+      "tags": [
+        "自学路线",
+        "计算机科学",
+        "课程体系",
+        "开源课程",
+        "英文",
+        "进阶",
+        "P1xt"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 66
+    },
+    {
+      "name": "Professional Developer Handbook",
+      "desc": "面向 Web 与移动开发者的职业成长手册，覆盖工程规范、测试、部署、架构与团队协作实战经验。",
+      "url": "https://github.com/apptension/developer-handbook",
+      "category": "eng",
+      "tags": [
+        "工程实践",
+        "开发者成长",
+        "Web 开发",
+        "开源手册",
+        "英文",
+        "进阶",
+        "Apptension"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 60
+    },
+    {
+      "name": "Test Your Sysadmin Skills",
+      "desc": "Linux 系统运维知识问答手册，按领域组织数百道实战题与解析，覆盖网络、存储、安全与自动化。",
+      "url": "https://github.com/trimstray/test-your-sysadmin-skills",
+      "category": "eng",
+      "tags": [
+        "Linux",
+        "系统运维",
+        "题库",
+        "工程实践",
+        "英文",
+        "进阶",
+        "trimstray"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 64
+    },
+    {
+      "name": "LLVM Tutor：编译器 Pass 教学实践",
+      "desc": "通过大量独立示例讲解 LLVM IR 分析与变换 Pass 的编写方法，是编译原理与 LLVM 入门的实战教材。",
+      "url": "https://github.com/banach-space/llvm-tutor",
+      "category": "cs",
+      "tags": [
+        "LLVM",
+        "编译原理",
+        "C++",
+        "教学示例",
+        "英文",
+        "高级",
+        "Jerzy Drzewiecki 等"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 62
+    },
+    {
+      "name": "PPO x Family：决策智能公开课",
+      "desc": "八节课讲清 PPO 强化学习算法族的理论推导、代码逻辑与决策智能应用实践，配套完整开源讲义。",
+      "url": "https://github.com/opendilab/PPOxFamily",
+      "category": "dlml",
+      "tags": [
+        "强化学习",
+        "PPO",
+        "公开课",
+        "中文原创",
+        "中文",
+        "高级",
+        "OpenDILab（上海 AI 实验室）"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 60
+    },
+    {
+      "name": "Python for Absolute Beginners 课程讲义",
+      "desc": "零基础 Python 公开课配套讲义与代码示例，循序渐进覆盖语法、文件处理、网络请求与测试。",
+      "url": "https://github.com/talkpython/python-for-absolute-beginners-course",
+      "category": "code",
+      "tags": [
+        "Python",
+        "入门课程",
+        "讲义",
+        "免费课程",
+        "英文",
+        "入门",
+        "Talk Python Training"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 56
+    },
+    {
+      "name": "Advanced NLP with spaCy：免费在线课程",
+      "desc": "spaCy 官方免费 NLP 进阶课程，涵盖词向量、命名实体识别、依存句法与自定义管道训练。",
+      "url": "https://github.com/explosion/spacy-course",
+      "category": "dlml",
+      "tags": [
+        "自然语言处理",
+        "spaCy",
+        "官方课程",
+        "免费课程",
+        "英文",
+        "进阶",
+        "Explosion AI"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 58
+    },
+    {
+      "name": "Introduction to Machine Learning（Sharif 大学课程）",
+      "desc": "谢里夫理工大学机器学习公开课讲义与作业资料，覆盖监督学习、贝叶斯决策与统计学习理论。",
+      "url": "https://github.com/SharifiZarchi/Introduction_to_Machine_Learning",
+      "category": "dlml",
+      "tags": [
+        "机器学习",
+        "高校公开课",
+        "课程讲义",
+        "统计学",
+        "英文",
+        "高级",
+        "Sharif University of Technology"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 56
+    },
+    {
+      "name": "程序语言与编译技术资料汇编",
+      "desc": "以 CC-BY-SA 协议开放的程序语言与编译原理学习资料，整理经典教材、课程视频与习题解析。",
+      "url": "https://github.com/shining1984/PL-Compiler-Resource",
+      "category": "cs",
+      "tags": [
+        "编译原理",
+        "程序语言",
+        "中文资料",
+        "开放许可",
+        "中文",
+        "高级",
+        "shining1984"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 56
+    },
+    {
+      "name": "鸢尾花书：编程不难（Book 1）",
+      "desc": "鸢尾花书第一册《编程不难》开源电子书，以可视化方式串联 Python 编程、矩阵运算与数学直觉。",
+      "url": "https://github.com/Visualize-ML/Book1_Python-For-Beginners",
+      "category": "math",
+      "tags": [
+        "Python",
+        "数学可视化",
+        "中文电子书",
+        "鸢尾花书",
+        "中文",
+        "入门",
+        "姜雪（Visualize-ML）"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 70
+    },
+    {
+      "name": "Learning SICP：计算机程序的构造和解释中文学习资料",
+      "desc": "MIT 经典公开课 SICP 的中文化项目与课程学习资料，配套讲义、习题讨论与 Scheme 实践指引。",
+      "url": "https://github.com/DeathKing/Learning-SICP",
+      "category": "cs",
+      "tags": [
+        "SICP",
+        "MIT 公开课",
+        "计算机科学",
+        "中文译本",
+        "中文",
+        "高级",
+        "DeathKing 等"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 74
+    },
+    {
+      "name": "Introduction to Bash Scripting：免费电子书",
+      "desc": "以 MIT 协议开源的 Bash 脚本入门电子书，从变量、流程控制到正则、文本处理与自动化实战。",
+      "url": "https://github.com/bobbyiliev/introduction-to-bash-scripting",
+      "category": "code",
+      "tags": [
+        "Bash",
+        "Shell",
+        "免费电子书",
+        "自动化",
+        "英文",
+        "入门",
+        "Bobby Iliev"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 62
+    },
+    {
+      "name": "Understanding ECMAScript 6",
+      "desc": "前端经典著作《理解 ECMAScript 6》免费在线版，深入讲解 let/const、类、模块、Promise 与迭代器。",
+      "url": "https://github.com/nzakas/understandinges6",
+      "category": "code",
+      "tags": [
+        "JavaScript",
+        "ES6",
+        "免费电子书",
+        "前端进阶",
+        "英文",
+        "进阶",
+        "Nicholas C. Zakas"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 68
+    },
+    {
+      "name": "3D Game Shaders for Beginners",
+      "desc": "循序渐进的 3D 游戏着色器免费教程，手把手实现环境光遮蔽、景深、光照与法线贴图等效果。",
+      "url": "https://github.com/lettier/3d-game-shaders-for-beginners",
+      "category": "code",
+      "tags": [
+        "计算机图形学",
+        "Shader",
+        "GLSL",
+        "免费教程",
+        "英文",
+        "高级",
+        "David Lettier"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 68
+    },
+    {
+      "name": "《Real-Time Rendering 3rd》提炼总结",
+      "desc": "近十万字的中文实时渲染经典提炼笔记，系统梳理图形管线、着色模型、阴影、全局光照与渲染优化。",
+      "url": "https://github.com/QianMo/Real-Time-Rendering-3rd-CN-Summary-Ebook",
+      "category": "cs",
+      "tags": [
+        "实时渲染",
+        "计算机图形学",
+        "中文电子书",
+        "学习笔记",
+        "中文",
+        "高级",
+        "QianMo"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 60
+    },
+    {
+      "name": "WebRTC for the Curious",
+      "desc": "以 CC0 协议公开的 WebRTC 深度技术书，覆盖 ICE、DTLS、SRTP、拥塞控制与实时媒体架构。",
+      "url": "https://github.com/webrtc-for-the-curious/webrtc-for-the-curious",
+      "category": "eng",
+      "tags": [
+        "WebRTC",
+        "实时通信",
+        "网络协议",
+        "CC0",
+        "英文",
+        "高级",
+        "WebRTC for the Curious 社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 58
+    },
+    {
+      "name": "The Nature of Code（第二版）",
+      "desc": "免费开放的计算设计与创意编程经典，用 p5.js 讲解向量、物理系统、分形、遗传算法与神经网络。",
+      "url": "https://github.com/nature-of-code/noc-book-2",
+      "category": "science",
+      "tags": [
+        "创意编程",
+        "p5.js",
+        "复杂系统",
+        "免费电子书",
+        "英文",
+        "进阶",
+        "Daniel Shiffman"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 62
+    },
+    {
+      "name": "Edge AI for Beginners（微软官方课程）",
+      "desc": "微软官方 MIT 协议开源课程，面向边缘设备讲解模型量化、ONNX Runtime、量化感知训练与端侧部署。",
+      "url": "https://github.com/microsoft/edgeai-for-beginners",
+      "category": "agent",
+      "tags": [
+        "边缘 AI",
+        "微软官方",
+        "开源课程",
+        "模型部署",
+        "中英",
+        "进阶",
+        "Microsoft"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中英",
+      "hot": 62
+    },
+    {
+      "name": "The Hacker's Way：数据科学数学与统计入门",
+      "desc": "以编程实践驱动的数据科学数学与统计入门书，用代码讲解概率分布、假设检验与线性代数。",
+      "url": "https://github.com/amitkaps/hackermath",
+      "category": "math",
+      "tags": [
+        "数学",
+        "统计学",
+        "数据科学",
+        "MIT 协议",
+        "英文",
+        "入门",
+        "Amit Kapoor 等"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 58
+    },
+    {
+      "name": "GitHub Copilot CLI for Beginners",
+      "desc": "GitHub 官方 MIT 协议入门课程，讲解命令行 AI 助手的安装、提示词、权限与自动化工作流实践。",
+      "url": "https://github.com/github/copilot-cli-for-beginners",
+      "category": "agent",
+      "tags": [
+        "GitHub Copilot",
+        "AI 编程",
+        "官方课程",
+        "命令行",
+        "英文",
+        "入门",
+        "GitHub"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 60
+    },
+    {
+      "name": "基于物理的渲染（PBR）白皮书",
+      "desc": "中文 PBR 渲染白皮书，系统整理微表面理论、BRDF、能量守恒与 PBR 材质工作流。",
+      "url": "https://github.com/QianMo/PBR-White-Paper",
+      "category": "cs",
+      "tags": [
+        "PBR",
+        "计算机图形学",
+        "中文原创",
+        "渲染",
+        "中文",
+        "高级",
+        "QianMo"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 60
+    },
+    {
+      "name": "Parallel Computing and Scientific Machine Learning（MIT 课程书）",
+      "desc": "MIT 并行计算与科学机器学习课程官方在线教材，涵盖微分方程求解、神经算子与高性能 Julia 实现。",
+      "url": "https://github.com/SciML/SciMLBook",
+      "category": "science",
+      "tags": [
+        "科学机器学习",
+        "MIT 公开课",
+        "并行计算",
+        "Julia",
+        "英文",
+        "高级",
+        "MIT 18.337J / SciML"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 60
     }
   ],
   "categories": [
