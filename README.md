@@ -1,7 +1,7 @@
 # 开源书籍宝库
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-1053-2563eb)](https://soycodetrail.github.io/ai-books-treasury/)
+[![Items](https://img.shields.io/badge/items-1095-2563eb)](https://soycodetrail.github.io/ai-books-treasury/)
 [![Categories](https://img.shields.io/badge/categories-12-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/ai-books-treasury/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-23 10:01:10 UTC`（由脚本自动同步自 豆码涌现（BeanCode Emergence））
+> 最近同步：`2026-12-24 10:01:50 UTC`（由脚本自动同步自 豆码涌现（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现（BeanCode Emergence） · 更多精选内容）
 
@@ -25,28 +25,28 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（1053 个精选条目 / 12 个分类）
+## 内容导航（1095 个精选条目 / 12 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/ai-books-treasury/)中按关键字与标签即时筛选。
 
-- [AI Agent](#cat-ai-agent)（106）
-- [大模型 LLM](#cat-大模型-llm)（101）
-- [深度学习 / 机器学习](#cat-深度学习-机器学习)（165）
-- [编程语言](#cat-编程语言)（189）
-- [计算机核心](#cat-计算机核心)（116）
-- [工程实践](#cat-工程实践)（106）
-- [数学](#cat-数学)（48）
-- [科学通识](#cat-科学通识)（74）
-- [心理与认知](#cat-心理与认知)（12）
-- [哲学与思想](#cat-哲学与思想)（21）
-- [文学与人文](#cat-文学与人文)（81）
-- [经济与商业](#cat-经济与商业)（34）
+- [AI Agent](#cat-ai-agent)（108）
+- [大模型 LLM](#cat-大模型-llm)（106）
+- [深度学习 / 机器学习](#cat-深度学习-机器学习)（169）
+- [编程语言](#cat-编程语言)（198）
+- [计算机核心](#cat-计算机核心)（121）
+- [工程实践](#cat-工程实践)（114）
+- [数学](#cat-数学)（49）
+- [科学通识](#cat-科学通识)（76）
+- [心理与认知](#cat-心理与认知)（14）
+- [哲学与思想](#cat-哲学与思想)（22）
+- [文学与人文](#cat-文学与人文)（82）
+- [经济与商业](#cat-经济与商业)（36）
 
 ---
 
 <a id="cat-ai-agent" name="cat-ai-agent"></a>
 
-### AI Agent（106）
+### AI Agent（108）
 
 - [深入理解 AI Agent：设计原理与工程实践](https://github.com/bojieli/ai-agent-book) — 围绕「Agent = LLM + 上下文 + 工具」核心公式，10 章从原理讲到工程实战，正文、配图、108 个配套实验全部开源，曾登 GitHub Trending。  
   标签：Agent 架构 / 上下文工程 / 开源实验 / 中文 / 进阶
@@ -254,16 +254,20 @@
   标签：AI / 学习路线 / 职业成长 / 入门 / 英文
 - [LangGPT：结构化提示词设计指南](https://github.com/langgptai/LangGPT) — 结构化提示词方法论与开源模板体系，系统讲解角色设定、工作流编排与元提示词设计范式。  
   标签：Prompt 工程 / 结构化提示词 / AI 教育 / 中文原创 / 中文
+- [AI Agent Handbook（阿里云开源手册）](https://github.com/aliyun/ai-agent-handbook) — Apache-2.0 开源的企业级 AI Agent 工程指南，涵盖架构、构建、运行、治理、调优与故障案例。  
+  标签：AI Agent / 工程实践 / 阿里云 / Apache-2.0 / 中英
 - [DeepTutor：开源个性化辅导系统](https://github.com/HKUDS/DeepTutor) — 香港大学数据科学实验室开源的终身个性化辅导系统，融合 RAG 与知识追踪，是 AI 教育应用的优质开源案例。  
   标签：AI 教育 / 智能辅导 / RAG / 开源项目 / 英文
 - [Edge AI for Beginners（微软官方课程）](https://github.com/microsoft/edgeai-for-beginners) — 微软官方 MIT 协议开源课程，面向边缘设备讲解模型量化、ONNX Runtime、量化感知训练与端侧部署。  
   标签：边缘 AI / 微软官方 / 开源课程 / 模型部署 / 中英
+- [Production Agentic RAG Course](https://github.com/jamwithai/production-agentic-rag-course) — MIT 协议开源的生产级 Agentic RAG 实战课程，覆盖检索、重排、评估与多步工具调用。  
+  标签：Agentic RAG / 检索增强 / 实战课程 / MIT 协议 / 英文
 - [GitHub Copilot CLI for Beginners](https://github.com/github/copilot-cli-for-beginners) — GitHub 官方 MIT 协议入门课程，讲解命令行 AI 助手的安装、提示词、权限与自动化工作流实践。  
   标签：GitHub Copilot / AI 编程 / 官方课程 / 命令行 / 英文
 
 <a id="cat-大模型-llm" name="cat-大模型-llm"></a>
 
-### 大模型 LLM（101）
+### 大模型 LLM（106）
 
 - [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.  
   标签：精选书籍 / 英文 / 进阶 / multica-ai
@@ -465,12 +469,22 @@
   标签：Datawhale / 大模型 / 从零实现 / RAG / 中文
 - [Generative AI for Beginners (.NET)](https://github.com/microsoft/Generative-AI-for-beginners-dotnet) — 微软官方五课入门教程，教你如何在 .NET 应用中真正落地生成式 AI，含可运行示例与动手实验。  
   标签：生成式AI / 微软 / .NET / 官方课程 / 英文
+- [Stanford CS336: Language Modeling from Scratch](https://github.com/stanford-cs336/lectures) — 斯坦福大学 CS336 官方可执行讲义，从分词、Transformer 到训练与缩放定律完整构建语言模型。  
+  标签：Stanford / 语言模型 / 公开课 / 可执行讲义 / 英文
 - [Build a Reasoning Model From Scratch](https://github.com/rasbt/reasoning-from-scratch) — 从零一步步用 PyTorch 构建推理型大语言模型的开源教程，聚焦推理能力与训练方法。  
   标签：大模型 / 推理模型 / PyTorch / 开源教程 / 英文
+- [Smol Course](https://github.com/huggingface/smol-course) — Apache-2.0 开源的小模型对齐课程，手把手讲解指令微调、偏好优化与数据构造。  
+  标签：Hugging Face / 模型对齐 / 微调 / Apache-2.0 / 英文
+- [Oxford Deep NLP 2017 Lectures](https://github.com/oxford-cs-deepnlp-2017/lectures) — 牛津大学深度自然语言处理公开课讲义，覆盖词向量、序列建模、注意力与神经机器翻译。  
+  标签：NLP / 牛津公开课 / 深度学习 / 官方讲义 / 英文
+- [YSDA NLP Course](https://github.com/yandexdataschool/nlp_course) — MIT 协议开源的自然语言处理课程，从语言模型、词嵌入到 Seq2Seq 与注意力机制。  
+  标签：NLP / 语言模型 / 高校课程 / MIT 协议 / 英文
+- [AI Crash Course](https://github.com/henrythe9th/AI-Crash-Course) — MIT 协议开源的两周 AI 前沿速成课程，为工程实践者梳理现代大模型研究脉络与动手实验。  
+  标签：AI 通识 / 大模型 / 速成课程 / MIT 协议 / 英文
 
 <a id="cat-深度学习-机器学习" name="cat-深度学习-机器学习"></a>
 
-### 深度学习 / 机器学习（165）
+### 深度学习 / 机器学习（169）
 
 - [funNLP](https://github.com/fighting41love/funNLP) — 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中  
   标签：Python / 顶流开源 / 中文 / 入门 / fighting41love
@@ -782,6 +796,8 @@
   标签：机器学习 / 面试 / 系统设计 / 开源笔记 / 英文
 - [Machine Learning with PyTorch and Scikit-Learn](https://github.com/rasbt/machine-learning-book) — 经典机器学习教材配套代码仓库，系统覆盖从数据预处理到深度学习与模型部署的完整流程。  
   标签：机器学习 / PyTorch / Scikit-Learn / 教材配套 / 英文
+- [Open Machine Learning Course](https://github.com/Yorko/mlcourse.ai) — CC BY-NC-SA 4.0 完全免费的机器学习公开课与在线教材，从数学基础到 Kaggle 实战十章体系。  
+  标签：机器学习 / 公开课 / 免费教材 / Kaggle / 英文
 - [PyTorch Seq2Seq 教程](https://github.com/bentrevett/pytorch-seq2seq) — 用 PyTorch 从零实现序列到序列模型的渐进式教程，涵盖注意力机制与机器翻译实战。  
   标签：Seq2Seq / PyTorch / NLP / 教程 / 英文
 - [Hugging Face 深度强化学习课程](https://github.com/huggingface/deep-rl-class) — Hugging Face 官方免费深度强化学习课程代码仓库，配套在线课程，从基础到实战掌握 RL。  
@@ -792,8 +808,14 @@
   标签：数据科学 / 在线课程 / Python / 互动练习 / 英文
 - [An Introduction to Statistical Learning（Python 版）](https://github.com/JWarmenhoven/ISLR-python) — 《统计学习导论》经典教材的 Python 实现配套，涵盖回归、分类、重采样与无监督学习，统计学入门必读。  
   标签：统计学习 / Python / 经典教材 / 机器学习 / 英文
+- [TensorFlow 2 中文手册](https://github.com/snowkylin/tensorflow-handbook) — tf.wiki 免费在线的 TensorFlow 2 中文实战手册，涵盖张量、Keras、分布式训练与部署。  
+  标签：TensorFlow / Keras / 中文教程 / 免费在线 / 中文
 - [Machine Learning: Pen and Paper Exercises](https://github.com/michaelgutmann/ml-pen-and-paper-exercises) — 机器学习的纸笔推导练习集，涵盖概率、优化、线性模型等核心数学推导，帮助夯实机器学习理论基本功。  
   标签：机器学习 / 数学推导 / 练习集 / 理论 / 英文
+- [TensorFlow Course](https://github.com/instillai/TensorFlow-Course) — MIT 协议开源的 TensorFlow 系统教程，从基础张量、图像分类到序列模型与部署。  
+  标签：TensorFlow / 深度学习 / 开源课程 / MIT 协议 / 英文
+- [Machine Learning with scikit-learn MOOC](https://github.com/INRIA/scikit-learn-mooc) — CC BY 4.0 的法国 INRIA 官方 scikit-learn 公开课，系统讲解预处理、建模与交叉验证。  
+  标签：scikit-learn / INRIA / 公开课 / CC BY 4.0 / 英文
 - [PPO x Family：决策智能公开课](https://github.com/opendilab/PPOxFamily) — 八节课讲清 PPO 强化学习算法族的理论推导、代码逻辑与决策智能应用实践，配套完整开源讲义。  
   标签：强化学习 / PPO / 公开课 / 中文原创 / 中文
 - [Advanced NLP with spaCy：免费在线课程](https://github.com/explosion/spacy-course) — spaCy 官方免费 NLP 进阶课程，涵盖词向量、命名实体识别、依存句法与自定义管道训练。  
@@ -805,7 +827,7 @@
 
 <a id="cat-编程语言" name="cat-编程语言"></a>
 
-### 编程语言（189）
+### 编程语言（198）
 
 - [awesome-go](https://github.com/avelino/awesome-go) — A curated list of awesome Go frameworks, libraries and software  
   标签：Go / awesome / awesome-list / go / 英文
@@ -1169,26 +1191,44 @@
   标签：Rust / 实践 / 中文原创 / 开源书 / 中文
 - [3D Game Shaders for Beginners](https://github.com/lettier/3d-game-shaders-for-beginners) — 循序渐进的 3D 游戏着色器免费教程，手把手实现环境光遮蔽、景深、光照与法线贴图等效果。  
   标签：计算机图形学 / Shader / GLSL / 免费教程 / 英文
+- [前端面试手册](https://github.com/haizlin/fe-interview) — MIT 协议开源的中文前端面试知识库，系统梳理 HTML、CSS、JavaScript、Vue、React 与算法。  
+  标签：前端面试 / JavaScript / 中文开源书 / MIT 协议 / 中文
 - [Understanding ECMAScript 6](https://github.com/nzakas/understandinges6) — 前端经典著作《理解 ECMAScript 6》免费在线版，深入讲解 let/const、类、模块、Promise 与迭代器。  
   标签：JavaScript / ES6 / 免费电子书 / 前端进阶 / 英文
+- [全栈开发教程（fullstack-tutorial）](https://github.com/frank-lam/fullstack-tutorial) — CC BY-NC-SA 4.0 开源的全栈学习教程，涵盖计算机基础、后端、数据库与分布式系统。  
+  标签：全栈开发 / 中文教程 / 计算机基础 / CC BY-NC-SA / 中文
 - [Full Speed Python](https://github.com/joaoventura/full-speed-python) — 面向自学者的 Python 进阶书，帮助你从会写语法到写出地道、高效的 Python 代码，可在线免费阅读。  
   标签：Python / 进阶 / 自学 / 开源书 / 英文
 - [P1xt Guides：程序员自学课程大纲](https://github.com/P1xt/p1xt-guides) — 面向自学者的计算机科学、Web 开发与工程实践系统课程表，按岗位方向给出分阶段书单与项目清单。  
   标签：自学路线 / 计算机科学 / 课程体系 / 开源课程 / 英文
+- [Python 核心 50 讲](https://github.com/jackfrued/Python-Core-50-Courses) — 面向初学者的中文 Python 核心基础课程，50 讲配套代码与练习系统覆盖语法与常用库。  
+  标签：Python / 中文课程 / 入门 / 免费教程 / 中文
 - [Python 进阶（Intermediate Python 中文版）](https://github.com/eastlakeside/interpy-zh) — 广受欢迎的 Intermediate Python 中文译本，覆盖装饰器、生成器、面向对象、并发与性能优化等进阶主题，可在线免费阅读。  
   标签：Python / 进阶 / 中文译本 / 开源书 / 中文
+- [TypeScript Deep Dive 中文版](https://github.com/jkchao/typescript-book-chinese) — MIT 协议开源的 TypeScript 深度指南中文译本，从类型系统到工程实践完整讲解。  
+  标签：TypeScript / 类型系统 / 中文开源书 / MIT 协议 / 中文
+- [Babel Handbook](https://github.com/jamiebuilds/babel-handbook) — CC BY 4.0 开源的 Babel 官方入门手册，系统讲解转译器配置、插件编写与 AST 变换原理。  
+  标签：Babel / 前端工程 / CC BY 4.0 / 开源手册 / 英文
 - [ES6 for Humans](https://github.com/metagrover/ES6-for-humans) — 面向人类阅读的 ES6 速成指南，用简明示例讲透 let/const、箭头函数、解构、类与模块等现代 JavaScript 核心特性。  
   标签：JavaScript / ES6 / 前端 / 入门 / 英文
 - [Go 程序员面试笔试宝典](https://github.com/golang-design/go-questions) — 以问题为线索串联 Go 语言全部知识点的中文面试宝典，覆盖语法、并发、内存管理与标准库，可在线免费阅读。  
   标签：Go / 面试 / 中文 / 开源书 / 中文
+- [Bash Handbook](https://github.com/denysdovhan/bash-handbook) — CC 4.0 自由的 Bash scripting 入门书，涵盖 shell 基础、流程控制、函数与文本处理技巧。  
+  标签：Bash / Shell / 命令行 / CC 4.0 / 英文
+- [Front-End Developer Handbook 2019](https://github.com/FrontendMasters/front-end-handbook-2019) — 免费提供 PDF 与 EPUB 的前端开发者年鉴，由一线专家撰文梳理 Web 平台与工程实践。  
+  标签：前端工程 / Web 平台 / 免费电子书 / PDF/EPUB / 英文
 - [Introduction to Bash Scripting：免费电子书](https://github.com/bobbyiliev/introduction-to-bash-scripting) — 以 MIT 协议开源的 Bash 脚本入门电子书，从变量、流程控制到正则、文本处理与自动化实战。  
   标签：Bash / Shell / 免费电子书 / 自动化 / 英文
+- [GSY Flutter 系列电子书](https://github.com/CarGuo/gsy_flutter_book) — MIT 协议开源的 Flutter 中文电子书系列，从 Dart 基础到组件、状态管理与混合开发。  
+  标签：Flutter / Dart / 中文电子书 / MIT 协议 / 中文
+- [100 Days of Code in Python](https://github.com/talkpython/100daysofcode-with-python-course) — MIT 协议公开的 Python 百日编程课程材料与讲义，以每日项目驱动掌握语法与工程习惯。  
+  标签：Python / 项目管理 / 课程材料 / MIT 协议 / 英文
 - [Python for Absolute Beginners 课程讲义](https://github.com/talkpython/python-for-absolute-beginners-course) — 零基础 Python 公开课配套讲义与代码示例，循序渐进覆盖语法、文件处理、网络请求与测试。  
   标签：Python / 入门课程 / 讲义 / 免费课程 / 英文
 
 <a id="cat-计算机核心" name="cat-计算机核心"></a>
 
-### 计算机核心（116）
+### 计算机核心（121）
 
 - [coding-interview-university](https://github.com/jwasham/coding-interview-university) — A complete computer science study plan to become a software engineer.  
   标签：algorithm / algorithms / coding-interview / 精选书籍 / 英文
@@ -1414,18 +1454,28 @@
   标签：算法 / 数据结构 / 面试 / LeetCode / 中文
 - [Programming Language Theory (λΠ)](https://github.com/steshaw/plt) — 以 Lambda 演算与依值类型为核心的编程语言理论开放教程，系统讲解类型系统、形式化方法与证明辅助。  
   标签：编程语言 / 类型系统 / 形式化 / 理论 / 英文
+- [SLAM Handbook（公开预印版）](https://github.com/SLAM-Handbook-contributors/slam-handbook-public-release) — 剑桥大学出版社 SLAM 手册的公开分卷预览，汇集定位建图、因子图与空间智能权威章节。  
+  标签：SLAM / 机器人 / 计算机视觉 / 公开分卷 / 英文
+- [GPU Mode Lectures](https://github.com/gpu-mode/lectures) — Apache-2.0 开源的高性能 GPU 讲座资料，涵盖 CUDA、内核优化、量化与推理加速。  
+  标签：GPU / CUDA / 性能优化 / Apache-2.0 / 英文
 - [LLVM Tutor：编译器 Pass 教学实践](https://github.com/banach-space/llvm-tutor) — 通过大量独立示例讲解 LLVM IR 分析与变换 Pass 的编写方法，是编译原理与 LLVM 入门的实战教材。  
   标签：LLVM / 编译原理 / C++ / 教学示例 / 英文
+- [Vulkan Guide](https://github.com/KhronosGroup/Vulkan-Guide) — CC BY 4.0 官方 Vulkan 图形与计算 API 入门指南，精讲渲染管线、内存与同步机制。  
+  标签：Vulkan / 图形编程 / Khronos 官方 / CC BY 4.0 / 英文
 - [《Real-Time Rendering 3rd》提炼总结](https://github.com/QianMo/Real-Time-Rendering-3rd-CN-Summary-Ebook) — 近十万字的中文实时渲染经典提炼笔记，系统梳理图形管线、着色模型、阴影、全局光照与渲染优化。  
   标签：实时渲染 / 计算机图形学 / 中文电子书 / 学习笔记 / 中文
 - [基于物理的渲染（PBR）白皮书](https://github.com/QianMo/PBR-White-Paper) — 中文 PBR 渲染白皮书，系统整理微表面理论、BRDF、能量守恒与 PBR 材质工作流。  
   标签：PBR / 计算机图形学 / 中文原创 / 渲染 / 中文
+- [计算机网络自顶向下方法学习笔记](https://github.com/moranzcw/Computer-Networking-A-Top-Down-Approach-NOTES) — MIT 协议开源的经典计算机网络教材配套学习笔记，附 Wireshark 实验与协议解析。  
+  标签：计算机网络 / Wireshark / 学习笔记 / MIT 协议 / 中文
+- [上海交通大学课程笔记合集](https://github.com/kxxwz/SJTU-Courses) — CC BY-SA 4.0 共享的上海交大课程资料与复习笔记，覆盖计算机核心课程体系的习题与总结。  
+  标签：高校课程 / 计算机基础 / 中文笔记 / CC BY-SA / 中文
 - [程序语言与编译技术资料汇编](https://github.com/shining1984/PL-Compiler-Resource) — 以 CC-BY-SA 协议开放的程序语言与编译原理学习资料，整理经典教材、课程视频与习题解析。  
   标签：编译原理 / 程序语言 / 中文资料 / 开放许可 / 中文
 
 <a id="cat-工程实践" name="cat-工程实践"></a>
 
-### 工程实践（106）
+### 工程实践（114）
 
 - [etcd](https://github.com/etcd-io/etcd) — Distributed reliable key-value store for the most critical data of a distributed system  
   标签：Go / cncf / consensus / database / 英文
@@ -1615,6 +1665,8 @@
   标签：安全 / 应用安全 / 开发者 / 开源书 / 英文
 - [Spring 全家桶进阶教程](https://github.com/wuyouzhuguli/SpringAll) — 循序渐进讲解 Spring Boot、Spring Cloud、Spring Security 等全家桶技术的中文实战教程体系。  
   标签：Spring / Java / 后端 / 中文原创 / 中文
+- [GitHub Open Source Guide](https://github.com/github/opensource.guide) — CC BY 4.0 官方开源社区指南，覆盖开源立项、社区治理、文档、维护者素养与可持续发展。  
+  标签：开源治理 / GitHub 官方 / 社区建设 / CC BY 4.0 / 中英
 - [IoT for Beginners](https://github.com/microsoft/IoT-For-Beginners) — 微软官方 12 周 24 课物联网入门课程，从传感器、微控制器到云端部署，手把手带学习者完成完整 IoT 项目。  
   标签：物联网 / 官方课程 / 微软 / 开源 / 英文
 - [90 Days of CyberSecurity：网络安全九十天学习计划](https://github.com/farhanashrafdev/90DaysOfCyberSecurity) — 分 90 天循序渐进的网络安全自学课程，涵盖 Linux、网络协议、Web 安全、密码学与渗透测试基础。  
@@ -1627,22 +1679,36 @@
   标签：机器学习系统 / 工程实践 / 架构 / 开源书 / 英文
 - [A FREE Comprehensive Reverse Engineering Tutorial](https://github.com/mytechnotalent/Reverse-Engineering) — 免费逆向工程系统教程，覆盖 x86/x64、ARM、AVR 与 RISC-V 架构、汇编分析与调试实战。  
   标签：逆向工程 / 汇编 / 系统安全 / 免费课程 / 英文
+- [The Startup CTO Handbook](https://github.com/ZachGoldberg/Startup-CTO-Handbook) — 作者公开全文的创业技术负责人手册，讲述团队管理、技术选型、架构演进与工程文化搭建。  
+  标签：技术管理 / 创业 / CTO / 免费电子书 / 英文
 - [Build Yourself a Linux](https://github.com/MichielDerhaeg/build-linux) — 从零构建迷你 Linux 操作系统的开源实战教程，适合深入理解内核、引导与系统底层原理。  
   标签：操作系统 / Linux / 系统编程 / 开源教程 / 英文
 - [CTF 竞赛权威指南](https://github.com/firmianay/CTF-All-In-One) — 系统化的 CTF 竞赛学习指南，涵盖 Web、PWN、Reverse、Crypto、Misc 等方向，配有大量例题与解题思路。  
   标签：CTF / 网络安全 / 竞赛 / 开源书 / 中文
+- [NGINX Admins Handbook](https://github.com/trimstray/nginx-admins-handbook) — MIT 协议开源的 NGINX 运维实战手册，覆盖性能调优、安全加固、日志与故障排查。  
+  标签：NGINX / 运维 / 性能优化 / MIT 协议 / 英文
+- [大数据入门指南](https://github.com/heibaiying/BigData-Notes) — 中文开源大数据技术笔记，系统梳理 Hadoop、Spark、Flink、Kafka 与 Hive 的核心原理。  
+  标签：大数据 / Spark / Flink / 中文笔记 / 中文
+- [RESTful API Guidelines](https://github.com/zalando/restful-api-guidelines) — CC BY 4.0 开源的工业级 REST API 设计规范，涵盖命名、版本、错误处理与事件设计。  
+  标签：API 设计 / REST / 工程规范 / CC BY 4.0 / 英文
 - [Test Your Sysadmin Skills](https://github.com/trimstray/test-your-sysadmin-skills) — Linux 系统运维知识问答手册，按领域组织数百道实战题与解析，覆盖网络、存储、安全与自动化。  
   标签：Linux / 系统运维 / 题库 / 工程实践 / 英文
 - [大厂面试指北](https://github.com/NotFound9/interviewGuide) — 系统梳理 Java 基础、JVM、数据库、Redis、计算机网络、算法、操作系统、设计模式与系统设计的中文面试指南。  
   标签：面试 / Java / 系统设计 / 中文原创 / 中文
+- [GitHub 入门与实践（中文电子书）](https://github.com/phodal/github) — CC BY-NC-ND 授权的中文开源电子书，讲解 GitHub 协作流程、开源项目治理与代码质量实践。  
+  标签：GitHub / 开源协作 / 中文电子书 / CC BY-NC-ND / 中文
 - [Professional Developer Handbook](https://github.com/apptension/developer-handbook) — 面向 Web 与移动开发者的职业成长手册，覆盖工程规范、测试、部署、架构与团队协作实战经验。  
   标签：工程实践 / 开发者成长 / Web 开发 / 开源手册 / 英文
+- [The Accidental CTO](https://github.com/subhashchy/The-Accidental-CTO) — 作者公开全文的架构成长回忆录，以 Dukaan 千万商户实践讲述分片、缓存与可观测性取舍。  
+  标签：系统架构 / 工程领导力 / 免费电子书 / 分布式系统 / 英文
+- [Robotics & ROS 2 Essentials](https://github.com/henki-robotics/robotics_essentials_ros2) — 东芬兰大学硕士课程开源教材，用 ROS 2 与 Gazebo 实操机器人建图、导航与 Python 控制。  
+  标签：ROS 2 / 机器人 / 高校课程 / 开源教材 / 英文
 - [WebRTC for the Curious](https://github.com/webrtc-for-the-curious/webrtc-for-the-curious) — 以 CC0 协议公开的 WebRTC 深度技术书，覆盖 ICE、DTLS、SRTP、拥塞控制与实时媒体架构。  
   标签：WebRTC / 实时通信 / 网络协议 / CC0 / 英文
 
 <a id="cat-数学" name="cat-数学"></a>
 
-### 数学（48）
+### 数学（49）
 
 - [Computer Age Statistical Inference](https://hastie.su.domains/CASI/) — 统计学家 Efron 与 Hastie 合著的现代统计学巨著，作者官网永久免费提供全书 PDF，贯通经典统计推断与当代数据科学。  
   标签：统计学 / 数据科学 / 官方免费PDF / 斯坦福 / 英文
@@ -1732,6 +1798,8 @@
   标签：线性代数 / Python / 讲义 / 数学 / 英文
 - [鸢尾花书：编程不难（Book 1）](https://github.com/Visualize-ML/Book1_Python-For-Beginners) — 鸢尾花书第一册《编程不难》开源电子书，以可视化方式串联 Python 编程、矩阵运算与数学直觉。  
   标签：Python / 数学可视化 / 中文电子书 / 鸢尾花书 / 中文
+- [Causal Inference for the Brave and True](https://github.com/matheusfacure/python-causality-handbook) — MIT 协议开源的因果推断实战书，用 Python 讲解潜在结果、因果图、双重差分与实验设计。  
+  标签：因果推断 / 统计学 / Python / MIT 协议 / 英文
 - [The Little Book of Linear Algebra](https://github.com/little-book-of/linear-algebra) — 线性代数的简明入门开源书，以几何直观与手把手示例讲清向量与矩阵背后的结构，提供 PDF 与 EPUB 下载。  
   标签：线性代数 / 数学 / 入门 / 开源书 / 英文
 - [数学建模算法与 MATLAB 实现](https://github.com/HuangCongQing/Algorithms_MathModels) — 面向国赛与美赛的数学建模算法开源教程，配套 MATLAB 实现，涵盖常用建模方法与竞赛实战经验。  
@@ -1743,7 +1811,7 @@
 
 <a id="cat-科学通识" name="cat-科学通识"></a>
 
-### 科学通识（74）
+### 科学通识（76）
 
 - [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) — 所有小初高、大学PDF教材。  
   标签：精选书籍 / 中文 / 进阶 / TapXWorld
@@ -1887,16 +1955,20 @@
   标签：教材库 / 数百本免费 / 多学科 / 英文 / 进阶
 - [Microbiology](https://openstax.org/details/books/microbiology) — OpenStax 微生物学教材：细菌、病毒到免疫与流行病学，疫情时代使用量激增的免费标准教材。  
   标签：OpenStax / 微生物免疫 / 免费 / 英文 / 进阶
+- [Scientific Python Lectures](https://github.com/scipy-lectures/scientific-python-lectures) — SciPy 官方科学计算讲义，围绕 NumPy、SciPy、Matplotlib 与 SymPy 讲解数值计算实践。  
+  标签：SciPy / NumPy / 科学计算 / 开源讲义 / 英文
 - [Neuromatch 计算神经科学课程](https://github.com/NeuromatchAcademy/course-content) — 国际顶级计算神经科学公开课完整教材，涵盖神经动力学、统计建模、深度学习与神经数据分析，免费开放。  
   标签：计算神经科学 / 公开课 / 深度学习 / 科学 / 英文
 - [The Nature of Code（第二版）](https://github.com/nature-of-code/noc-book-2) — 免费开放的计算设计与创意编程经典，用 p5.js 讲解向量、物理系统、分形、遗传算法与神经网络。  
   标签：创意编程 / p5.js / 复杂系统 / 免费电子书 / 英文
 - [Parallel Computing and Scientific Machine Learning（MIT 课程书）](https://github.com/SciML/SciMLBook) — MIT 并行计算与科学机器学习课程官方在线教材，涵盖微分方程求解、神经算子与高性能 Julia 实现。  
   标签：科学机器学习 / MIT 公开课 / 并行计算 / Julia / 英文
+- [Princeton Research Writing Guide](https://github.com/zlab-princeton-internal/writing-guide) — CC BY 4.0 的普林斯顿研究组论文写作指南，覆盖论文结构、图表表达与审稿式修改方法。  
+  标签：学术写作 / 普林斯顿 / 科研方法 / CC BY 4.0 / 英文
 
 <a id="cat-心理与认知" name="cat-心理与认知"></a>
 
-### 心理与认知（12）
+### 心理与认知（14）
 
 - [乌合之众：大众心理研究](https://www.gutenberg.org/ebooks/445) — 群体心理学的开山之作：1895 年问世至今仍是被引用最多的大众心理经典，解释群体为何「聪明人也会变愚蠢」，公版免费。  
   标签：群体心理学 / 公版免费 / 现象级经典 / 英文 / 入门
@@ -1922,10 +1994,14 @@
   标签：OpenStax / 社会学导论 / 免费 / 英文 / 入门
 - [Noba Psychology](https://nobaproject.com) — 由心理学教授团队撰写的免费开放教科书：模块化章节覆盖认知、发展、临床与统计，配权威讲师视频，心理学自考利器。  
   标签：模块化教材 / 专家撰写 / 免费开放 / 英文 / 入门
+- [Answering Questions with Data](https://github.com/CrumpLab/statistics) — CC BY-SA 4.0 开放的心理与行为科学统计学教材，以 R 语言模拟驱动理解统计推断。  
+  标签：心理学统计 / R 语言 / CC BY-SA 4.0 / 开放教材 / 英文
+- [Experimentology: An Open Science Approach to Experimental Psychology](https://github.com/langcog/experimentology) — MIT Press 开放获取的实验心理学方法教材，CC BY-NC 4.0 覆盖预注册、估计与可复现研究。  
+  标签：实验心理学 / 开放科学 / MIT Press / 开放获取 / 英文
 
 <a id="cat-哲学与思想" name="cat-哲学与思想"></a>
 
-### 哲学与思想（21）
+### 哲学与思想（22）
 
 - [论语](https://ctext.org/analects/zhs) — 儒家第一经典：CTEXT 提供原文与英译对照免费阅读，两千年来塑造东亚精神世界的元典，常读常新。  
   标签：儒家元典 / 原文英译 / 免费在线 / 中英 / 入门
@@ -1969,10 +2045,12 @@
   标签：改变历史 / 五十页雄文 / 公版免费 / 英文 / 入门
 - [互联网哲学百科全书 (IEP)](https://iep.utm.edu) — 与 SEP 齐名的免费哲学百科：词条更偏入门友好，覆盖哲学家、流派与核心概念，哲学自学的最佳检索工具。  
   标签：免费百科 / 入门友好 / 检索工具 / 英文 / 进阶
+- [Introduction to Philosophy](https://openstax.org/details/books/introduction-philosophy) — OpenStax 免费开放的哲学导论教材，以原典选读与多元视角训练批判性思维与论证写作。  
+  标签：OpenStax / 哲学导论 / CC BY / 全免费 / 英文
 
 <a id="cat-文学与人文" name="cat-文学与人文"></a>
 
-### 文学与人文（81）
+### 文学与人文（82）
 
 - [古腾堡计划 (Project Gutenberg)](https://www.gutenberg.org) — 人类历史上第一个数字图书馆：7 万+ 公版电子书全部免费下载，涵盖世界文学、历史、哲学经典，互联网最古老也最伟大的公益项目。  
   标签：7 万+ 公版书 / 数字图书馆鼻祖 / 完全免费 / 英文 / 入门
@@ -2136,10 +2214,12 @@
   标签：Python / 精选书籍 / 英文 / 高级 / Lucaswangzcx
 - [原来如此的故事](https://www.gutenberg.org/ebooks/2781) — 大象的鼻子为什么长：充满父爱与想象力的起源故事集，英语儿童文学的经典，公版免费。  
   标签：起源故事 / 父爱之作 / 公版免费 / 英文 / 入门
+- [Writing Guide with Handbook](https://openstax.org/details/books/writing-guide) — OpenStax 免费开放的大写作与文学素养指南，覆盖读写分析、论证构建与学术规范。  
+  标签：OpenStax / 写作与阅读 / 人文素养 / 全免费 / 英文
 
 <a id="cat-经济与商业" name="cat-经济与商业"></a>
 
-### 经济与商业（34）
+### 经济与商业（36）
 
 - [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) — A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)  
   标签：Python / algorithmic-trading-engine / algorithmic-trading-library / algotrading / 英文
@@ -2207,6 +2287,10 @@
   标签：奥地利学派 / 货币理论 / 免费全书 / 英文 / 高级
 - [Coding for Economists](https://github.com/aeturrell/coding-for-economists) — 面向经济学研究者的开源在线书，讲授 Python 编程、数据处理与可复现研究，跨学科实用教程。  
   标签：经济学 / Python / 数据分析 / 开源书 / 英文
+- [37signals Employee Handbook](https://github.com/basecamp/handbook) — Basecamp 公开全文的公司手册，系统呈现远程协作、管理理念与组织文化实践。  
+  标签：组织管理 / 远程协作 / 企业文化 / 免费在线 / 英文
+- [EC 607 Econometrics Lecture Notes](https://github.com/uo-ec607/lectures) — MIT 协议公开的俄勒冈大学计量经济学讲义，讲解回归推断、因果识别与面板数据方法。  
+  标签：计量经济学 / 俄勒冈大学 / 公开课 / MIT 协议 / 英文
 - [QuantEcon：定量经济学 Python 教程](https://github.com/QuantEcon/QuantEcon.py) — 面向定量经济学的开源 Python 教材与计算库，涵盖动态编程、经济模型数值求解等计算经济学核心方法。  
   标签：经济学 / Python / 定量方法 / 数值计算 / 英文
 
