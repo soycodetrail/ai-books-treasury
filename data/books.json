@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:01:50.567Z",
+  "updatedAt": "2026-12-26T10:01:12.402Z",
   "items": [
     {
       "name": "深入理解 AI Agent：设计原理与工程实践",
@@ -20272,6 +20272,861 @@
       "bg": "",
       "tool": "英文",
       "hot": 56
+    },
+    {
+      "name": "Claude Code Best Practice",
+      "desc": "从 Vibe Coding 到 Agentic Engineering 的 Claude Code 实战手册，以 MIT 协议开源持续更新，覆盖工作流、上下文与工程化落地。",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "category": "agent",
+      "tags": [
+        "Claude Code",
+        "Agentic Engineering",
+        "实战手册",
+        "MIT 协议",
+        "英文",
+        "进阶",
+        "shanraisshan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 88
+    },
+    {
+      "name": "The Ultimate Claude Code Guide",
+      "desc": "CC BY-SA 4.0 开源的 Claude Code 深度指南，系统覆盖 Agentic 工作流、Hooks、Skills、MCP 与效率实践，附测验。",
+      "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
+      "category": "agent",
+      "tags": [
+        "Claude Code",
+        "Hooks",
+        "MCP",
+        "CC BY-SA 4.0",
+        "英文",
+        "进阶",
+        "Florian Bruniaux"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 74
+    },
+    {
+      "name": "Complete Agentic AI Engineering Course",
+      "desc": "MIT 协议开源的生产级 Agentic AI 工程课程仓库，涵盖多智能体编排、工具调用、评估与部署实践。",
+      "url": "https://github.com/ed-donner/agents",
+      "category": "agent",
+      "tags": [
+        "Agentic AI",
+        "多智能体",
+        "工程课程",
+        "MIT 协议",
+        "英文",
+        "进阶",
+        "Ed Donner"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
+    },
+    {
+      "name": "Agents Towards Production",
+      "desc": "面向生产环境的 AI Agent 决策指南，28 章与 148 幅插图完整免费公开，从原型一路讲到企业级可靠性。",
+      "url": "https://github.com/NirDiamant/agents-towards-production",
+      "category": "agent",
+      "tags": [
+        "AI Agent",
+        "生产部署",
+        "免费教程",
+        "决策指南",
+        "英文",
+        "高级",
+        "Nir Diamant"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 80
+    },
+    {
+      "name": "Harness Engineering 驭缰工程中文学习档案",
+      "desc": "MIT 协议开源的中文 Harness Engineering 学习档案，收录概念笔记、一手翻译与编码智能体实践记录。",
+      "url": "https://github.com/deusyu/harness-engineering",
+      "category": "agent",
+      "tags": [
+        "Harness Engineering",
+        "编码智能体",
+        "中文笔记",
+        "MIT 协议",
+        "中文",
+        "进阶",
+        "deusyu"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 66
+    },
+    {
+      "name": "Building a Coding Agent from Scratch",
+      "desc": "Apache 2.0 开源免费课程，通过从零构建编码智能体学习 Harness Engineering，含 8 篇文章与 6 段视频。",
+      "url": "https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course",
+      "category": "agent",
+      "tags": [
+        "Coding Agent",
+        "Harness Engineering",
+        "免费课程",
+        "Apache 2.0",
+        "英文",
+        "进阶",
+        "Decoding AI"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 60
+    },
+    {
+      "name": "AI Dev Tools Zoomcamp",
+      "desc": "DataTalks.Club 官方免费实战课程，讲授如何在不牺牲工程纪律的前提下用 AI 开发工具构建、测试与审计软件。",
+      "url": "https://github.com/DataTalksClub/ai-dev-tools-zoomcamp",
+      "category": "agent",
+      "tags": [
+        "AI 开发工具",
+        "工程纪律",
+        "免费课程",
+        "DataTalks",
+        "英文",
+        "进阶",
+        "DataTalks.Club"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 62
+    },
+    {
+      "name": "AISystem：AI 系统全栈技术",
+      "desc": "Apache 2.0 开源中文技术专著，系统梳理 AI 芯片、编译器、训练与推理框架等全栈底层原理。",
+      "url": "https://github.com/Infrasys-AI/AISystem",
+      "category": "llm",
+      "tags": [
+        "AI 系统",
+        "推理引擎",
+        "编译器",
+        "Apache 2.0",
+        "中文",
+        "高级",
+        "Infrasys-AI"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 76
+    },
+    {
+      "name": "Base LLM：从 NLP 到大模型算法全栈教程",
+      "desc": "Datawhale 开源免费的中文大模型算法教程，由 NLP 基础延伸至预训练、微调与推理全流程，提供在线阅读。",
+      "url": "https://github.com/datawhalechina/base-llm",
+      "category": "llm",
+      "tags": [
+        "Datawhale",
+        "大模型",
+        "中文教程",
+        "免费在线",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 58
+    },
+    {
+      "name": "深度学习论文逐段精读",
+      "desc": "Apache 2.0 开源的高星论文精读系列，逐段拆解深度学习经典与新论文的核心思想、公式与实验。",
+      "url": "https://github.com/mli/paper-reading",
+      "category": "dlml",
+      "tags": [
+        "论文精读",
+        "深度学习",
+        "中文视频",
+        "Apache 2.0",
+        "中文",
+        "高级",
+        "李沐等 (mli)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 86
+    },
+    {
+      "name": "Machine Learning Specialization Course Notes",
+      "desc": "MIT 协议开源的斯坦福与 DeepLearning.AI 机器学习专项课程笔记与作业解答，覆盖回归、分类与推荐。",
+      "url": "https://github.com/greyhatguy007/Machine-Learning-Specialization-Coursera",
+      "category": "dlml",
+      "tags": [
+        "机器学习",
+        "斯坦福课程",
+        "课程笔记",
+        "MIT 协议",
+        "英文",
+        "进阶",
+        "Stanford / DeepLearning.AI 课程笔记 (greyhatguy007)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
+    },
+    {
+      "name": "Machine Learning Course with Python",
+      "desc": "官方免费公开的 Python 机器学习课程，配有 Read the Docs 在线讲义与循序渐进的练习材料。",
+      "url": "https://github.com/instillai/machine-learning-course",
+      "category": "dlml",
+      "tags": [
+        "机器学习",
+        "Python",
+        "免费课程",
+        "在线讲义",
+        "英文",
+        "进阶",
+        "Instill AI"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 68
+    },
+    {
+      "name": "Hugging Face Diffusion Models Course",
+      "desc": "Hugging Face 官方开源的扩散模型课程，Apache 2.0 协议，从 DDPM 原理讲到 Stable Diffusion 微调。",
+      "url": "https://github.com/huggingface/diffusion-models-class",
+      "category": "dlml",
+      "tags": [
+        "扩散模型",
+        "Hugging Face",
+        "官方课程",
+        "Apache 2.0",
+        "英文",
+        "高级",
+        "Hugging Face"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 68
+    },
+    {
+      "name": "Machine Learning with Python",
+      "desc": "BSD 2-Clause 开源机器学习实践笔记本教程，以大量可执行示例讲解特征工程、建模与评估。",
+      "url": "https://github.com/tirthajyoti/Machine-Learning-with-Python",
+      "category": "dlml",
+      "tags": [
+        "机器学习",
+        "Jupyter",
+        "实践教程",
+        "BSD 2-Clause",
+        "英文",
+        "进阶",
+        "Tirthajyoti Sarkar"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 62
+    },
+    {
+      "name": "Machine Learning from Scratch",
+      "desc": "MIT 协议开源免费在线书，从线性代数与优化出发手推并实现经典机器学习算法。",
+      "url": "https://github.com/dafriedman97/mlbook",
+      "category": "dlml",
+      "tags": [
+        "机器学习",
+        "从零实现",
+        "免费电子书",
+        "MIT 协议",
+        "英文",
+        "进阶",
+        "Daniel Friedman"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 55
+    },
+    {
+      "name": "Reinforcement Learning Course Materials",
+      "desc": "CC BY 协议的大学强化学习课程资料，含讲义、习题解答与配套视频，覆盖策略梯度与深度 RL。",
+      "url": "https://github.com/upb-lea/reinforcement_learning_course_materials",
+      "category": "dlml",
+      "tags": [
+        "强化学习",
+        "大学讲义",
+        "CC BY",
+        "习题解答",
+        "英文",
+        "进阶",
+        "UPB-LeA"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 54
+    },
+    {
+      "name": "从零到一搭建具身智能机器人",
+      "desc": "Datawhale 开源免费的具身智能中文教程，贯穿强化学习、世界模型、VLA、仿真与运动规划完整链路。",
+      "url": "https://github.com/datawhalechina/dive-into-embodied-ai",
+      "category": "dlml",
+      "tags": [
+        "具身智能",
+        "机器人",
+        "World Model",
+        "Datawhale",
+        "中文",
+        "高级",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 56
+    },
+    {
+      "name": "React in Patterns",
+      "desc": "MIT 协议开源免费电子书，讲解 React 开发中的组合、状态管理与依赖注入等设计模式。",
+      "url": "https://github.com/krasimir/react-in-patterns",
+      "category": "code",
+      "tags": [
+        "React",
+        "设计模式",
+        "免费电子书",
+        "MIT 协议",
+        "英文",
+        "进阶",
+        "Krasimir Tsonev"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
+    },
+    {
+      "name": "Go Internals",
+      "desc": "CC BY-NC-SA 4.0 开放的 Go 语言底层原理在线书，深入调度器、内存管理与运行时实现。",
+      "url": "https://github.com/teh-cmc/go-internals",
+      "category": "code",
+      "tags": [
+        "Go 语言",
+        "运行时",
+        "开源书",
+        "CC BY-NC-SA",
+        "英文",
+        "高级",
+        "Clement Rey"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 68
+    },
+    {
+      "name": "从零编写游戏引擎教程",
+      "desc": "GPL 3.0 开源的中文游戏引擎开发教程，从数学基础与渲染管线一路搭建完整引擎架构。",
+      "url": "https://github.com/ThisisGame/cpp-game-engine-book",
+      "category": "code",
+      "tags": [
+        "C++",
+        "游戏引擎",
+        "中文教程",
+        "GPL 3.0",
+        "中文",
+        "高级",
+        "ThisisGame"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 62
+    },
+    {
+      "name": "CSS Animation 101",
+      "desc": "CC BY 4.0 开放的 CSS 动画入门电子书，以理论与实例结合讲解动画原理、缓动与性能取舍。",
+      "url": "https://github.com/cssanimation/css-animation-101",
+      "category": "code",
+      "tags": [
+        "CSS 动画",
+        "前端入门",
+        "免费电子书",
+        "CC BY 4.0",
+        "英文",
+        "入门",
+        "Donovan Hutchinson"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 60
+    },
+    {
+      "name": "算法通关手册",
+      "desc": "中文开源算法与数据结构系统学习手册，涵盖基础知识、200 道经典题与 1000 余道 LeetCode 解析，支持在线阅读。",
+      "url": "https://github.com/itcharge/AlgoNote",
+      "category": "cs",
+      "tags": [
+        "算法",
+        "数据结构",
+        "LeetCode",
+        "中文手册",
+        "中文",
+        "入门",
+        "itcharge"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 66
+    },
+    {
+      "name": "算法动画图解教程",
+      "desc": "MIT 协议开源的中文算法可视化教程，用动画拆解链表、树、排序与搜索等核心数据结构和算法。",
+      "url": "https://github.com/chefyuan/algorithm-base",
+      "category": "cs",
+      "tags": [
+        "算法动画",
+        "数据结构",
+        "中文教程",
+        "MIT 协议",
+        "中文",
+        "入门",
+        "chefyuan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 66
+    },
+    {
+      "name": "LeetCode 算法笔记",
+      "desc": "Datawhale 开源的中文刷题笔记，按专题梳理算法思路与题解，提供免费在线阅读站点。",
+      "url": "https://github.com/datawhalechina/leetcode-notes",
+      "category": "cs",
+      "tags": [
+        "LeetCode",
+        "算法笔记",
+        "Datawhale",
+        "免费在线",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 56
+    },
+    {
+      "name": "DevOps Guide",
+      "desc": "MIT 协议开源的 DevOps 工程实践指南，覆盖从开发到生产的配置、调试与运维基础知识。",
+      "url": "https://github.com/Tikam02/DevOps-Guide",
+      "category": "eng",
+      "tags": [
+        "DevOps",
+        "工程实践",
+        "CI/CD",
+        "MIT 协议",
+        "英文",
+        "进阶",
+        "Tikam02"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 68
+    },
+    {
+      "name": "微服务：从设计到部署（中文版）",
+      "desc": "Nginx 官方微服务电子书的 CC BY-NC-SA 4.0 中文译本，系统讲解 API 网关、服务发现与事件驱动数据管理。",
+      "url": "https://github.com/DocsHome/microservices",
+      "category": "eng",
+      "tags": [
+        "微服务",
+        "系统架构",
+        "中文译本",
+        "CC BY-NC-SA",
+        "中文",
+        "进阶",
+        "Chris Richardson & Floyd Smith / oopsguy 译"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 64
+    },
+    {
+      "name": "SurviveJS Webpack Book",
+      "desc": "CC 协议开放阅读的 Webpack 实战书，从入门配置讲到代码分割、性能优化与插件开发。",
+      "url": "https://github.com/survivejs/webpack-book",
+      "category": "eng",
+      "tags": [
+        "Webpack",
+        "前端工程",
+        "免费在线书",
+        "CC BY-NC-ND",
+        "英文",
+        "进阶",
+        "Juho Vepsalainen"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 58
+    },
+    {
+      "name": "系统重构与迁移指南",
+      "desc": "免费开放的中文架构重构实战指南，涵盖现状评估、测试防护网、服务拆分与重构后架构守护。",
+      "url": "https://github.com/phodal/migration",
+      "category": "eng",
+      "tags": [
+        "系统重构",
+        "架构迁移",
+        "中文指南",
+        "免费开放",
+        "中文",
+        "进阶",
+        "Phodal Huang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 58
+    },
+    {
+      "name": "全栈增长工程师实战",
+      "desc": "CC0 1.0 释放的中文全栈工程实践集，以真实项目讲述从需求验证到部署交付的完整流程。",
+      "url": "https://github.com/phodal/growth-in-action",
+      "category": "eng",
+      "tags": [
+        "全栈工程",
+        "实战项目",
+        "CC0 1.0",
+        "中文",
+        "中文",
+        "入门",
+        "Phodal Huang"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 55
+    },
+    {
+      "name": "Terraform Best Practices",
+      "desc": "作者公开免费的多语言电子书，系统总结 Terraform 基础设施即代码的结构、模块与团队协作最佳实践。",
+      "url": "https://github.com/antonbabenko/terraform-best-practices",
+      "category": "eng",
+      "tags": [
+        "Terraform",
+        "IaC",
+        "免费电子书",
+        "最佳实践",
+        "英文",
+        "进阶",
+        "Anton Babenko"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 56
+    },
+    {
+      "name": "区块链指南",
+      "desc": "CC BY-NC-SA 开放的中文区块链原理书，从分布式账本与密码学讲到超级账本架构与应用开发。",
+      "url": "https://github.com/yeasy/blockchain_guide",
+      "category": "eng",
+      "tags": [
+        "区块链",
+        "分布式账本",
+        "中文开源书",
+        "CC BY-NC-SA",
+        "中文",
+        "进阶",
+        "杨保华 (yeasy)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 64
+    },
+    {
+      "name": "AI System Design Guide",
+      "desc": "MIT 协议开源的 AI 系统设计指南，面向工程师讲解生产级 LLM 系统、RAG 与评估体系的设计取舍。",
+      "url": "https://github.com/ombharatiya/ai-system-design-guide",
+      "category": "eng",
+      "tags": [
+        "AI 系统设计",
+        "LLM 评估",
+        "工程指南",
+        "MIT 协议",
+        "英文",
+        "进阶",
+        "Om Bharatiya"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 62
+    },
+    {
+      "name": "AI 时代系统架构双语教程",
+      "desc": "MIT 协议开源的双语系统架构学习库，包含 40 篇教程与 31 张真实系统架构图，覆盖经典与 AI 时代架构。",
+      "url": "https://github.com/study8677/awesome-architecture",
+      "category": "eng",
+      "tags": [
+        "系统架构",
+        "双语教程",
+        "架构图",
+        "MIT 协议",
+        "中英",
+        "进阶",
+        "study8677"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中英",
+      "hot": 56
+    },
+    {
+      "name": "Engineering Handbook",
+      "desc": "CC BY-SA 4.0 永久免费的开源工程手册集，覆盖高层系统设计、数据结构与算法及 AI 工程基础。",
+      "url": "https://github.com/handbook-academy/engineering-handbook",
+      "category": "eng",
+      "tags": [
+        "系统设计",
+        "算法",
+        "AI 工程",
+        "CC BY-SA 4.0",
+        "英文",
+        "入门",
+        "Handbook Academy"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 54
+    },
+    {
+      "name": "Datawhale 每日面经",
+      "desc": "GPL 3.0 开源的技术面试知识库，按机器学习、CV、NLP、推荐与开发方向系统整理高频考点。",
+      "url": "https://github.com/datawhalechina/daily-interview",
+      "category": "eng",
+      "tags": [
+        "技术面试",
+        "机器学习",
+        "Datawhale",
+        "GPL 3.0",
+        "中文",
+        "进阶",
+        "Datawhale"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中文",
+      "hot": 56
+    },
+    {
+      "name": "Introductory Statistics",
+      "desc": "OpenStax 免费开放的统计学导论教材，CC BY 许可，以真实数据讲述概率分布、假设检验与回归。",
+      "url": "https://openstax.org/details/books/introductory-statistics",
+      "category": "math",
+      "tags": [
+        "OpenStax",
+        "统计学",
+        "CC BY",
+        "全免费",
+        "英文",
+        "入门",
+        "OpenStax (Rice University)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 74
+    },
+    {
+      "name": "College Algebra 2e",
+      "desc": "OpenStax 免费开放的大学代数教材，CC BY 许可，覆盖函数、多项式、对数与数列等核心内容。",
+      "url": "https://openstax.org/details/books/college-algebra-2e",
+      "category": "math",
+      "tags": [
+        "OpenStax",
+        "大学代数",
+        "CC BY",
+        "全免费",
+        "英文",
+        "入门",
+        "OpenStax (Rice University)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
+    },
+    {
+      "name": "Introduction to Behavioral Neuroscience",
+      "desc": "OpenStax 免费开放的行为神经科学导论教材，以神经解剖与实验案例连接脑机制与行为。",
+      "url": "https://openstax.org/details/books/introduction-behavioral-neuroscience",
+      "category": "psych",
+      "tags": [
+        "OpenStax",
+        "行为神经科学",
+        "CC BY",
+        "全免费",
+        "英文",
+        "入门",
+        "OpenStax (Rice University)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 74
+    },
+    {
+      "name": "Lifespan Development",
+      "desc": "OpenStax 免费开放的毕生发展心理学教材，按生命阶段梳理生理、认知与社会性发展理论。",
+      "url": "https://openstax.org/details/books/lifespan-development",
+      "category": "psych",
+      "tags": [
+        "OpenStax",
+        "发展心理学",
+        "CC BY",
+        "全免费",
+        "英文",
+        "入门",
+        "OpenStax (Rice University)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
+    },
+    {
+      "name": "Principles of Macroeconomics 3e",
+      "desc": "OpenStax 免费开放的宏观经济学第三版教材，CC BY 许可，系统讲解 GDP、通胀、货币与财政政策。",
+      "url": "https://openstax.org/details/books/principles-macroeconomics-3e",
+      "category": "econ",
+      "tags": [
+        "OpenStax",
+        "宏观经济学",
+        "CC BY",
+        "全免费",
+        "英文",
+        "入门",
+        "OpenStax (Rice University)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 74
+    },
+    {
+      "name": "Principles of Microeconomics 3e",
+      "desc": "OpenStax 免费开放的微观经济学第三版教材，CC BY 许可，从供需弹性讲到市场结构与福利分析。",
+      "url": "https://openstax.org/details/books/principles-microeconomics-3e",
+      "category": "econ",
+      "tags": [
+        "OpenStax",
+        "微观经济学",
+        "CC BY",
+        "全免费",
+        "英文",
+        "入门",
+        "OpenStax (Rice University)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 74
+    },
+    {
+      "name": "Business Ethics",
+      "desc": "OpenStax 免费开放的商业伦理教材，以案例研究探讨企业社会责任、治理与道德决策框架。",
+      "url": "https://openstax.org/details/books/business-ethics",
+      "category": "econ",
+      "tags": [
+        "OpenStax",
+        "商业伦理",
+        "CC BY",
+        "全免费",
+        "英文",
+        "入门",
+        "OpenStax (Rice University)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 70
+    },
+    {
+      "name": "College Physics 2e",
+      "desc": "OpenStax 免费开放的大学物理第二版教材，涵盖力学、热学、电磁学与光学，配有丰富例题。",
+      "url": "https://openstax.org/details/books/college-physics-2e",
+      "category": "science",
+      "tags": [
+        "OpenStax",
+        "大学物理",
+        "CC BY",
+        "全免费",
+        "英文",
+        "入门",
+        "OpenStax (Rice University)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 74
+    },
+    {
+      "name": "人生进阶指南 (Up)",
+      "desc": "CC BY-NC 开源的中英双语成长手记与免费 EPUB/PDF，记录从低谷重建、学习英语与审慎使用 AI 的真实过程。",
+      "url": "https://github.com/byoungd/up",
+      "category": "lit",
+      "tags": [
+        "中英双语",
+        "个人成长",
+        "免费电子书",
+        "CC BY-NC",
+        "中英",
+        "入门",
+        "韩先凯"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "中英",
+      "hot": 78
+    },
+    {
+      "name": "Introduction to Anthropology",
+      "desc": "OpenStax 免费开放的人类学导论教材，四分支视角结合田野活动与文化案例，CC BY 许可。",
+      "url": "https://openstax.org/details/books/introduction-anthropology",
+      "category": "lit",
+      "tags": [
+        "OpenStax",
+        "人类学",
+        "人文通识",
+        "CC BY",
+        "英文",
+        "入门",
+        "OpenStax (Rice University)"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "英文",
+      "hot": 72
     }
   ],
   "categories": [
